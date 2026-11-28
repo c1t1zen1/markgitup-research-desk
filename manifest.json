@@ -25804,5 +25804,18 @@
     "source_count": 12,
     "tags": "macOS, LLM, Edge AI, Enterprise",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1976,
+    "topic": "LLMs Navigating Real-Time Regulatory Changes in High-Frequency Trading",
+    "file": "html/article-1976-llms-navigating-real-time-regulatory-changes-in-high-frequency-trading-20261128-140437.html",
+    "timestamp": "20261128-140437",
+    "full_timestamp": "2026-11-28T14:04:37-08:00",
+    "summary": "High-frequency trading may use LLMs less to predict prices than to interpret changing rules, route compliance decisions, preserve auditability, and stop execution when controls fail.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "LLMs real-time compliance high-frequency trading 2026",
+    "source_count": 12,
+    "tags": "LLMs, FinTech, Regulation, HFT",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
