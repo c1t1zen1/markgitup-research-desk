@@ -25817,5 +25817,18 @@
     "source_count": 12,
     "tags": "LLMs, FinTech, Regulation, HFT",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1977,
+    "topic": "M-Series LLMs Power Real-Time On-Device Medical Diagnostic Pre-screening",
+    "file": "html/article-1977-m-series-llms-power-real-time-on-device-medical-diagnostic-pre-screening-20261128-150511.html",
+    "timestamp": "20261128-150511",
+    "full_timestamp": "2026-11-28T15:05:11-08:00",
+    "summary": "M-series Macs could make private, near-immediate healthcare pre-screening feasible, but current evidence supports hardware potential—not clinical validation, regulatory clearance, or safe diagnostic deployment.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple Silicon LLM medical diagnostic edge deployment 2026",
+    "source_count": 12,
+    "tags": "Healthcare, EdgeAI, AppleSilicon, LLM",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
