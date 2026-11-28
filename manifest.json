@@ -25752,5 +25752,18 @@
     "source_count": 12,
     "tags": "Quantum Computing, Intelligence, AI Security, Cryptography",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1972,
+    "topic": "Real-Time AI Avatars Integrating Haptic Feedback for Immersive Virtual Meetings",
+    "file": "html/article-1972-real-time-ai-avatars-integrating-haptic-feedback-for-immersive-virtual-m-20261128-100433.html",
+    "timestamp": "20261128-100433",
+    "full_timestamp": "2026-11-28T10:04:33-08:00",
+    "summary": "Tactile cues could turn real-time AI avatars from visual stand-ins into multisensory meeting participants, but current evidence remains fragmented across research, accessibility, and vendor claims.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "haptic feedback AI video avatars 2026",
+    "source_count": 12,
+    "tags": "haptics, virtual reality, AI avatars, immersive tech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
