@@ -25765,5 +25765,18 @@
     "source_count": 12,
     "tags": "haptics, virtual reality, AI avatars, immersive tech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1973,
+    "topic": "Edge AI Personalization: Local Smart Home Models Meet New Energy Efficiency Mandates",
+    "file": "html/article-1973-edge-ai-personalization-local-smart-home-models-meet-new-energy-efficien-20261128-110445.html",
+    "timestamp": "20261128-110445",
+    "full_timestamp": "2026-11-28T11:04:45-08:00",
+    "summary": "Smart-home AI is moving toward adaptive energy management, but supplied evidence does not yet substantiate a new mandate targeting local processing or ultra-low-power edge models.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home AI energy efficiency mandates 2026",
+    "source_count": 12,
+    "tags": "EdgeAI, SmartHome, EnergyEfficiency, IoT",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
