@@ -25778,5 +25778,18 @@
     "source_count": 12,
     "tags": "EdgeAI, SmartHome, EnergyEfficiency, IoT",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1974,
+    "topic": "AI Video Synthesis Meets Broadcast Standards: New HDR Workflow Integration",
+    "file": "html/article-1974-ai-video-synthesis-meets-broadcast-standards-new-hdr-workflow-integratio-20261128-121238.html",
+    "timestamp": "20261128-121238",
+    "full_timestamp": "2026-11-28T12:12:38-08:00",
+    "summary": "Integrating AI video synthesis into professional broadcast pipelines requires specific HDR and high-bit depth workflows to meet strict Quality Control standards.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI video generation HDR broadcast workflow 2026",
+    "source_count": 12,
+    "tags": "HDR, Broadcast, AI Video, Production",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
