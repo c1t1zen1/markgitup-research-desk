@@ -25908,5 +25908,18 @@
     "source_count": 12,
     "tags": "XBRL, Financial Reporting, Generative AI, Compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1984,
+    "topic": "Optimizing Neural Engine for Advanced Local Image and Video Processing on Apple Silicon",
+    "file": "html/article-1984-optimizing-neural-engine-for-advanced-local-image-and-video-processing-o-20261128-221352.html",
+    "timestamp": "20261128-221352",
+    "full_timestamp": "2026-11-28T22:13:52-08:00",
+    "summary": "Apple Silicon's Neural Engine is key for advanced local image and video processing, leveraging unified memory for high-performance media AI.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple Silicon Neural Engine local media processing 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Neural Engine, Local AI, Media Processing",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
