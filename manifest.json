@@ -25986,5 +25986,18 @@
     "source_count": 12,
     "tags": "DID, VoterAuth, Deepfake, ElectionTech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1990,
+    "topic": "AI Influence on Congressional Committee Testimony and Legislative Drafting",
+    "file": "html/article-1990-ai-influence-on-congressional-committee-testimony-and-legislative-drafti-20261129-041405.html",
+    "timestamp": "20261129-041405",
+    "full_timestamp": "2026-11-29T04:14:05-08:00",
+    "summary": "AI is practically influencing Congressional testimony and legislative drafting, with staff using tools like ChatGPT, though errors in AI-generated bills pose a risk.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI assistance congressional testimony drafting 2026",
+    "source_count": 12,
+    "tags": "Congress, AI policy, legislation, governance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
