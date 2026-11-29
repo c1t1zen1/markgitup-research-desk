@@ -26090,5 +26090,18 @@
     "source_count": 12,
     "tags": "Industrial AI, Digital Twins, Robotics, Simulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1998,
+    "topic": "LLMs Fine-Tuned on Real-Time Market Microstructure for Ultra-Low Latency Trading",
+    "file": "html/article-1998-llms-fine-tuned-on-real-time-market-microstructure-for-ultra-low-latency-20261129-121339.html",
+    "timestamp": "20261129-121339",
+    "full_timestamp": "2026-11-29T12:13:39-08:00",
+    "summary": "Deploying fine-tuned LLMs on real-time market microstructure data is reshaping ultra-low latency trading infrastructure.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "LLMs market microstructure ultra-low latency trading 2026",
+    "source_count": 12,
+    "tags": "HFT, LLMs, Market Microstructure, Algorithmic Trading",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
