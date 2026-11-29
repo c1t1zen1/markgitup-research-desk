@@ -26012,5 +26012,18 @@
     "source_count": 12,
     "tags": "federated learning, privacy, apple silicon, on-device ai",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1992,
+    "topic": "AI-Driven Geospatial Intelligence Enhances Border Security Operations in 2026",
+    "file": "html/article-1992-ai-driven-geospatial-intelligence-enhances-border-security-operations-in-20261129-061323.html",
+    "timestamp": "20261129-061323",
+    "full_timestamp": "2026-11-29T06:13:23-08:00",
+    "summary": "AI-driven geospatial intelligence is actively enhancing border security operations, evidenced by major contract awards and technology deployments along the U.S.-Mexico border in 2026.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "AI geospatial intelligence US border surveillance 2026",
+    "source_count": 12,
+    "tags": "Geospatial, Border Security, AI Operations, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
