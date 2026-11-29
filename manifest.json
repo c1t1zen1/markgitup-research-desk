@@ -26038,5 +26038,18 @@
     "source_count": 12,
     "tags": "deepfake law, First Amendment, elections",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1994,
+    "topic": "AI's Role in Voter Mobilization Through Hyper-Local Digital Community Platforms",
+    "file": "html/article-1994-ai-s-role-in-voter-mobilization-through-hyper-local-digital-community-pl-20261129-080423.html",
+    "timestamp": "20261129-080423",
+    "full_timestamp": "2026-11-29T08:04:23-08:00",
+    "summary": "AI could make local voter outreach more responsive, but supplied evidence supports a governance-focused forecast—not proof that hyper-local platforms already increase turnout or persuasion.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "AI hyper-local voter mobilization platforms 2026",
+    "source_count": 12,
+    "tags": "voter engagement, AI, local politics, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
