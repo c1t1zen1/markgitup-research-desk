@@ -25947,5 +25947,18 @@
     "source_count": 12,
     "tags": "AI, Fraud Detection, Biometrics, FinTech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1987,
+    "topic": "Ephemeral AI Video: Micro-Content Adapts to Next-Gen Spatial Social Feeds",
+    "file": "html/article-1987-ephemeral-ai-video-micro-content-adapts-to-next-gen-spatial-social-feeds-20261129-010418.html",
+    "timestamp": "20261129-010418",
+    "full_timestamp": "2026-11-29T01:04:18-08:00",
+    "summary": "Spatial social environments may reward brief, context-aware video, but current evidence supports a strategic direction—not proof that ephemeral AR formats will dominate.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "spatial computing social media short form video 2026",
+    "source_count": 12,
+    "tags": "spatial computing, short video, AR, social media",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
