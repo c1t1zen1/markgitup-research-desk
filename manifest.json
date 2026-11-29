@@ -25882,5 +25882,18 @@
     "source_count": 12,
     "tags": "Supply Chain, Macroeconomics, Stock Prediction, 2026",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1982,
+    "topic": "AI-Generated Election Content Detection in Micro-Targeted Social Media Campaigns",
+    "file": "html/article-1982-ai-generated-election-content-detection-in-micro-targeted-social-media-c-20261128-200505.html",
+    "timestamp": "20261128-200505",
+    "full_timestamp": "2026-11-28T20:05:05-08:00",
+    "summary": "A documented deepfake ad shows election misinformation has reached campaigns, but the supplied evidence offers little operational detail on detecting localized, AI-generated content.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "AI detection micro-targeted election misinformation 2026",
+    "source_count": 12,
+    "tags": "Election Integrity, AI Detection, Microtargeting, Misinformation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
