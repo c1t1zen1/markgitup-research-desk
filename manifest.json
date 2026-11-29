@@ -26064,5 +26064,18 @@
     "source_count": 11,
     "tags": "AI, MentalHealth, CrossCultural, LLM",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1996,
+    "topic": "Real-Time AI Video Inpainting for Live Broadcasts Minimizes Production Latency",
+    "file": "html/article-1996-real-time-ai-video-inpainting-for-live-broadcasts-minimizes-production-l-20261129-100442.html",
+    "timestamp": "20261129-100442",
+    "full_timestamp": "2026-11-29T10:04:42-08:00",
+    "summary": "Real-time inpainting could remove visual distractions during live broadcasts, but supplied evidence supports capability and research performance—not yet a proven end-to-end production workflow.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "real-time AI video inpainting live broadcast 2026",
+    "source_count": 12,
+    "tags": "live streaming, video editing, real-time AI, broadcast",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
