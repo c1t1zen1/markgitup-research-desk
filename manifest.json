@@ -26051,5 +26051,18 @@
     "source_count": 12,
     "tags": "voter engagement, AI, local politics, 2026",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1995,
+    "topic": "LLMs Adapt to Nuanced Cross-Cultural Therapy Needs in Global Mental Health",
+    "file": "html/article-1995-llms-adapt-to-nuanced-cross-cultural-therapy-needs-in-global-mental-heal-20261129-090421.html",
+    "timestamp": "20261129-090421",
+    "full_timestamp": "2026-11-29T09:04:21-08:00",
+    "summary": "LLMs can translate and analyze language, but supplied evidence does not establish culturally nuanced therapeutic competence; that gap defines the central research and safety question.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "LLMs cross-cultural mental health therapy 2026",
+    "source_count": 11,
+    "tags": "AI, MentalHealth, CrossCultural, LLM",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
