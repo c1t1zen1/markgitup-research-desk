@@ -26077,5 +26077,18 @@
     "source_count": 12,
     "tags": "live streaming, video editing, real-time AI, broadcast",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1997,
+    "topic": "AI Video Synthesis for Industrial Simulation: Training Robotics in Digital Twins",
+    "file": "html/article-1997-ai-video-synthesis-for-industrial-simulation-training-robotics-in-digita-20261129-110612.html",
+    "timestamp": "20261129-110612",
+    "full_timestamp": "2026-11-29T11:06:12-08:00",
+    "summary": "Generative video could make industrial digital twins more varied and realistic, but supplied evidence supports a cautious research thesis—not a verified robotics-training capability.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "AI video generation industrial digital twin training 2026 latest",
+    "source_count": 12,
+    "tags": "Industrial AI, Digital Twins, Robotics, Simulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
