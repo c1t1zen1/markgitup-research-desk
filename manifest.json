@@ -25830,5 +25830,18 @@
     "source_count": 12,
     "tags": "Healthcare, EdgeAI, AppleSilicon, LLM",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 1978,
+    "topic": "AI Video Tools Optimize for Mixed Reality Production Pipelines in 2026",
+    "file": "html/article-1978-ai-video-tools-optimize-for-mixed-reality-production-pipelines-in-2026-20261128-161317.html",
+    "timestamp": "20261128-161317",
+    "full_timestamp": "2026-11-28T16:13:17-08:00",
+    "summary": "AI video tools are evolving in 2026, with some workflows highlighting AI integration in content creation, though direct mixed reality pipeline evidence is not present.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "AI video editing mixed reality production workflow 2026",
+    "source_count": 12,
+    "tags": "Mixed Reality, AI Editing, Volumetric Video, Production",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
