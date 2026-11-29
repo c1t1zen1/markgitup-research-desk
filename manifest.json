@@ -25973,5 +25973,18 @@
     "source_count": 12,
     "tags": "election finance, regulatory AI, state politics, compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1989,
+    "topic": "Decentralized Identity Solutions Counter AI Deepfakes in Voter Authentication",
+    "file": "html/article-1989-decentralized-identity-solutions-counter-ai-deepfakes-in-voter-authentic-20261129-030553.html",
+    "timestamp": "20261129-030553",
+    "full_timestamp": "2026-11-29T03:05:53-08:00",
+    "summary": "Decentralized identity could shift election defenses from detecting synthetic content to verifying voters, but supplied evidence remains largely conceptual and promotional.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "Decentralized ID election integrity 2026",
+    "source_count": 12,
+    "tags": "DID, VoterAuth, Deepfake, ElectionTech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
