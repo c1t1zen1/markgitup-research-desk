@@ -25999,5 +25999,18 @@
     "source_count": 12,
     "tags": "Congress, AI policy, legislation, governance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1991,
+    "topic": "Federated Learning on Mac: Securing Personal Data Across Local AI Workflows",
+    "file": "html/article-1991-federated-learning-on-mac-securing-personal-data-across-local-ai-workflo-20261129-050654.html",
+    "timestamp": "20261129-050654",
+    "full_timestamp": "2026-11-29T05:06:54-08:00",
+    "summary": "Federated learning could let Mac-based AI workflows collaborate without centralizing raw data, but supplied evidence supports principles and risks more strongly than Mac-specific implementation claims.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "federated learning on apple silicon privacy 2026",
+    "source_count": 12,
+    "tags": "federated learning, privacy, apple silicon, on-device ai",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
