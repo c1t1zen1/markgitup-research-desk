@@ -26025,5 +26025,18 @@
     "source_count": 12,
     "tags": "Geospatial, Border Security, AI Operations, 2026",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1993,
+    "topic": "State Deepfake Disclosure Laws Put First Amendment Boundaries Under Pressure Ahead of 2026 Elections",
+    "file": "html/article-1993-state-deepfake-disclosure-laws-put-first-amendment-boundaries-under-pres-20261129-071504.html",
+    "timestamp": "20261129-071504",
+    "full_timestamp": "2026-11-29T07:15:04-08:00",
+    "summary": "State deepfake disclosure laws face First Amendment scrutiny, challenging enforceability ahead of the 2026 midterms.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "2026 state deepfake disclosure laws First Amendment constitutional challenge",
+    "source_count": 12,
+    "tags": "deepfake law, First Amendment, elections",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
