@@ -25921,5 +25921,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Neural Engine, Local AI, Media Processing",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1985,
+    "topic": "AI Influence on Federal Agency Rulemaking: New Transparency Demands Emerge",
+    "file": "html/article-1985-ai-influence-on-federal-agency-rulemaking-new-transparency-demands-emerg-20261128-230550.html",
+    "timestamp": "20261128-230550",
+    "full_timestamp": "2026-11-28T23:05:50-08:00",
+    "summary": "Federal agencies are beginning to use AI in rulemaking, raising questions about efficiency, influence, review, accountability, and what future transparency requirements should disclose.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI influence federal agency rulemaking 2026",
+    "source_count": 12,
+    "tags": "AI governance, Federal regulation, Transparency, Washington",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
