@@ -25869,5 +25869,18 @@
     "source_count": 12,
     "tags": "Climate Law, AI Auditing, ESG, Litigation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 1981,
+    "topic": "AI Models Forecast Impact of Global Supply Chain Re-shoring on Sectoral Stock Volatility",
+    "file": "html/article-1981-ai-models-forecast-impact-of-global-supply-chain-re-shoring-on-sectoral-20261128-190423.html",
+    "timestamp": "20261128-190423",
+    "full_timestamp": "2026-11-28T19:04:23-08:00",
+    "summary": "Supplied evidence links AI, nearshoring, resilience, and trade tension, but does not yet substantiate a specific model-based forecast for sectoral stock volatility.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI stock prediction supply chain re-shoring 2026",
+    "source_count": 12,
+    "tags": "Supply Chain, Macroeconomics, Stock Prediction, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
