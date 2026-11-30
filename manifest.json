@@ -26441,5 +26441,18 @@
     "source_count": 12,
     "tags": "Alternative Data, Alpha Generation, LLMs, Quant",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2025,
+    "topic": "AI Video Editing Adapts to Spatial Computing Interfaces for Immersive Storytelling",
+    "file": "html/article-2025-ai-video-editing-adapts-to-spatial-computing-interfaces-for-immersive-st-20261130-150452.html",
+    "timestamp": "20261130-150452",
+    "full_timestamp": "2026-11-30T15:04:52-08:00",
+    "summary": "Spatial video research points toward editing systems that generate, revise, and compose immersive scenes around spatial devices, while adoption evidence remains early, fragmented, and partly forecast.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "AI video editing spatial computing integration 2026",
+    "source_count": 12,
+    "tags": "Spatial Computing, Video Editing, XR, AI Workflow",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
