@@ -26272,5 +26272,18 @@
     "source_count": 12,
     "tags": "Quantum, Finance, AI Security, Post-Quantum",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2012,
+    "topic": "Quantized LLMs Power Localized Code Generation for macOS Developers",
+    "file": "html/article-2012-quantized-llms-power-localized-code-generation-for-macos-developers-20261130-021611.html",
+    "timestamp": "20261130-021611",
+    "full_timestamp": "2026-11-30T02:16:11-08:00",
+    "summary": "Quantized LLMs enable local code generation on macOS, offering developers powerful, private tooling without cloud dependency.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "LLM code generation on Mac silicon 2026",
+    "source_count": 12,
+    "tags": "LLM, macOS, Code, Quantization",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
