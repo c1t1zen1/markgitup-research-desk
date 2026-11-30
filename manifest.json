@@ -26142,5 +26142,18 @@
     "source_count": 12,
     "tags": "AI trading agents, MEV, crypto markets, on-chain execution",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2002,
+    "topic": "Regulatory Scrutiny on Synthetic Media in Corporate Training and HR Onboarding",
+    "file": "html/article-2002-regulatory-scrutiny-on-synthetic-media-in-corporate-training-and-hr-onbo-20261129-161225.html",
+    "timestamp": "20261129-161225",
+    "full_timestamp": "2026-11-29T16:12:25-08:00",
+    "summary": "Internal corporate use of AI video avatars raises governance questions regarding consent, transparency, and likeness ownership in training and onboarding.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "AI video avatar ethics corporate training 2026",
+    "source_count": 12,
+    "tags": "AI governance, corporate ethics, synthetic media, HR tech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
