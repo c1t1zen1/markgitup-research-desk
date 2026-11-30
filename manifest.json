@@ -26155,5 +26155,18 @@
     "source_count": 12,
     "tags": "AI governance, corporate ethics, synthetic media, HR tech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2003,
+    "topic": "Autonomous AI Agents Managing Complex Supply Chain Resilience in 2026",
+    "file": "html/article-2003-autonomous-ai-agents-managing-complex-supply-chain-resilience-in-2026-20261129-170430.html",
+    "timestamp": "20261129-170430",
+    "full_timestamp": "2026-11-29T17:04:30-08:00",
+    "summary": "Supply chain agents are moving from analysis toward coordinated action, but resilience gains depend on data quality, bounded autonomy, and evidence that forecasts survive real disruptions.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "AI agents optimizing global supply chain disruptions 2026",
+    "source_count": 12,
+    "tags": "Supply Chain, Autonomous Agents, Logistics, Enterprise AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
