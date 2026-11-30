@@ -26415,5 +26415,18 @@
     "source_count": 12,
     "tags": "Edge AI, IoT Security, Smart Home, Cyber Resilience",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2023,
+    "topic": "AI Oversight Challenges US Intelligence Data Handling Amid New Privacy Mandates",
+    "file": "html/article-2023-ai-oversight-challenges-us-intelligence-data-handling-amid-new-privacy-m-20261130-131216.html",
+    "timestamp": "20261130-131216",
+    "full_timestamp": "2026-11-30T13:12:16-08:00",
+    "summary": "New 2026 privacy mandates create regulatory friction for advanced AI deployment within US intelligence data handling.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence AI data privacy mandates 2026",
+    "source_count": 12,
+    "tags": "AI governance, US intelligence, data privacy, regulatory compliance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
