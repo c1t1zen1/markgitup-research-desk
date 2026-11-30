@@ -26337,5 +26337,18 @@
     "source_count": 12,
     "tags": "Election AI, Ad Transparency, Micro-targeting, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2017,
+    "topic": "Real-Time Emotional State Transfer in AI Avatars for Empathetic Customer Service",
+    "file": "html/article-2017-real-time-emotional-state-transfer-in-ai-avatars-for-empathetic-customer-20261130-071258.html",
+    "timestamp": "20261130-071258",
+    "full_timestamp": "2026-11-30T07:12:58-08:00",
+    "summary": "Real-time emotional transfer in AI avatars moves customer service beyond static replies to genuinely empathetic, human-like digital interaction.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "AI avatar emotional state transfer customer service 2026",
+    "source_count": 12,
+    "tags": "Emotional AI, Virtual Presenters, CX, Real-Time",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
