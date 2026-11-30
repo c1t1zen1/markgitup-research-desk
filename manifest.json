@@ -26181,5 +26181,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, MLX, distributed inference, LLM infrastructure",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2005,
+    "topic": "AI Energy Management Optimizes Grid Load Balancing in Smart Homes Now",
+    "file": "html/article-2005-ai-energy-management-optimizes-grid-load-balancing-in-smart-homes-now-20261129-191419.html",
+    "timestamp": "20261129-191419",
+    "full_timestamp": "2026-11-29T19:14:19-08:00",
+    "summary": "AI energy management is becoming critical for grid load balancing, with VPPs and forecasting becoming essential for 2026 infrastructure.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "AI smart home grid load balancing 2026",
+    "source_count": 12,
+    "tags": "SmartGrid, EnergyAI, HomeAutomation, GridStability",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
