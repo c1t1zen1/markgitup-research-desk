@@ -26402,5 +26402,18 @@
     "source_count": 12,
     "tags": "legal privilege, generative AI, law firms",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2022,
+    "topic": "Edge AI Security Protocols Harden Against IoT Botnet Exploitation in Smart Homes",
+    "file": "html/article-2022-edge-ai-security-protocols-harden-against-iot-botnet-exploitation-in-sma-20261130-120501.html",
+    "timestamp": "20261130-120501",
+    "full_timestamp": "2026-11-30T12:05:01-08:00",
+    "summary": "Edge AI defenses are shifting smart-home security toward local inspection, sandboxing, machine learning, and coordinated response, but weak datasets and opaque models still limit confidence against botnets.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "Edge AI security IoT botnet mitigation 2026",
+    "source_count": 12,
+    "tags": "Edge AI, IoT Security, Smart Home, Cyber Resilience",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
