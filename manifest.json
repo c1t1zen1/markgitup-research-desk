@@ -26233,5 +26233,18 @@
     "source_count": 12,
     "tags": "AI, SocialMedia, Moderation, Personalization",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2009,
+    "topic": "Optimizing Large Model Inference on Apple Silicon for Local Creative Workflows",
+    "file": "html/article-2009-optimizing-large-model-inference-on-apple-silicon-for-local-creative-wor-20261129-231053.html",
+    "timestamp": "20261129-231053",
+    "full_timestamp": "2026-11-29T23:10:53-08:00",
+    "summary": "Optimizing local LLM inference on Apple Silicon is crucial for creative workflows, leveraging performance enhancements in model computation.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "MLX performance large model inference macOS 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, LLM, MLX, Local AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
