@@ -26246,5 +26246,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, LLM, MLX, Local AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2010,
+    "topic": "Generative AI Auditing Financial Disclosures Against Emerging Climate Risk Standards",
+    "file": "html/article-2010-generative-ai-auditing-financial-disclosures-against-emerging-climate-ri-20261130-001339.html",
+    "timestamp": "20261130-001339",
+    "full_timestamp": "2026-11-30T00:13:39-08:00",
+    "summary": "Generative AI offers tools to audit financial disclosures against emerging climate risk standards like ISSB, enhancing verification rigor.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "AI auditing TCFD and ISSB reporting 2026",
+    "source_count": 12,
+    "tags": "ESG, Auditing, ISSB, GenerativeAI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
