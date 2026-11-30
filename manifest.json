@@ -26298,5 +26298,18 @@
     "source_count": 12,
     "tags": "AI, Election Integrity, Blockchain, Provenance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2014,
+    "topic": "Ephemeral AI Video: Short-Form Content Adapting to Ultra-Short, Contextual Micro-Stories",
+    "file": "html/article-2014-ephemeral-ai-video-short-form-content-adapting-to-ultra-short-contextual-20261130-040612.html",
+    "timestamp": "20261130-040612",
+    "full_timestamp": "2026-11-30T04:06:12-08:00",
+    "summary": "AI video may move beyond reusable short clips toward fleeting, context-aware micro-stories, but supplied evidence supports this mainly as an emerging forecast, not established practice.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "AI micro-video trends 2026 contextual storytelling",
+    "source_count": 12,
+    "tags": "AI video, micro-content, ephemeral, social media",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
