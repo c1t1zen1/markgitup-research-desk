@@ -26168,5 +26168,18 @@
     "source_count": 12,
     "tags": "Supply Chain, Autonomous Agents, Logistics, Enterprise AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2004,
+    "topic": "MLX Multi-Mac Clusters Test Whether Apple Silicon Can Scale LLM Inference Horizontally",
+    "file": "html/article-2004-mlx-multi-mac-clusters-test-whether-apple-silicon-can-scale-llm-inferenc-20261129-180623.html",
+    "timestamp": "20261129-180623",
+    "full_timestamp": "2026-11-29T18:06:23-08:00",
+    "summary": "MLX’s multi-Mac path promises larger local models, but supplied evidence leaves key question open: does unified memory survive RDMA, synchronization, and version friction?",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "MLX multi Mac distributed LLM inference cluster networking benchmark November 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, MLX, distributed inference, LLM infrastructure",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
