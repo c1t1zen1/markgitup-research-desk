@@ -26285,5 +26285,18 @@
     "source_count": 12,
     "tags": "LLM, macOS, Code, Quantization",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2013,
+    "topic": "Decentralized AI Provenance Tracks Election Content Integrity Against Deepfakes",
+    "file": "html/article-2013-decentralized-ai-provenance-tracks-election-content-integrity-against-de-20261130-030449.html",
+    "timestamp": "20261130-030449",
+    "full_timestamp": "2026-11-30T03:04:49-08:00",
+    "summary": "Decentralized ledgers could complement provenance standards by recording political media history, but supplied evidence supports a cautious framework—not proof that blockchain stops election deepfakes.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "blockchain AI content provenance election integrity 2026",
+    "source_count": 12,
+    "tags": "AI, Election Integrity, Blockchain, Provenance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
