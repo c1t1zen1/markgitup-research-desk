@@ -26311,5 +26311,18 @@
     "source_count": 12,
     "tags": "AI video, micro-content, ephemeral, social media",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2015,
+    "topic": "AI Risk Modeling Adapts to 2026 Geopolitical Supply Chain Volatility",
+    "file": "html/article-2015-ai-risk-modeling-adapts-to-2026-geopolitical-supply-chain-volatility-20261130-050449.html",
+    "timestamp": "20261130-050449",
+    "full_timestamp": "2026-11-30T05:04:49-08:00",
+    "summary": "Predictive AI is shifting from market-only signals toward real-time geopolitical risk, supplier health, lead-time drift, and diversification decisions as 2026 volatility reshapes supply-chain planning.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI geopolitical risk modeling supply chain 2026",
+    "source_count": 12,
+    "tags": "Geopolitics, Supply Chain, Risk AI, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
