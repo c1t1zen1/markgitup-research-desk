@@ -26207,5 +26207,18 @@
     "source_count": 12,
     "tags": "XR, Broadcast, Synthetic Media, Filmmaking",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2007,
+    "topic": "AI Detects Synthetic Transaction Patterns in Real-Time Cross-Border Payments",
+    "file": "html/article-2007-ai-detects-synthetic-transaction-patterns-in-real-time-cross-border-paym-20261129-210414.html",
+    "timestamp": "20261129-210414",
+    "full_timestamp": "2026-11-29T21:04:14-08:00",
+    "summary": "In cross-border payments, AI is moving fraud review toward real-time risk scoring, but supplied evidence leaves synthetic-pattern detection, effectiveness, and regulatory impact largely unproven.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "AI fraud detection cross-border payments 2026",
+    "source_count": 12,
+    "tags": "FinTech, AI, AML, CrossBorder",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
