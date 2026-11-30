@@ -26259,5 +26259,18 @@
     "source_count": 12,
     "tags": "ESG, Auditing, ISSB, GenerativeAI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2011,
+    "topic": "AI Models Adapt to Post-Quantum Cryptography in Financial Data Security",
+    "file": "html/article-2011-ai-models-adapt-to-post-quantum-cryptography-in-financial-data-security-20261130-010436.html",
+    "timestamp": "20261130-010436",
+    "full_timestamp": "2026-11-30T01:04:36-08:00",
+    "summary": "Financial AI faces a near-term cryptographic transition: quantum-safe controls must fit data pipelines, model operations, and compliance processes before quantum attacks become a demonstrated business problem.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI quantum resistance financial data 2026",
+    "source_count": 12,
+    "tags": "Quantum, Finance, AI Security, Post-Quantum",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
