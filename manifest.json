@@ -26324,5 +26324,18 @@
     "source_count": 12,
     "tags": "Geopolitics, Supply Chain, Risk AI, 2026",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2016,
+    "topic": "AI-Driven Micro-Targeting Challenges US Election Ad Transparency Regulations",
+    "file": "html/article-2016-ai-driven-micro-targeting-challenges-us-election-ad-transparency-regulat-20261130-060718.html",
+    "timestamp": "20261130-060718",
+    "full_timestamp": "2026-11-30T06:07:18-08:00",
+    "summary": "AI lets campaigns tailor political messages at granular scale, but the supplied evidence shows transparency systems and disclosure rules may not expose how ads are created, targeted, or measured.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "AI micro-targeting election ad transparency 2026",
+    "source_count": 12,
+    "tags": "Election AI, Ad Transparency, Micro-targeting, Regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
