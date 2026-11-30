@@ -26389,5 +26389,18 @@
     "source_count": 12,
     "tags": "deepfake, international law, e-commerce, synthetic media",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2021,
+    "topic": "Courts Test Whether Generative AI Use Waives Attorney-Client Privilege",
+    "file": "html/article-2021-courts-test-whether-generative-ai-use-waives-attorney-client-privilege-20261130-111706.html",
+    "timestamp": "20261130-111706",
+    "full_timestamp": "2026-11-30T11:17:06-08:00",
+    "summary": "A federal ruling in *United States v. Heppner* suggests that using public generative AI may waive attorney-client privilege and work-product protection.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "2026 court ruling generative AI attorney-client privilege confidential client data",
+    "source_count": 12,
+    "tags": "legal privilege, generative AI, law firms",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
