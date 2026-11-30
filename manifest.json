@@ -26194,5 +26194,18 @@
     "source_count": 12,
     "tags": "SmartGrid, EnergyAI, HomeAutomation, GridStability",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2006,
+    "topic": "AI Video Generation Adapts to Next-Gen Broadcast Standards for Immersive XR Experiences",
+    "file": "html/article-2006-ai-video-generation-adapts-to-next-gen-broadcast-standards-for-immersive-20261129-200620.html",
+    "timestamp": "20261129-200620",
+    "full_timestamp": "2026-11-29T20:06:20-08:00",
+    "summary": "AI video may move from standalone generation toward immersive broadcast workflows, but the supplied evidence supports only a cautious technology baseline, not claims about standards, deployments, or XR readiness.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI video generation immersive XR broadcast standards 2026",
+    "source_count": 12,
+    "tags": "XR, Broadcast, Synthetic Media, Filmmaking",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
