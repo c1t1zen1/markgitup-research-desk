@@ -26753,5 +26753,18 @@
     "source_count": 12,
     "tags": "ESG, AI Trading, Carbon Markets, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2049,
+    "topic": "Mac Local AI Agents Turn File Permissions Into a New Privacy Battleground",
+    "file": "html/article-2049-mac-local-ai-agents-turn-file-permissions-into-a-new-privacy-battlegroun-20261201-150445.html",
+    "timestamp": "20261201-150445",
+    "full_timestamp": "2026-12-01T15:04:45-08:00",
+    "summary": "As Mac assistants gain autonomy, the decisive privacy question shifts from model capability to whether users can constrain access to sensitive files.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "macOS local AI agents file access privacy permissions 2026",
+    "source_count": 12,
+    "tags": "macOS, AI agents, privacy, file security",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
