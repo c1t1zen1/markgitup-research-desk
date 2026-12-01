@@ -26584,5 +26584,18 @@
     "source_count": 12,
     "tags": "watermarking, provenance, synthetic media, digital rights",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2036,
+    "topic": "Real-Time AI Fraud Detection Adapts to Quantum-Resistant Transaction Signatures",
+    "file": "html/article-2036-real-time-ai-fraud-detection-adapts-to-quantum-resistant-transaction-sig-20261201-020359.html",
+    "timestamp": "20261201-020359",
+    "full_timestamp": "2026-12-01T02:03:59-08:00",
+    "summary": "Financial institutions may need fraud systems that recognize new transaction-signature patterns as post-quantum standards reshape cryptographic risk and operational data.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "quantum-resistant signature banking fraud detection 2026",
+    "source_count": 12,
+    "tags": "Quantum Security, FinTech, Fraud Detection, Cryptography",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
