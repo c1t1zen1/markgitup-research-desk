@@ -26610,5 +26610,18 @@
     "source_count": 12,
     "tags": "MiFID II, Data Sovereignty, LLMs, Finance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2038,
+    "topic": "AI Short-Form Video Monetization Shifts to Creator Data Ownership Models",
+    "file": "html/article-2038-ai-short-form-video-monetization-shifts-to-creator-data-ownership-models-20261201-041916.html",
+    "timestamp": "20261201-041916",
+    "full_timestamp": "2026-12-01T04:19:16-08:00",
+    "summary": "Creator data ownership is shifting beyond platform ad revenue in short-form video, signaling a move toward verifiable creator rights by 2026.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "creator data ownership short form video 2026",
+    "source_count": 12,
+    "tags": "Creator Economy, Data Sovereignty, Short Video, Web3",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
