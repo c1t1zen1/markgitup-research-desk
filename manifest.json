@@ -26571,5 +26571,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Spatial Computing, Neural Engine, On-Device AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2035,
+    "topic": "Synthetic Media Watermarking Standards Emerge for Provenance in 2026",
+    "file": "html/article-2035-synthetic-media-watermarking-standards-emerge-for-provenance-in-2026-20261201-010402.html",
+    "timestamp": "20261201-010402",
+    "full_timestamp": "2026-12-01T01:04:02-08:00",
+    "summary": "Synthetic-video governance is shifting from detection alone toward cryptographically verifiable provenance, with C2PA positioned as an emerging foundation for accountability and transparency.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "C2PA synthetic media watermarking standards 2026",
+    "source_count": 12,
+    "tags": "watermarking, provenance, synthetic media, digital rights",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
