@@ -26636,5 +26636,18 @@
     "source_count": 12,
     "tags": "NRO, satellite imagery, foundation models, surveillance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2040,
+    "topic": "Apple Silicon LLMs Hit a Long-Context Memory Wall as Context Windows Expand",
+    "file": "html/article-2040-apple-silicon-llms-hit-a-long-context-memory-wall-as-context-windows-exp-20261201-062000.html",
+    "timestamp": "20261201-062000",
+    "full_timestamp": "2026-12-01T06:20:00-08:00",
+    "summary": "Expanding context windows challenge Apple Silicon's unified memory, pushing developers to optimize KV cache management for local LLM inference.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple Silicon long context LLM KV cache memory MLX 2026",
+    "source_count": 12,
+    "tags": "long-context, KV cache, MLX, unified memory",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
