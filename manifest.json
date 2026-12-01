@@ -26740,5 +26740,18 @@
     "source_count": 12,
     "tags": "legal AI, courts, attorney ethics, hallucinations",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2048,
+    "topic": "Regulated AI Trading Models Adapt to Global Carbon Credit Market Volatility",
+    "file": "html/article-2048-regulated-ai-trading-models-adapt-to-global-carbon-credit-market-volatil-20261201-140356.html",
+    "timestamp": "20261201-140356",
+    "full_timestamp": "2026-12-01T14:03:56-08:00",
+    "summary": "Regulated AI trading models may help navigate carbon-credit volatility, but thin evidence makes governance, market integrity, and regulatory clarity more important than automation claims.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI trading carbon credit market regulation 2026",
+    "source_count": 12,
+    "tags": "ESG, AI Trading, Carbon Markets, Regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
