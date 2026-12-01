@@ -26623,5 +26623,18 @@
     "source_count": 12,
     "tags": "Creator Economy, Data Sovereignty, Short Video, Web3",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2039,
+    "topic": "NRO’s AI Imagery Push Tests Whether Satellite Surveillance Can Keep Pace With Conflict",
+    "file": "html/article-2039-nros-ai-imagery-push-tests-whether-satellite-surveillance-can-keep-pace-20261201-050454.html",
+    "timestamp": "20261201-050454",
+    "full_timestamp": "2026-12-01T05:04:54-08:00",
+    "summary": "The NRO’s BlackSky investment points toward faster, AI-assisted satellite collection, but operational battlefield value remains dependent on development, integration, and validation.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NRO artificial intelligence satellite imagery foundation models 2026 budget",
+    "source_count": 12,
+    "tags": "NRO, satellite imagery, foundation models, surveillance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
