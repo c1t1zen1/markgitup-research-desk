@@ -26558,5 +26558,18 @@
     "source_count": 12,
     "tags": "Healthcare, EdgeAI, AppleSilicon, HIPAA",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2034,
+    "topic": "Optimizing Neural Engine Performance for Next-Gen Spatial Computing AI Workloads",
+    "file": "html/article-2034-optimizing-neural-engine-performance-for-next-gen-spatial-computing-ai-w-20261201-000416.html",
+    "timestamp": "20261201-000416",
+    "full_timestamp": "2026-12-01T00:04:16-08:00",
+    "summary": "Apple Silicon’s spatial-computing opportunity depends on turning Neural Engine capabilities, Core ML access, and custom optimization into reliable real-time workloads rather than broad deployment claims.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple Silicon Neural Engine spatial computing optimization 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Spatial Computing, Neural Engine, On-Device AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
