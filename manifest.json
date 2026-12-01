@@ -26714,5 +26714,18 @@
     "source_count": 12,
     "tags": "AI video, filmmaking, performance editing, Hollywood",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2046,
+    "topic": "Autonomous AI Agents Orchestrating Complex Multi-Tool Software Development Pipelines",
+    "file": "html/article-2046-autonomous-ai-agents-orchestrating-complex-multi-tool-software-developme-20261201-121803.html",
+    "timestamp": "20261201-121803",
+    "full_timestamp": "2026-12-01T12:18:03-08:00",
+    "summary": "AI agents are moving beyond single coding tasks to orchestrate complex, multi-stage software development pipelines in 2026.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "AI agents orchestrating multi-tool software development 2026",
+    "source_count": 12,
+    "tags": "AI agents, software engineering, autonomous coding, DevOps",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
