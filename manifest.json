@@ -26649,5 +26649,18 @@
     "source_count": 12,
     "tags": "long-context, KV cache, MLX, unified memory",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2041,
+    "topic": "AI Deepfakes Challenge Election Integrity Amid New Federal Disclosure Requirements",
+    "file": "html/article-2041-ai-deepfakes-challenge-election-integrity-amid-new-federal-disclosure-re-20261201-071657.html",
+    "timestamp": "20261201-071657",
+    "full_timestamp": "2026-12-01T07:16:57-08:00",
+    "summary": "New federal mandates demand transparency for AI deepfakes, aiming to safeguard election integrity against synthetic disinformation.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "federal AI deepfake disclosure requirements 2026",
+    "source_count": 12,
+    "tags": "AI ethics, election integrity, deepfakes, regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
