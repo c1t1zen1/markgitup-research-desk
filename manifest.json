@@ -26727,5 +26727,18 @@
     "source_count": 12,
     "tags": "AI agents, software engineering, autonomous coding, DevOps",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2047,
+    "topic": "Courts Tighten AI Disclosure Rules After Lawyers Submit Hallucinated Legal Briefs",
+    "file": "html/article-2047-courts-tighten-ai-disclosure-rules-after-lawyers-submit-hallucinated-leg-20261201-130447.html",
+    "timestamp": "20261201-130447",
+    "full_timestamp": "2026-12-01T13:04:47-08:00",
+    "summary": "Courts are turning repeated AI-generated filing errors into disclosure expectations, sanctions exposure, and a broader test of lawyer verification duties.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "2026 courts lawyer AI disclosure rules hallucinated briefs sanctions",
+    "source_count": 12,
+    "tags": "legal AI, courts, attorney ethics, hallucinations",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
