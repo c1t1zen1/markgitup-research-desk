@@ -26662,5 +26662,18 @@
     "source_count": 12,
     "tags": "AI ethics, election integrity, deepfakes, regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2042,
+    "topic": "Federated Learning Enhances Mental Health AI Privacy Across Diverse Healthcare Networks",
+    "file": "html/article-2042-federated-learning-enhances-mental-health-ai-privacy-across-diverse-heal-20261201-080353.html",
+    "timestamp": "20261201-080353",
+    "full_timestamp": "2026-12-01T08:03:53-08:00",
+    "summary": "Federated learning could let mental-health AI collaborate across healthcare networks without centralizing raw data, but deployment depends on governance, auditability, and resilience across uneven data silos.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "federated learning mental health AI 2026 deployment",
+    "source_count": 12,
+    "tags": "Federated Learning, Healthcare AI, Data Privacy, Mental Health",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
