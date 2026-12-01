@@ -26701,5 +26701,18 @@
     "source_count": 12,
     "tags": "Crypto, AI, DAO, Decentralization",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2045,
+    "topic": "AI Video Startups Target Hollywood’s Reshoot Budget With Editable Performance Replacement",
+    "file": "html/article-2045-ai-video-startups-target-hollywoods-reshoot-budget-with-editable-perform-20261201-110440.html",
+    "timestamp": "20261201-110440",
+    "full_timestamp": "2026-12-01T11:04:40-08:00",
+    "summary": "AI video startups may turn performance replacement into a postproduction tool, but supplied evidence supports industry adoption and cost pressure—not editable actor replacement itself.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI video editable performance replacement Hollywood reshoots 2026",
+    "source_count": 12,
+    "tags": "AI video, filmmaking, performance editing, Hollywood",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
