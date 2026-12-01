@@ -26480,5 +26480,18 @@
     "source_count": 12,
     "tags": "DevOps, MultiCloud, AutonomousAgents, Infrastructure",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2028,
+    "topic": "AI Therapy Efficacy in Post-Pandemic Mental Health Recovery: A 2026 Study",
+    "file": "html/article-2028-ai-therapy-efficacy-in-post-pandemic-mental-health-recovery-a-2026-study-20261130-181237.html",
+    "timestamp": "20261130-181237",
+    "full_timestamp": "2026-11-30T18:12:37-08:00",
+    "summary": "2026 research examines AI therapy efficacy in post-pandemic recovery, focusing on clinical validation beyond simple deployment reports.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "AI mental health therapy efficacy 2026 clinical trials",
+    "source_count": 12,
+    "tags": "mental health, AI therapy, clinical validation, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
