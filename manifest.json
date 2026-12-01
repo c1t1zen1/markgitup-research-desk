@@ -26532,5 +26532,18 @@
     "source_count": 12,
     "tags": "Quantization, Apple Silicon, Scientific AI, Edge Computing",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2032,
+    "topic": "AI Influence on Congressional Committee Scheduling and Agenda Setting",
+    "file": "html/article-2032-ai-influence-on-congressional-committee-scheduling-and-agenda-setting-20261130-221327.html",
+    "timestamp": "20261130-221327",
+    "full_timestamp": "2026-11-30T22:13:27-08:00",
+    "summary": "AI tools are already integrated into legislative operations, impacting how congressional staff work, though direct influence on committee scheduling remains unverified.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI influence congressional committee scheduling 2026",
+    "source_count": 12,
+    "tags": "AI governance, Congress, policy operations, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
