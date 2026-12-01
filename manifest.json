@@ -26519,5 +26519,18 @@
     "source_count": 12,
     "tags": "Healthcare, LocalAI, macOS, Privacy",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2031,
+    "topic": "Quantized LLMs on Apple Silicon: Powering Real-Time Local Scientific Simulation",
+    "file": "html/article-2031-quantized-llms-on-apple-silicon-powering-real-time-local-scientific-simu-20261130-211632.html",
+    "timestamp": "20261130-211632",
+    "full_timestamp": "2026-11-30T21:16:32-08:00",
+    "summary": "Quantized LLMs on Apple Silicon enable real-time local scientific simulations, leveraging unified memory for high-compute tasks.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "local LLM scientific simulation Apple Silicon 2026",
+    "source_count": 12,
+    "tags": "Quantization, Apple Silicon, Scientific AI, Edge Computing",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
