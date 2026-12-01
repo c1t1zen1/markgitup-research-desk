@@ -26688,5 +26688,18 @@
     "source_count": 10,
     "tags": "Sensor Fusion, Generative AI, Environmental Modeling, Real-Time",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2044,
+    "topic": "AI Crypto Bots Adapting to Decentralized Autonomous Organization Governance Shifts",
+    "file": "html/article-2044-ai-crypto-bots-adapting-to-decentralized-autonomous-organization-governa-20261201-101842.html",
+    "timestamp": "20261201-101842",
+    "full_timestamp": "2026-12-01T10:18:42-08:00",
+    "summary": "AI crypto trading bots must evolve beyond simple market scanning to integrate with complex, evolving Decentralized Autonomous Organization governance structures in 2026.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "AI trading bots DAO governance changes 2026",
+    "source_count": 12,
+    "tags": "Crypto, AI, DAO, Decentralization",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
