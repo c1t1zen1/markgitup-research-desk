@@ -26493,5 +26493,18 @@
     "source_count": 12,
     "tags": "mental health, AI therapy, clinical validation, 2026",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2029,
+    "topic": "AI Video’s Next Filmmaking Battleground Is Controllable Camera Continuity",
+    "file": "html/article-2029-ai-videos-next-filmmaking-battleground-is-controllable-camera-continuity-20261130-191413.html",
+    "timestamp": "20261130-191413",
+    "full_timestamp": "2026-11-30T19:14:13-08:00",
+    "summary": "Controllable camera continuity is the next frontier in AI filmmaking, moving beyond simple prompting to ensure consistent character and visual geography across scenes.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "2026 AI filmmaking camera control character continuity studio production news",
+    "source_count": 12,
+    "tags": "AI filmmaking,video generation,shot continuity,camera control",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
