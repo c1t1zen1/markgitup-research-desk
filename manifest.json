@@ -26922,5 +26922,18 @@
     "source_count": 12,
     "tags": "graph AI, mule accounts, instant payments, banking fraud",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2062,
+    "topic": "Local Mac AI Secures Sensitive Corporate Data Without Cloud Exposure",
+    "file": "html/article-2062-local-mac-ai-secures-sensitive-corporate-data-without-cloud-exposure-20261202-040554.html",
+    "timestamp": "20261202-040554",
+    "full_timestamp": "2026-12-02T04:05:54-08:00",
+    "summary": "Local Mac AI may support corporate data sovereignty, but supplied evidence is too thin to prove enterprise security or eliminate cloud exposure.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "on-device LLM enterprise data security macOS 2026",
+    "source_count": 12,
+    "tags": "Enterprise, Data Sovereignty, macOS, LocalAI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
