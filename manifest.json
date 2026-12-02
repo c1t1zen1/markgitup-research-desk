@@ -26883,5 +26883,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, developer tools, Foundation Models",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2059,
+    "topic": "AI Firms Press Congress to Preempt State Laws as Federal Framework Stalls",
+    "file": "html/article-2059-ai-firms-press-congress-to-preempt-state-laws-as-federal-framework-stall-20261202-010443.html",
+    "timestamp": "20261202-010443",
+    "full_timestamp": "2026-12-02T01:04:43-08:00",
+    "summary": "AI companies are pressing Congress for broad federal preemption of state rules, but stalled legislation leaves businesses facing an expanding and uncertain regulatory patchwork.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI companies Congress state law preemption lobbying 2026 federal framework",
+    "source_count": 12,
+    "tags": "AI lobbying, federalism, state regulation, Congress",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
