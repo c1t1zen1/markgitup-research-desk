@@ -27039,5 +27039,18 @@
     "source_count": 12,
     "tags": "MedTech, AI Avatars, Simulation, Healthcare",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2071,
+    "topic": "Metal 4 Driver Changes Put Quantized Mac LLM Performance Under Scrutiny",
+    "file": "html/article-2071-metal-4-driver-changes-put-quantized-mac-llm-performance-under-scrutiny-20261202-130536.html",
+    "timestamp": "20261202-130536",
+    "full_timestamp": "2026-12-02T13:05:36-08:00",
+    "summary": "Supplied evidence points to macOS and Metal compatibility questions, but does not yet prove that driver changes have altered quantized LLM performance in practice.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "macOS 26 Metal 4 llama.cpp quantized model performance regression November 2026",
+    "source_count": 12,
+    "tags": "Metal 4, macOS 26, llama.cpp, quantization",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
