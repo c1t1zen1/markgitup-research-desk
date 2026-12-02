@@ -26896,5 +26896,18 @@
     "source_count": 12,
     "tags": "AI lobbying, federalism, state regulation, Congress",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2060,
+    "topic": "Quantized LLMs Achieve Near-Server Performance on M3 Max for Local Inference",
+    "file": "html/article-2060-quantized-llms-achieve-near-server-performance-on-m3-max-for-local-infer-20261202-020350.html",
+    "timestamp": "20261202-020350",
+    "full_timestamp": "2026-12-02T02:03:50-08:00",
+    "summary": "Available evidence suggests quantized LLM inference on Apple Silicon merits testing, but supplied snippets do not substantiate near-server throughput or reliable M3 Max benchmark results.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "quantized LLM performance M3 Max December 2026",
+    "source_count": 12,
+    "tags": "LLM, Quantization, Apple Silicon, On-Device AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
