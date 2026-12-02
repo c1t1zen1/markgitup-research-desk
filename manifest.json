@@ -27013,5 +27013,18 @@
     "source_count": 10,
     "tags": "mental health AI, chatbots, suicide prevention, regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2069,
+    "topic": "Generative AI for XBRL Tagging Automates Complex Financial Disclosure Mapping",
+    "file": "html/article-2069-generative-ai-for-xbrl-tagging-automates-complex-financial-disclosure-ma-20261202-110349.html",
+    "timestamp": "20261202-110349",
+    "full_timestamp": "2026-12-02T11:03:49-08:00",
+    "summary": "Generative AI may streamline XBRL tagging by suggesting disclosure mappings, but mandated accuracy, human review, filer accountability, and taxonomy limits remain central.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "Generative AI XBRL tagging automation 2026",
+    "source_count": 12,
+    "tags": "XBRL, Financial Reporting, Generative AI, Compliance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
