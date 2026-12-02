@@ -27026,5 +27026,18 @@
     "source_count": 12,
     "tags": "XBRL, Financial Reporting, Generative AI, Compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2070,
+    "topic": "AI Avatars in Personalized Medical Training: Next-Gen Patient Simulation",
+    "file": "html/article-2070-ai-avatars-in-personalized-medical-training-next-gen-patient-simulation-20261202-120352.html",
+    "timestamp": "20261202-120352",
+    "full_timestamp": "2026-12-02T12:03:52-08:00",
+    "summary": "AI avatars could personalize medical rehearsal, but the supplied evidence supports only a cautious case for simulation potential—not clinical effectiveness or deployment readiness.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "AI virtual presenters medical training 2026",
+    "source_count": 12,
+    "tags": "MedTech, AI Avatars, Simulation, Healthcare",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
