@@ -26909,5 +26909,18 @@
     "source_count": 12,
     "tags": "LLM, Quantization, Apple Silicon, On-Device AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2061,
+    "topic": "Banks Deploy Graph AI to Disrupt Mule-Account Networks Behind Instant-Payment Fraud",
+    "file": "html/article-2061-banks-deploy-graph-ai-to-disrupt-mule-account-networks-behind-instant-pa-20261202-030443.html",
+    "timestamp": "20261202-030443",
+    "full_timestamp": "2026-12-02T03:04:43-08:00",
+    "summary": "Banks are turning from isolated transaction rules toward graph-based AI that maps connected accounts, devices, and payment flows to expose coordinated mule networks.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "2026 banks graph AI mule account networks instant payment fraud",
+    "source_count": 12,
+    "tags": "graph AI, mule accounts, instant payments, banking fraud",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
