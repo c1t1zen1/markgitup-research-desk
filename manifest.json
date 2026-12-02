@@ -26766,5 +26766,18 @@
     "source_count": 12,
     "tags": "macOS, AI agents, privacy, file security",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2050,
+    "topic": "AI Home Assistants Turn Voice Commands Into Autonomous Household Safety Decisions",
+    "file": "html/article-2050-ai-home-assistants-turn-voice-commands-into-autonomous-household-safety-20261201-160439.html",
+    "timestamp": "20261201-160439",
+    "full_timestamp": "2026-12-01T16:04:39-08:00",
+    "summary": "The supplied evidence does not establish autonomous home safety decisions, leaving product capability, accountability, and real-world performance unverified.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "2026 smart home AI agent safety liability voice control incidents",
+    "source_count": 12,
+    "tags": "home assistants, AI safety, voice control",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
