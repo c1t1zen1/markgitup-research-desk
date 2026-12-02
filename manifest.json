@@ -26792,5 +26792,18 @@
     "source_count": 12,
     "tags": "Synthetic Identity, Behavioral Biometrics, AML, FinTech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2052,
+    "topic": "Generative AI Audits Mandated for ESG Reporting Compliance in 2026",
+    "file": "html/article-2052-generative-ai-audits-mandated-for-esg-reporting-compliance-in-2026-20261201-180352.html",
+    "timestamp": "20261201-180352",
+    "full_timestamp": "2026-12-01T18:03:52-08:00",
+    "summary": "Available evidence points toward stronger AI governance for ESG disclosures in 2026, but does not establish a universal mandate for generative-AI audits or provenance rules.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "AI audit requirements for ESG financial reporting 2026",
+    "source_count": 12,
+    "tags": "ESG, AI Governance, Financial Reporting, Regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
