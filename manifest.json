@@ -26948,5 +26948,18 @@
     "source_count": 12,
     "tags": "Diplomacy, Synthetic Media, Geopolitics, Trust",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2064,
+    "topic": "AI Models Adapt to Micro-Cap Volatility Using Decentralized On-Chain Data Feeds",
+    "file": "html/article-2064-ai-models-adapt-to-micro-cap-volatility-using-decentralized-on-chain-dat-20261202-060404.html",
+    "timestamp": "20261202-060404",
+    "full_timestamp": "2026-12-02T06:04:04-08:00",
+    "summary": "AI may improve micro-cap analysis by combining machine learning with real-time, decentralized data, but supplied evidence offers more promise than proof.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI stock prediction decentralized on-chain data 2026",
+    "source_count": 12,
+    "tags": "DeFi, MicroCap, AI, Blockchain",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
