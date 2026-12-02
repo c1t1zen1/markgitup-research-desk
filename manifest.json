@@ -26961,5 +26961,18 @@
     "source_count": 12,
     "tags": "DeFi, MicroCap, AI, Blockchain",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2065,
+    "topic": "AI Smart Home Hubs Face New Interoperability Battle Over Matter Device Control",
+    "file": "html/article-2065-ai-smart-home-hubs-face-new-interoperability-battle-over-matter-device-c-20261202-070441.html",
+    "timestamp": "20261202-070441",
+    "full_timestamp": "2026-12-02T07:04:41-08:00",
+    "summary": "AI-powered Matter hubs promise simpler cross-brand control, but uneven capabilities, permissions, and vendor implementations keep interoperability from becoming seamless.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "2026 AI smart home Matter interoperability hub device control news",
+    "source_count": 12,
+    "tags": "Matter, interoperability, smart hubs, home automation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
