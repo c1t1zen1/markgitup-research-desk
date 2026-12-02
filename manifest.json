@@ -26935,5 +26935,18 @@
     "source_count": 12,
     "tags": "Enterprise, Data Sovereignty, macOS, LocalAI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2063,
+    "topic": "AI-Driven Deepfakes Challenge International Diplomatic Trust in 2026",
+    "file": "html/article-2063-ai-driven-deepfakes-challenge-international-diplomatic-trust-in-2026-20261202-050404.html",
+    "timestamp": "20261202-050404",
+    "full_timestamp": "2026-12-02T05:04:04-08:00",
+    "summary": "Convincing synthetic audio and video could erode diplomatic confidence, delay crisis response, and make verification—not merely information control—central to international relations in 2026.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "AI deepfake diplomatic communication verification 2026",
+    "source_count": 12,
+    "tags": "Diplomacy, Synthetic Media, Geopolitics, Trust",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
