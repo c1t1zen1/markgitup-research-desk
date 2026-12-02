@@ -27000,5 +27000,18 @@
     "source_count": 12,
     "tags": "hedge funds, prompt injection, AI security, investment research",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2068,
+    "topic": "Mental Health Chatbots Face New Suicide-Safety Evaluation Rules and Liability Pressure",
+    "file": "html/article-2068-mental-health-chatbots-face-new-suicide-safety-evaluation-rules-and-liab-20261202-100444.html",
+    "timestamp": "20261202-100444",
+    "full_timestamp": "2026-12-02T10:04:44-08:00",
+    "summary": "Supplied evidence defines mental health but does not substantiate new chatbot suicide-safety rules, evaluations, or liability developments.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "mental health chatbot suicide safety evaluation regulation liability 2026",
+    "source_count": 10,
+    "tags": "mental health AI, chatbots, suicide prevention, regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
