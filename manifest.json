@@ -26805,5 +26805,18 @@
     "source_count": 12,
     "tags": "ESG, AI Governance, Financial Reporting, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2053,
+    "topic": "Global Regulatory Divergence Shapes Future of Cross-Border Synthetic Media Use",
+    "file": "html/article-2053-global-regulatory-divergence-shapes-future-of-cross-border-synthetic-med-20261201-190359.html",
+    "timestamp": "20261201-190359",
+    "full_timestamp": "2026-12-01T19:03:59-08:00",
+    "summary": "Divergent EU, US, and emerging national approaches could make cross-border synthetic-media compliance a jurisdiction-by-jurisdiction governance problem.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU vs US synthetic media regulation divergence 2026",
+    "source_count": 12,
+    "tags": "AI law, cross-border, synthetic media, regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
