@@ -26857,5 +26857,18 @@
     "source_count": 12,
     "tags": "voter integrity, AI regulation, political communication, state law",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2057,
+    "topic": "Real-Time AI Avatars Powering Immersive Industrial Remote Assistance in 2026",
+    "file": "html/article-2057-real-time-ai-avatars-powering-immersive-industrial-remote-assistance-in-20261201-230400.html",
+    "timestamp": "20261201-230400",
+    "full_timestamp": "2026-12-01T23:04:00-08:00",
+    "summary": "Real-time AI avatars could extend remote industrial assistance beyond video calls, but the supplied evidence supports a cautious projection rather than proof of 2026 deployment readiness.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "AI video avatars industrial remote assistance 2026",
+    "source_count": 12,
+    "tags": "Industrial AI, Digital Twin, Remote Work, Real-Time Video",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
