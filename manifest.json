@@ -26974,5 +26974,18 @@
     "source_count": 12,
     "tags": "Matter, interoperability, smart hubs, home automation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2066,
+    "topic": "macOS Native AI Integrates with Core System Services for Enhanced User Privacy",
+    "file": "html/article-2066-macos-native-ai-integrates-with-core-system-services-for-enhanced-user-p-20261202-080358.html",
+    "timestamp": "20261202-080358",
+    "full_timestamp": "2026-12-02T08:03:58-08:00",
+    "summary": "Apple’s macOS AI is moving beyond standalone applications toward system-level integration, promising stronger privacy controls while raising new questions about agent permissions and transparency.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS on-device AI system integration privacy 2026",
+    "source_count": 12,
+    "tags": "macOS, LocalAI, Privacy, AppleSilicon",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
