@@ -26779,5 +26779,18 @@
     "source_count": 12,
     "tags": "home assistants, AI safety, voice control",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2051,
+    "topic": "AI Detects Synthetic Identity Fraud Using Behavioral Biometrics in Digital Onboarding",
+    "file": "html/article-2051-ai-detects-synthetic-identity-fraud-using-behavioral-biometrics-in-digit-20261201-170349.html",
+    "timestamp": "20261201-170349",
+    "full_timestamp": "2026-12-01T17:03:49-08:00",
+    "summary": "Behavioral biometrics could help banks identify synthetic identities during digital onboarding by analyzing human interaction signals before transaction patterns reveal fraud.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "AI synthetic identity fraud behavioral biometrics banking 2026",
+    "source_count": 12,
+    "tags": "Synthetic Identity, Behavioral Biometrics, AML, FinTech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
