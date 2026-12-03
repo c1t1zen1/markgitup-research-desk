@@ -27299,5 +27299,18 @@
     "source_count": 11,
     "tags": "Quantum, Intelligence, Encryption, National Security",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2091,
+    "topic": "Generative Video Meets IP Law: Copyright Battles Over AI Training Data Intensify",
+    "file": "html/article-2091-generative-video-meets-ip-law-copyright-battles-over-ai-training-data-in-20261203-090400.html",
+    "timestamp": "20261203-090400",
+    "full_timestamp": "2026-12-03T09:04:00-08:00",
+    "summary": "Copyright disputes over AI training data are expanding, but the supplied evidence shows a fragmented legal landscape rather than settled rules for generative video.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI video copyright training data lawsuits 2026",
+    "source_count": 12,
+    "tags": "AI, Copyright, GenerativeVideo, IPLaw",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
