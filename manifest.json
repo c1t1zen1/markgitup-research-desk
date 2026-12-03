@@ -27130,5 +27130,18 @@
     "source_count": 12,
     "tags": "EU AI Act, Deepfake, Regulation, Media",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2078,
+    "topic": "Ephemeral AI Video Trends: Short-Form Content Adapts to Real-Time Digital Rights Management",
+    "file": "html/article-2078-ephemeral-ai-video-trends-short-form-content-adapts-to-real-time-digital-20261202-200357.html",
+    "timestamp": "20261202-200357",
+    "full_timestamp": "2026-12-02T20:03:57-08:00",
+    "summary": "AI short-form video is entering a rights-management frontier, but supplied evidence supports DRM basics and controversy—not claims of real-time, AI-specific regulation or deployment.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "AI short video digital rights management 2026",
+    "source_count": 12,
+    "tags": "AI video, DRM, social media, copyright",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
