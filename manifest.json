@@ -27273,5 +27273,18 @@
     "source_count": 12,
     "tags": "FinTech, AI Security, Zero Trust, Fraud Detection",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2089,
+    "topic": "Optimizing Quantized LLMs for Next-Gen Spatial Computing on Apple Silicon",
+    "file": "html/article-2089-optimizing-quantized-llms-for-next-gen-spatial-computing-on-apple-silico-20261203-070404.html",
+    "timestamp": "20261203-070404",
+    "full_timestamp": "2026-12-03T07:04:04-08:00",
+    "summary": "Quantized LLMs could make Apple Silicon spatial-computing experiences more private and responsive, but current evidence supports cautious optimization—not confident claims about immersive deployment.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "quantized LLM spatial computing M4 performance 2026",
+    "source_count": 12,
+    "tags": "Spatial Computing, Quantization, Apple Silicon, LLMs",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
