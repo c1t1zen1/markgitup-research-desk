@@ -27182,5 +27182,18 @@
     "source_count": 12,
     "tags": "VideoAI, DigitalRights, Watermarking, MediaEthics",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2082,
+    "topic": "AI Video Models Battle Over Long-Horizon Character Consistency Benchmarks",
+    "file": "html/article-2082-ai-video-models-battle-over-long-horizon-character-consistency-benchmark-20261203-000439.html",
+    "timestamp": "20261203-000439",
+    "full_timestamp": "2026-12-03T00:04:39-08:00",
+    "summary": "As AI video competition shifts beyond visual polish, emerging consistency benchmarks may determine which models can sustain characters, objects, and worlds across extended narratives.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "2026 AI video model character consistency benchmark long duration generation",
+    "source_count": 12,
+    "tags": "AI video, model benchmarks, character consistency",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
