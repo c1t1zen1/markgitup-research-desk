@@ -27234,5 +27234,18 @@
     "source_count": 12,
     "tags": "HFT, LLM, Market Microstructure, FinTech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2086,
+    "topic": "AI Forecasting Models Turn Earnings-Call Language Into Real-Time Options Volatility Signals",
+    "file": "html/article-2086-ai-forecasting-models-turn-earnings-call-language-into-real-time-options-20261203-040445.html",
+    "timestamp": "20261203-040445",
+    "full_timestamp": "2026-12-03T04:04:45-08:00",
+    "summary": "Multimodal AI may translate earnings-call sentiment, guidance changes, and financial context into real-time forecasts of options-market volatility, but supplied evidence remains early and limited.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "2026 AI earnings call sentiment options volatility forecasting models finance",
+    "source_count": 12,
+    "tags": "earnings analysis,options markets,financial AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
