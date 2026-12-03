@@ -27247,5 +27247,18 @@
     "source_count": 12,
     "tags": "earnings analysis,options markets,financial AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2087,
+    "topic": "Edge AI Security Protocols Harden Smart Home Against Quantum-Resistant Threats",
+    "file": "html/article-2087-edge-ai-security-protocols-harden-smart-home-against-quantum-resistant-t-20261203-050355.html",
+    "timestamp": "20261203-050355",
+    "full_timestamp": "2026-12-03T05:03:55-08:00",
+    "summary": "Distributed edge AI can strengthen smart-home security, but quantum-resistant protection remains a forward-looking requirement constrained by thin, uneven evidence.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "quantum-resistant security smart home 2026",
+    "source_count": 12,
+    "tags": "EdgeAI, QuantumSecurity, SmartHome, IoT",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
