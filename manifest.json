@@ -27351,5 +27351,18 @@
     "source_count": 12,
     "tags": "AI dubbing, localization, lip synchronization",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2095,
+    "topic": "AI Campaign Tools Face Scrutiny Over Voter Data Access in 2026",
+    "file": "html/article-2095-ai-campaign-tools-face-scrutiny-over-voter-data-access-in-2026-20261203-131618.html",
+    "timestamp": "20261203-131618",
+    "full_timestamp": "2026-12-03T13:16:18-08:00",
+    "summary": "Scrutiny mounts over AI campaign tools accessing granular voter data, prompting debate on ethical and legal boundaries for 2026 US elections.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "AI political micro-targeting data privacy 2026",
+    "source_count": 12,
+    "tags": "AI ethics, US elections, data privacy, campaign finance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
