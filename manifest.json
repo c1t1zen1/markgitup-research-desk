@@ -27078,5 +27078,18 @@
     "source_count": 12,
     "tags": "M4, Multimodal AI, Edge Computing, Healthcare",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2074,
+    "topic": "Regulators Scrutinize AI Trading Bots for Market Manipulation Risks in Q4 2026",
+    "file": "html/article-2074-regulators-scrutinize-ai-trading-bots-for-market-manipulation-risks-in-q-20261202-160353.html",
+    "timestamp": "20261202-160353",
+    "full_timestamp": "2026-12-02T16:03:53-08:00",
+    "summary": "Regulatory scrutiny is moving toward oversight of automated crypto trading, but supplied evidence remains thin, secondary, and insufficient to confirm specific Q4 2026 enforcement actions.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "AI crypto trading bot regulatory scrutiny December 2026",
+    "source_count": 12,
+    "tags": "AI, Crypto, Regulation, Finance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
