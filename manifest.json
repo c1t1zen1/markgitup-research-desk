@@ -27312,5 +27312,18 @@
     "source_count": 12,
     "tags": "AI, Copyright, GenerativeVideo, IPLaw",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2092,
+    "topic": "Verifying AI-Generated ESG Data: New Regulatory Standards Emerge for Financial Audits",
+    "file": "html/article-2092-verifying-ai-generated-esg-data-new-regulatory-standards-emerge-for-fina-20261203-102044.html",
+    "timestamp": "20261203-102044",
+    "full_timestamp": "2026-12-03T10:20:44-08:00",
+    "summary": "New 2026 regulatory standards mandate enhanced verification for AI-generated ESG data, shifting reporting from voluntary to mandatory compliance.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "AI generated ESG data verification standards 2026",
+    "source_count": 12,
+    "tags": "ESG, AI Audit, Financial Reporting, Regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
