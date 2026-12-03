@@ -27325,5 +27325,18 @@
     "source_count": 12,
     "tags": "ESG, AI Audit, Financial Reporting, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2093,
+    "topic": "AI Video Models Adapting to Global Digital Sovereignty and Data Residency Laws",
+    "file": "html/article-2093-ai-video-models-adapting-to-global-digital-sovereignty-and-data-residenc-20261203-110401.html",
+    "timestamp": "20261203-110401",
+    "full_timestamp": "2026-12-03T11:04:01-08:00",
+    "summary": "AI video deployment is becoming a jurisdictional engineering problem, with residency controls, transfer rules, and sovereign architectures shaping where models can operate.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "AI video generation data residency compliance 2026",
+    "source_count": 12,
+    "tags": "Digital Sovereignty, Data Residency, AI Compliance, Global Tech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
