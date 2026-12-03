@@ -27221,5 +27221,18 @@
     "source_count": 12,
     "tags": "FEC, AI regulation, elections, micro-targeting",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2085,
+    "topic": "LLMs Adapt to Real-Time Market Microstructure Data for Ultra-Low Latency Trading",
+    "file": "html/article-2085-llms-adapt-to-real-time-market-microstructure-data-for-ultra-low-latency-20261203-032041.html",
+    "timestamp": "20261203-032041",
+    "full_timestamp": "2026-12-03T03:20:41-08:00",
+    "summary": "LLMs are adapting to real-time market microstructure data, moving beyond research to enable ultra-low latency, context-aware trading signals.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "LLMs real-time market microstructure trading 2026",
+    "source_count": 12,
+    "tags": "HFT, LLM, Market Microstructure, FinTech",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
