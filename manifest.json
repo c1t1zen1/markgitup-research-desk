@@ -27208,5 +27208,18 @@
     "source_count": 12,
     "tags": "HDR, Broadcast, GenerativeAI, Filmmaking",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2084,
+    "topic": "Federal Election Commission Scrutinizes AI-Generated Micro-Targeting in 2026 Campaigns",
+    "file": "html/article-2084-federal-election-commission-scrutinizes-ai-generated-micro-targeting-in-20261203-022024.html",
+    "timestamp": "20261203-022024",
+    "full_timestamp": "2026-12-03T02:20:24-08:00",
+    "summary": "FEC scrutiny on AI micro-targeting in 2026 campaigns is anticipated, driven by evolving disclosure rules and regulatory consideration.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FEC AI micro-targeting campaign disclosure 2026",
+    "source_count": 12,
+    "tags": "FEC, AI regulation, elections, micro-targeting",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
