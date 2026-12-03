@@ -27338,5 +27338,18 @@
     "source_count": 12,
     "tags": "Digital Sovereignty, Data Residency, AI Compliance, Global Tech",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2094,
+    "topic": "AI Dubbing Tools Push Video Post-Production Toward Multilingual Release Pipelines",
+    "file": "html/article-2094-ai-dubbing-tools-push-video-post-production-toward-multilingual-release-20261203-120643.html",
+    "timestamp": "20261203-120643",
+    "full_timestamp": "2026-12-03T12:06:43-08:00",
+    "summary": "Generative dubbing combines translation, voice synthesis, and lip synchronization into localization pipelines that could make multilingual video releases faster and more scalable.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "2026 AI dubbing lip sync video post-production studio rollout",
+    "source_count": 12,
+    "tags": "AI dubbing, localization, lip synchronization",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
