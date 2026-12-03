@@ -27156,5 +27156,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, LLM, Edge AI, Enterprise",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2080,
+    "topic": "US Intelligence Agencies Integrate Federated Learning for Privacy-Preserving Surveillance Data",
+    "file": "html/article-2080-us-intelligence-agencies-integrate-federated-learning-for-privacy-preser-20261202-221904.html",
+    "timestamp": "20261202-221904",
+    "full_timestamp": "2026-12-02T22:19:04-08:00",
+    "summary": "Federated Learning enables US intelligence to process surveillance data locally, enhancing privacy while overcoming centralization limitations in AI.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "federated learning US intelligence surveillance 2026",
+    "source_count": 12,
+    "tags": "federated learning, intelligence, privacy, surveillance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
