@@ -27195,5 +27195,18 @@
     "source_count": 12,
     "tags": "AI video, model benchmarks, character consistency",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2083,
+    "topic": "AI Video Generation Meets Broadcast Standards: New HDR Workflow Integration",
+    "file": "html/article-2083-ai-video-generation-meets-broadcast-standards-new-hdr-workflow-integrati-20261203-010352.html",
+    "timestamp": "20261203-010352",
+    "full_timestamp": "2026-12-03T01:03:52-08:00",
+    "summary": "Generative video is moving toward HDR-aware production, but supplied evidence supports a workflow claim—not yet a proven broadcast-standard transformation.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI video generation HDR broadcast workflow 2026",
+    "source_count": 12,
+    "tags": "HDR, Broadcast, GenerativeAI, Filmmaking",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
