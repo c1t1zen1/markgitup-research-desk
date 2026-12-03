@@ -27377,5 +27377,18 @@
     "source_count": 12,
     "tags": "AI, MentalHealth, Privacy, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2097,
+    "topic": "Autonomous AI Agents Managing Complex, Multi-Modal Software Development Lifecycles",
+    "file": "html/article-2097-autonomous-ai-agents-managing-complex-multi-modal-software-development-l-20261203-150359.html",
+    "timestamp": "20261203-150359",
+    "full_timestamp": "2026-12-03T15:03:59-08:00",
+    "summary": "AI coding agents are moving from isolated code generation toward coordinated software delivery, but supplied evidence supports an emerging direction more strongly than proven autonomy.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous ai code agents multi-modal software lifecycle 2026",
+    "source_count": 12,
+    "tags": "AI Agents, Software Engineering, Multi-Modal, DevOps",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
