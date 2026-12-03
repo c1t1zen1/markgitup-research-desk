@@ -27143,5 +27143,18 @@
     "source_count": 12,
     "tags": "AI video, DRM, social media, copyright",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2079,
+    "topic": "Optimizing Apple Silicon for LLM Fine-Tuning on Local Enterprise Data",
+    "file": "html/article-2079-optimizing-apple-silicon-for-llm-fine-tuning-on-local-enterprise-data-20261202-210405.html",
+    "timestamp": "20261202-210405",
+    "full_timestamp": "2026-12-02T21:04:05-08:00",
+    "summary": "Local Apple Silicon fine-tuning promises stronger data control, but supplied evidence supports only a cautious case for MLX, LoRA, and unified-memory workflows.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple Silicon local LLM fine-tuning enterprise data 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, LLM, Edge AI, Enterprise",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
