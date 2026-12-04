@@ -27650,5 +27650,18 @@
     "source_count": 12,
     "tags": "agentic AI, financial close, accounting controls, CFO technology",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2118,
+    "topic": "AI Video Models Adapting to Dynamic 3D Spatial Computing Environments",
+    "file": "html/article-2118-ai-video-models-adapting-to-dynamic-3d-spatial-computing-environments-20261204-120546.html",
+    "timestamp": "20261204-120546",
+    "full_timestamp": "2026-12-04T12:05:46-08:00",
+    "summary": "AI video research is moving toward 3D-aware workflows, but supplied evidence supports broad generation claims—not yet verified, real-time, temporally coherent production inside visionOS-like environments.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "AI video generation 3D spatial computing integration 2026",
+    "source_count": 12,
+    "tags": "Spatial Computing, 3D Video, AI Generation, VisionOS",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
