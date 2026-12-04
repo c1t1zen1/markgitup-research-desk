@@ -27416,5 +27416,18 @@
     "source_count": 12,
     "tags": "AI, Lobbying, Regulation, Washington",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2100,
+    "topic": "M Series LLMs Power On-Device Mental Health Support in Private Settings",
+    "file": "html/article-2100-m-series-llms-power-on-device-mental-health-support-in-private-settings-20261203-180601.html",
+    "timestamp": "20261203-180601",
+    "full_timestamp": "2026-12-03T18:06:01-08:00",
+    "summary": "Local Apple Silicon inference could support private mental-health conversations, but supplied evidence covers hardware capability—not clinical safety, efficacy, or privacy outcomes.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple Silicon local mental health LLM privacy 2026",
+    "source_count": 12,
+    "tags": "LLM, Apple Silicon, Mental Health, Edge AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
