@@ -27572,5 +27572,18 @@
     "source_count": 10,
     "tags": "EU AI Act, Enterprise AI, Video Avatars, Compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2112,
+    "topic": "AI Algorithmic Bias in Micro-Cap Stock Trading Sparks Regulatory Review",
+    "file": "html/article-2112-ai-algorithmic-bias-in-micro-cap-stock-trading-sparks-regulatory-review-20261204-060710.html",
+    "timestamp": "20261204-060710",
+    "full_timestamp": "2026-12-04T06:07:10-08:00",
+    "summary": "Thin public evidence points to growing scrutiny of algorithmic trading, but supplied sources do not establish a confirmed review targeting bias in high-frequency micro-cap trading.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "algorithmic bias micro-cap stock trading 2026",
+    "source_count": 12,
+    "tags": "AI, FinTech, Regulation, Bias",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
