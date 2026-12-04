@@ -27546,5 +27546,18 @@
     "source_count": 10,
     "tags": "voice cloning, robocalls, telecom regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2110,
+    "topic": "AI Video Integration Challenges Broadcast Adherence to ATSC 3.0 Standards",
+    "file": "html/article-2110-ai-video-integration-challenges-broadcast-adherence-to-atsc-3-0-standard-20261204-042418.html",
+    "timestamp": "20261204-042418",
+    "full_timestamp": "2026-12-04T04:24:18-08:00",
+    "summary": "Integrating AI-generated video into ATSC 3.0 broadcast standards presents technical challenges, as the standard itself is a distinct, incompatible system.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "AI generated video ATSC 3.0 compliance challenges 2026",
+    "source_count": 12,
+    "tags": "ATSC 3.0, broadcast, AI video, standards",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
