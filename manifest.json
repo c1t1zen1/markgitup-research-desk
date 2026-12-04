@@ -27585,5 +27585,18 @@
     "source_count": 12,
     "tags": "AI, FinTech, Regulation, Bias",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2113,
+    "topic": "Energy Grid AI Predicts Micro-Outages Using Hyper-Local Sensor Data",
+    "file": "html/article-2113-energy-grid-ai-predicts-micro-outages-using-hyper-local-sensor-data-20261204-072053.html",
+    "timestamp": "20261204-072053",
+    "full_timestamp": "2026-12-04T07:20:53-08:00",
+    "summary": "AI is enabling utility-scale grid resilience by predicting micro-outages using advanced data analysis, shifting energy management from reactive to predictive.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "AI smart home energy grid micro-outage prediction 2026",
+    "source_count": 12,
+    "tags": "Smart Grid, Energy AI, Edge Computing, Resilience",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
