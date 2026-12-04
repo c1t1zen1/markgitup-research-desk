@@ -27598,5 +27598,18 @@
     "source_count": 12,
     "tags": "Smart Grid, Energy AI, Edge Computing, Resilience",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2114,
+    "topic": "AI Fraud Detection Adapts to Real-Time Quantum-Resistant Cryptography in Banking",
+    "file": "html/article-2114-ai-fraud-detection-adapts-to-real-time-quantum-resistant-cryptography-in-20261204-080515.html",
+    "timestamp": "20261204-080515",
+    "full_timestamp": "2026-12-04T08:05:15-08:00",
+    "summary": "Banks must add quantum-resistant cryptography without slowing fraud controls, but supplied evidence shows urgency and opportunity—not yet a proven blueprint for real-time deployment.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "quantum-resistant cryptography banking fraud detection 2026",
+    "source_count": 12,
+    "tags": "Quantum Security, FinTech, Fraud Detection, Cryptography",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
