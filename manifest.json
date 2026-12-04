@@ -27689,5 +27689,18 @@
     "source_count": 12,
     "tags": "synthetic media, copyright, provenance, digital rights",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2121,
+    "topic": "AI Legal Assistants Navigating Global Data Sovereignty in Cross-Border Litigation",
+    "file": "html/article-2121-ai-legal-assistants-navigating-global-data-sovereignty-in-cross-border-l-20261204-150533.html",
+    "timestamp": "20261204-150533",
+    "full_timestamp": "2026-12-04T15:05:33-08:00",
+    "summary": "Cross-border litigation turns AI legal assistance into a sovereignty test: firms must control where client data, models, and processing move before speed becomes compliance exposure.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "AI legal data sovereignty cross-border litigation 2026",
+    "source_count": 12,
+    "tags": "Data Sovereignty, LegalTech, Cross-Border, AI Compliance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
