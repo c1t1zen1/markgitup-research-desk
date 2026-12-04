@@ -27663,5 +27663,18 @@
     "source_count": 12,
     "tags": "Spatial Computing, 3D Video, AI Generation, VisionOS",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2119,
+    "topic": "KV-Cache Compression Reframes M-Series Macs’ Long-Context LLM Inference Limits",
+    "file": "html/article-2119-kv-cache-compression-reframes-m-series-macs-long-context-llm-inference-l-20261204-130656.html",
+    "timestamp": "20261204-130656",
+    "full_timestamp": "2026-12-04T13:06:56-08:00",
+    "summary": "KV-cache compression could shift M-series long-context inference from raw capacity limits toward quality, energy, and thermal tradeoffs—but supplied evidence does not prove sustained Mac gains.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple Silicon KV cache compression long context LLM benchmark 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, KV cache, long context, LLM inference",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
