@@ -27507,5 +27507,18 @@
     "source_count": 12,
     "tags": "Deepfake, IP Law, Corporate Security, Regulation",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2107,
+    "topic": "macOS Native ML Frameworks Accelerate Edge AI for Localized Workflow Automation",
+    "file": "html/article-2107-macos-native-ml-frameworks-accelerate-edge-ai-for-localized-workflow-aut-20261204-011936.html",
+    "timestamp": "20261204-011936",
+    "full_timestamp": "2026-12-04T01:19:36-08:00",
+    "summary": "Apple's native ML frameworks, like MLX and Foundation Models, enable powerful, localized workflow automation directly on macOS.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS native machine learning frameworks 2026",
+    "source_count": 12,
+    "tags": "macOS, Edge AI, Local ML, Apple Silicon",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
