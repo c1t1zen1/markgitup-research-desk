@@ -27611,5 +27611,18 @@
     "source_count": 12,
     "tags": "Quantum Security, FinTech, Fraud Detection, Cryptography",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2115,
+    "topic": "Optimizing Core ML for Next-Gen Spatial Computing on Apple Silicon",
+    "file": "html/article-2115-optimizing-core-ml-for-next-gen-spatial-computing-on-apple-silicon-20261204-090548.html",
+    "timestamp": "20261204-090548",
+    "full_timestamp": "2026-12-04T09:05:48-08:00",
+    "summary": "Core ML’s spatial-computing opportunity is promising but under-specified: supplied evidence points to sensor, data, graphics, latency, and on-device deployment pressures—not proven Apple hardware benchmarks.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Core ML spatial computing optimization 2026",
+    "source_count": 12,
+    "tags": "Spatial Computing, Core ML, Apple Silicon, Edge AI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
