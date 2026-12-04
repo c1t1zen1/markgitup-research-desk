@@ -27455,5 +27455,18 @@
     "source_count": 12,
     "tags": "DeFi, AI Agents, Crypto, Cross-Chain",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2103,
+    "topic": "Mac AI Apps Race to Prove Local Inference Beats Cloud Privacy Claims",
+    "file": "html/article-2103-mac-ai-apps-race-to-prove-local-inference-beats-cloud-privacy-claims-20261203-210440.html",
+    "timestamp": "20261203-210440",
+    "full_timestamp": "2026-12-03T21:04:40-08:00",
+    "summary": "Independent Mac AI apps face a proof problem: local inference claims matter only when telemetry, audits, and data-flow controls make privacy independently verifiable.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "macOS local AI app privacy telemetry audit 2026",
+    "source_count": 12,
+    "tags": "macOS, local AI, privacy, telemetry",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
