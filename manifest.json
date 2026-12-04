@@ -27676,5 +27676,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, KV cache, long context, LLM inference",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2120,
+    "topic": "Synthetic Media Provenance Tracking Meets Digital Copyright Enforcement in 2026",
+    "file": "html/article-2120-synthetic-media-provenance-tracking-meets-digital-copyright-enforcement-20261204-140557.html",
+    "timestamp": "20261204-140557",
+    "full_timestamp": "2026-12-04T14:05:57-08:00",
+    "summary": "Content provenance standards may strengthen copyright evidence around synthetic media, but supplied sources show an authentication layer—not a complete, jurisdiction-specific test for ownership or infringement.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "digital content provenance synthetic media copyright 2026",
+    "source_count": 12,
+    "tags": "synthetic media, copyright, provenance, digital rights",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
