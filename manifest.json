@@ -27390,5 +27390,18 @@
     "source_count": 12,
     "tags": "AI Agents, Software Engineering, Multi-Modal, DevOps",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2098,
+    "topic": "AI-Driven Contract Analysis Navigates Evolving Global Data Localization Mandates",
+    "file": "html/article-2098-ai-driven-contract-analysis-navigates-evolving-global-data-localization-20261203-160359.html",
+    "timestamp": "20261203-160359",
+    "full_timestamp": "2026-12-03T16:03:59-08:00",
+    "summary": "AI contract analysis is shifting toward residency-aware architectures, but supplied evidence supports cautious forecasts—not verified claims about specific 2026 data-localization laws.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "AI contract analysis data localization 2026",
+    "source_count": 12,
+    "tags": "LegalTech, DataSovereignty, AICompliance, GlobalLaw",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
