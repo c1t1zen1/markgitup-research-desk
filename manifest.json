@@ -27429,5 +27429,18 @@
     "source_count": 12,
     "tags": "LLM, Apple Silicon, Mental Health, Edge AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2101,
+    "topic": "Synthetic Short-Form Video Authenticity Challenges Platform Content Moderation in 2026",
+    "file": "html/article-2101-synthetic-short-form-video-authenticity-challenges-platform-content-mode-20261203-190402.html",
+    "timestamp": "20261203-190402",
+    "full_timestamp": "2026-12-03T19:04:02-08:00",
+    "summary": "Synthetic short-form video is outrunning platform detection, exposing the limits of watermarking and increasing pressure for proactive authentication standards.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "AI synthetic video detection social media 2026",
+    "source_count": 12,
+    "tags": "deepfake, content moderation, synthetic media, social media",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
