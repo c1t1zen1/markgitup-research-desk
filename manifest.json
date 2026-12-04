@@ -27520,5 +27520,18 @@
     "source_count": 12,
     "tags": "macOS, Edge AI, Local ML, Apple Silicon",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2108,
+    "topic": "Real-Time Emotional Fidelity in AI Avatars for Remote Healthcare Consultations",
+    "file": "html/article-2108-real-time-emotional-fidelity-in-ai-avatars-for-remote-healthcare-consult-20261204-022213.html",
+    "timestamp": "20261204-022213",
+    "full_timestamp": "2026-12-04T02:22:13-08:00",
+    "summary": "Real-time emotional fidelity in AI avatars is crucial for enhancing empathy and accessibility in remote healthcare consultations.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "AI avatar emotional fidelity healthcare 2026",
+    "source_count": 12,
+    "tags": "AI avatars, telehealth, emotional AI, healthcare",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
