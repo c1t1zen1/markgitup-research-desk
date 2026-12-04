@@ -27481,5 +27481,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, LLM, Spatial Audio, On-Device AI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2105,
+    "topic": "AI Deepfakes Targeting Local Elections: New Verification Standards Emerge",
+    "file": "html/article-2105-ai-deepfakes-targeting-local-elections-new-verification-standards-emerge-20261203-231926.html",
+    "timestamp": "20261203-231926",
+    "full_timestamp": "2026-12-03T23:19:26-08:00",
+    "summary": "Localized 2026 elections face AI deepfake threats; new verification standards are emerging to safeguard local democratic processes.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "AI misinformation local election verification 2026",
+    "source_count": 12,
+    "tags": "deepfake, election integrity, verification, local politics",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
