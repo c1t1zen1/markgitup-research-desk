@@ -27403,5 +27403,18 @@
     "source_count": 12,
     "tags": "LegalTech, DataSovereignty, AICompliance, GlobalLaw",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2099,
+    "topic": "AI Lobbying Transparency Demands New Disclosure Rules in Washington Policy",
+    "file": "html/article-2099-ai-lobbying-transparency-demands-new-disclosure-rules-in-washington-poli-20261203-170353.html",
+    "timestamp": "20261203-170353",
+    "full_timestamp": "2026-12-03T17:03:53-08:00",
+    "summary": "A 2026 proposal could push Washington toward clearer disclosure of AI’s role in policy advocacy, but supplied evidence does not establish enacted lobbying rules.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI influence disclosure Washington D.C. 2026",
+    "source_count": 12,
+    "tags": "AI, Lobbying, Regulation, Washington",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
