@@ -27494,5 +27494,18 @@
     "source_count": 12,
     "tags": "deepfake, election integrity, verification, local politics",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2106,
+    "topic": "Global Frameworks Address Deepfake Use in Corporate Espionage and IP Theft",
+    "file": "html/article-2106-global-frameworks-address-deepfake-use-in-corporate-espionage-and-ip-the-20261204-000358.html",
+    "timestamp": "20261204-000358",
+    "full_timestamp": "2026-12-04T00:03:58-08:00",
+    "summary": "Global deepfake rules remain fragmented, but emerging disclosure, consent, and removal requirements could reshape corporate defenses against synthetic-media espionage and IP theft.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "international laws deepfake corporate espionage 2026",
+    "source_count": 12,
+    "tags": "Deepfake, IP Law, Corporate Security, Regulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
