@@ -27845,5 +27845,18 @@
     "source_count": 12,
     "tags": "FinTech, RegulatoryAI, LLMs, Compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2133,
+    "topic": "Edge AI Personalization: Local LLMs Drive Hyper-Contextual Smart Home Automation",
+    "file": "html/article-2133-edge-ai-personalization-local-llms-drive-hyper-contextual-smart-home-aut-20261205-030521.html",
+    "timestamp": "20261205-030521",
+    "full_timestamp": "2026-12-05T03:05:21-08:00",
+    "summary": "Local LLMs could turn smart homes from cloud-tethered trigger chains into private, context-aware systems, but supplied evidence supports an emerging architecture—not proven reliability, safety, or universal hardware readiness.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "local LLM smart home hyper-contextual automation 2026",
+    "source_count": 12,
+    "tags": "Edge AI, Local LLM, Smart Home, Privacy",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
