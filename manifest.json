@@ -27767,5 +27767,18 @@
     "source_count": 12,
     "tags": "Supply Chain, Agentic AI, Geopolitics, Resilience",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2127,
+    "topic": "Prompt Injection Turns Crypto Trading Agents’ Wallets Into a New Attack Surface",
+    "file": "html/article-2127-prompt-injection-turns-crypto-trading-agents-wallets-into-a-new-attack-s-20261204-210626.html",
+    "timestamp": "20261204-210626",
+    "full_timestamp": "2026-12-04T21:06:26-08:00",
+    "summary": "Token metadata can become executable attack input: prompt injection, unchecked wallet authority, and weak signer validation can turn trading automation into a payment and custody risk.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "crypto AI trading agent wallet prompt injection token metadata exploit 2026 latest",
+    "source_count": 12,
+    "tags": "AI security,crypto wallets,prompt injection,autonomous agents",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
