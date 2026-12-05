@@ -27858,5 +27858,18 @@
     "source_count": 12,
     "tags": "Edge AI, Local LLM, Smart Home, Privacy",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2134,
+    "topic": "AI Deepfakes Challenge International Election Verification Standards in 2026",
+    "file": "html/article-2134-ai-deepfakes-challenge-international-election-verification-standards-in-20261205-041945.html",
+    "timestamp": "20261205-041945",
+    "full_timestamp": "2026-12-05T04:19:45-08:00",
+    "summary": "Sophisticated AI deepfakes pose cross-border verification challenges to 2026 international elections, demanding new multilateral standards.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "international election deepfake verification standards 2026",
+    "source_count": 12,
+    "tags": "AI, Elections, Deepfakes, Geopolitics",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
