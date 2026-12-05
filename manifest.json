@@ -28001,5 +28001,18 @@
     "source_count": 12,
     "tags": "macOS, LocalAI, AppleSilicon, Security",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2145,
+    "topic": "Quantized LLMs on Mac Powering Localized Secure Health Data Analysis",
+    "file": "html/article-2145-quantized-llms-on-mac-powering-localized-secure-health-data-analysis-20261205-150535.html",
+    "timestamp": "20261205-150535",
+    "full_timestamp": "2026-12-05T15:05:35-08:00",
+    "summary": "Quantized local models may help keep sensitive health analysis on a Mac, but supplied evidence supports deployment options and security controls—not regulatory compliance or clinical reliability.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "local LLM secure health data analysis macOS 2026",
+    "source_count": 12,
+    "tags": "QuantizedLLM, macOS, HealthcareAI, OnDevice",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
