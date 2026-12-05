@@ -27780,5 +27780,18 @@
     "source_count": 12,
     "tags": "AI security,crypto wallets,prompt injection,autonomous agents",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2128,
+    "topic": "macOS Local AI Frameworks Optimize for Apple Vision Pro Spatial Workflows",
+    "file": "html/article-2128-macos-local-ai-frameworks-optimize-for-apple-vision-pro-spatial-workflow-20261204-222231.html",
+    "timestamp": "20261204-222231",
+    "full_timestamp": "2026-12-04T22:22:31-08:00",
+    "summary": "Local AI frameworks on macOS, leveraging Core ML and MLX, are positioning for integration within Apple Vision Pro's spatial computing workflows.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS Core ML Apple Vision Pro local AI 2026",
+    "source_count": 12,
+    "tags": "macOS, VisionPro, LocalAI, AppleSilicon",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
