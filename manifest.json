@@ -27897,5 +27897,18 @@
     "source_count": 12,
     "tags": "e-commerce, generative AI, personalization, marketing",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2137,
+    "topic": "Autonomous Agents Debugging Pre-Transformer Codebases: A Modern Challenge",
+    "file": "html/article-2137-autonomous-agents-debugging-pre-transformer-codebases-a-modern-challenge-20261205-072116.html",
+    "timestamp": "20261205-072116",
+    "full_timestamp": "2026-12-05T07:21:16-08:00",
+    "summary": "Autonomous AI agents present a modern challenge for debugging and refactoring decades-old, non-LLM-native enterprise codebases like COBOL.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "AI agents optimizing COBOL mainframe modernization 2026",
+    "source_count": 12,
+    "tags": "legacy code, mainframe, AI agents, modernization",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
