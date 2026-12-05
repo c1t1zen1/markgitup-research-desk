@@ -27962,5 +27962,18 @@
     "source_count": 12,
     "tags": "MedicalAI, MSeries, OnDevice, LLM",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2142,
+    "topic": "AI Companions Addressing Loneliness in Aging Populations via Longitudinal Therapy Data",
+    "file": "html/article-2142-ai-companions-addressing-loneliness-in-aging-populations-via-longitudina-20261205-121910.html",
+    "timestamp": "20261205-121910",
+    "full_timestamp": "2026-12-05T12:19:10-08:00",
+    "summary": "Longitudinal data is key for assessing AI companions' impact on geriatric loneliness, offering nuanced insights into mental wellness.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "AI companion therapy elderly loneliness 2026",
+    "source_count": 12,
+    "tags": "Geriatrics, AI Companions, Mental Health, Loneliness",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
