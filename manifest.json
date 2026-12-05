@@ -27936,5 +27936,18 @@
     "source_count": 12,
     "tags": "ESG, Financial Reporting, Generative AI, Compliance",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2140,
+    "topic": "Optimizing Neural Engine for On-Device LLM Inference on M-Series Chips",
+    "file": "html/article-2140-optimizing-neural-engine-for-on-device-llm-inference-on-m-series-chips-20261205-102106.html",
+    "timestamp": "20261205-102106",
+    "full_timestamp": "2026-12-05T10:21:06-08:00",
+    "summary": "M-Series chips leverage the Apple Neural Engine for efficient on-device LLM inference, with M5 showing significant gains in token generation.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple Neural Engine LLM performance benchmarks 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Neural Engine, Local AI, Inference",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
