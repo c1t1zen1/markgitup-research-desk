@@ -27884,5 +27884,18 @@
     "source_count": 12,
     "tags": "DeFi, LLM, Risk Management, Trading",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2136,
+    "topic": "Generative Video Personalization for Hyper-Targeted E-commerce Conversion in 2026",
+    "file": "html/article-2136-generative-video-personalization-for-hyper-targeted-e-commerce-conversio-20261205-061940.html",
+    "timestamp": "20261205-061940",
+    "full_timestamp": "2026-12-05T06:19:40-08:00",
+    "summary": "Generative video personalization is set to drive hyper-targeted e-commerce conversion in 2026, moving beyond simple content creation to dynamic, scalable marketing.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "AI video personalization e-commerce 2026 trends",
+    "source_count": 12,
+    "tags": "e-commerce, generative AI, personalization, marketing",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
