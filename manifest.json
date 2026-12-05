@@ -27871,5 +27871,18 @@
     "source_count": 12,
     "tags": "AI, Elections, Deepfakes, Geopolitics",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2135,
+    "topic": "LLMs Optimizing Counterparty Risk in Decentralized Finance Trading Platforms",
+    "file": "html/article-2135-llms-optimizing-counterparty-risk-in-decentralized-finance-trading-platf-20261205-052239.html",
+    "timestamp": "20261205-052239",
+    "full_timestamp": "2026-12-05T05:22:39-08:00",
+    "summary": "LLMs are evolving into autonomous agents in DeFi, moving beyond simple data analysis to influence market dynamics and potentially optimize counterparty risk.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "LLM counterparty risk decentralized finance trading 2026",
+    "source_count": 12,
+    "tags": "DeFi, LLM, Risk Management, Trading",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
