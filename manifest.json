@@ -27975,5 +27975,18 @@
     "source_count": 12,
     "tags": "Geriatrics, AI Companions, Mental Health, Loneliness",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2143,
+    "topic": "AI-Driven Contract Analysis Navigates EU AI Act Compliance in Corporate Law",
+    "file": "html/article-2143-ai-driven-contract-analysis-navigates-eu-ai-act-compliance-in-corporate-20261205-131945.html",
+    "timestamp": "20261205-131945",
+    "full_timestamp": "2026-12-05T13:19:45-08:00",
+    "summary": "AI contract analysis faces high-risk compliance under the EU AI Act, with enforcement beginning on August 2, 2026, impacting corporate legal practice.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "EU AI Act impact on legal contract AI 2026",
+    "source_count": 12,
+    "tags": "EUAiAct, LegalTech, ContractAI, Compliance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
