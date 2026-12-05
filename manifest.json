@@ -27923,5 +27923,18 @@
     "source_count": 12,
     "tags": "DeFi, Sentiment Analysis, Decentralization, Market Microstructure",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2139,
+    "topic": "Generative AI Auditing Financial Statements for ESG Compliance in 2026",
+    "file": "html/article-2139-generative-ai-auditing-financial-statements-for-esg-compliance-in-2026-20261205-092046.html",
+    "timestamp": "20261205-092046",
+    "full_timestamp": "2026-12-05T09:20:46-08:00",
+    "summary": "Generative AI is poised to transform ESG financial reporting in 2026, demanding robust AI governance to ensure audit readiness and prevent greenwashing.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "Generative AI ESG reporting financial audit 2026",
+    "source_count": 12,
+    "tags": "ESG, Financial Reporting, Generative AI, Compliance",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
