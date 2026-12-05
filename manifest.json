@@ -27910,5 +27910,18 @@
     "source_count": 12,
     "tags": "legacy code, mainframe, AI agents, modernization",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2138,
+    "topic": "Real-Time AI Market Sentiment Analysis Using Decentralized Social Graph Data",
+    "file": "html/article-2138-real-time-ai-market-sentiment-analysis-using-decentralized-social-graph-20261205-081732.html",
+    "timestamp": "20261205-081732",
+    "full_timestamp": "2026-12-05T08:17:32-08:00",
+    "summary": "Real-time AI market sentiment analysis can leverage decentralized social graph data, moving beyond traditional news feeds for short-term market insights.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI sentiment analysis decentralized social graphs 2026",
+    "source_count": 12,
+    "tags": "DeFi, Sentiment Analysis, Decentralization, Market Microstructure",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
