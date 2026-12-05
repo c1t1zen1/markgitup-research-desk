@@ -27754,5 +27754,18 @@
     "source_count": 12,
     "tags": "Federated Learning, Mental Health, Data Privacy, AI Ethics",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2126,
+    "topic": "Autonomous AI Agents Managing Complex Supply Chain Resiliency Post-Geopolitical Shifts",
+    "file": "html/article-2126-autonomous-ai-agents-managing-complex-supply-chain-resiliency-post-geopo-20261204-201917.html",
+    "timestamp": "20261204-201917",
+    "full_timestamp": "2026-12-04T20:19:17-08:00",
+    "summary": "Autonomous AI agents are transforming complex supply chain resiliency, directly addressing vulnerabilities caused by current geopolitical shifts and global instability.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "AI agents supply chain resilience geopolitical 2026",
+    "source_count": 12,
+    "tags": "Supply Chain, Agentic AI, Geopolitics, Resilience",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
