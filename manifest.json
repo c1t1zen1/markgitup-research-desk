@@ -27949,5 +27949,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Neural Engine, Local AI, Inference",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2141,
+    "topic": "M-Series LLM Inference Powering On-Device Medical Imaging Analysis in 2026",
+    "file": "html/article-2141-m-series-llm-inference-powering-on-device-medical-imaging-analysis-in-20-20261205-112029.html",
+    "timestamp": "20261205-112029",
+    "full_timestamp": "2026-12-05T11:20:29-08:00",
+    "summary": "M-Series chips enable on-device LLM inference for medical imaging, supporting local, private diagnostic analysis in 2026.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "M-series local LLM medical image analysis 2026",
+    "source_count": 12,
+    "tags": "MedicalAI, MSeries, OnDevice, LLM",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
