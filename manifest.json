@@ -27741,5 +27741,18 @@
     "source_count": 12,
     "tags": "AI, SocialMedia, Monetization, ShortForm",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2125,
+    "topic": "Federated Learning Models Enhance Privacy in Digital Mental Health Diagnostics",
+    "file": "html/article-2125-federated-learning-models-enhance-privacy-in-digital-mental-health-diagn-20261204-190537.html",
+    "timestamp": "20261204-190537",
+    "full_timestamp": "2026-12-04T19:05:37-08:00",
+    "summary": "Federated learning could let mental-health models train across distributed sensitive datasets without centralizing computation, but supplied evidence shows evaluation—not proof of clinical readiness or complete privacy.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "federated learning mental health data privacy 2026",
+    "source_count": 12,
+    "tags": "Federated Learning, Mental Health, Data Privacy, AI Ethics",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
