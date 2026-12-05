@@ -27793,5 +27793,18 @@
     "source_count": 12,
     "tags": "macOS, VisionPro, LocalAI, AppleSilicon",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2129,
+    "topic": "Quantized LLMs on Mac: Real-Time Local Inference for Pro Audio Workflows",
+    "file": "html/article-2129-quantized-llms-on-mac-real-time-local-inference-for-pro-audio-workflows-20261204-232438.html",
+    "timestamp": "20261204-232438",
+    "full_timestamp": "2026-12-04T23:24:38-08:00",
+    "summary": "Quantized LLMs on Mac enable real-time, private local inference, making them viable for demanding pro audio workflows.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "quantized LLMs real-time audio processing macOS 2026",
+    "source_count": 12,
+    "tags": "LLM, Mac, Audio, LocalAI",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
