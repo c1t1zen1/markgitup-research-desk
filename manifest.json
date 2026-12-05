@@ -27715,5 +27715,18 @@
     "source_count": 12,
     "tags": "data centers, power grid, permitting, lobbying",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2123,
+    "topic": "AI Voter Mobilization Ethics: Data Privacy vs. Campaign Effectiveness in 2026",
+    "file": "html/article-2123-ai-voter-mobilization-ethics-data-privacy-vs-campaign-effectiveness-in-2-20261204-170805.html",
+    "timestamp": "20261204-170805",
+    "full_timestamp": "2026-12-04T17:08:05-08:00",
+    "summary": "AI can sharpen voter outreach, but 2026 campaigns face a widening compliance problem: mobilization gains may collide with privacy duties, disclosure rules, and suppression safeguards.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "AI voter mobilization data privacy regulations 2026",
+    "source_count": 12,
+    "tags": "voter privacy, AI ethics, campaign data, 2026",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
   }
 ]
