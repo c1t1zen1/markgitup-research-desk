@@ -27806,5 +27806,18 @@
     "source_count": 12,
     "tags": "LLM, Mac, Audio, LocalAI",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
+  },
+  {
+    "article_number": 2130,
+    "topic": "AI Video Editing for Real-Time Industrial Digital Twin Simulation",
+    "file": "html/article-2130-ai-video-editing-for-real-time-industrial-digital-twin-simulation-20261205-002312.html",
+    "timestamp": "20261205-002312",
+    "full_timestamp": "2026-12-05T00:23:12-08:00",
+    "summary": "AI video editing is shifting focus from consumer content to creating dynamic, editable visual data essential for real-time industrial digital twin simulations.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "AI video editing industrial digital twin simulation 2026",
+    "source_count": 12,
+    "tags": "Industrial AI, Digital Twin, Real-Time Video, Simulation",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
