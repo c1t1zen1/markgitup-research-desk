@@ -28313,5 +28313,18 @@
     "source_count": 12,
     "tags": "election security, synthetic media, AI regulation, digital forensics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2169,
+    "topic": "Major Streaming Services Pivot to AI-Only Originals for Cost Efficiency",
+    "file": "html/article-2169-major-streaming-services-pivot-to-ai-only-originals-for-cost-efficiency-20261206-150142.html",
+    "timestamp": "20261206-150142",
+    "full_timestamp": "2026-12-06T15:01:42-08:00",
+    "summary": "Major streaming services are exploring AI-driven production to cut costs, though full replacement of human-led content remains speculative based on current data.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "major streaming services pivot to ai only originals 2026 cost efficiency",
+    "source_count": 12,
+    "tags": "AI Video Generation, Streaming Industry, Cost Cutting, Synthetic Media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
