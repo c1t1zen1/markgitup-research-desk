@@ -28222,5 +28222,18 @@
     "source_count": 12,
     "tags": "Quantum Finance, Crypto Trading, Autonomous Agents, Market Analysis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2162,
+    "topic": "Federal Reserve Deploys AI Agents to Monitor Real-Time Market Manipulation",
+    "file": "html/article-2162-federal-reserve-deploys-ai-agents-to-monitor-real-time-market-manipulati-20261206-080140.html",
+    "timestamp": "20261206-080140",
+    "full_timestamp": "2026-12-06T08:01:40-08:00",
+    "summary": "Federal Reserve Governor Michael Barr warns of AI risks in financial markets, highlighting the need to guard against market manipulation and volatility while exploring responsible AI development.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Federal Reserve AI agents detect market manipulation 2026",
+    "source_count": 12,
+    "tags": "Regulatory Tech, Quantitative Finance, Market Surveillance, AI Governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
