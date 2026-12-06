@@ -28235,5 +28235,18 @@
     "source_count": 12,
     "tags": "Regulatory Tech, Quantitative Finance, Market Surveillance, AI Governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2163,
+    "topic": "Hollywood Studios Shift to AI-Co-Pilots for Mid-Budget Sequencing",
+    "file": "html/article-2163-hollywood-studios-shift-to-ai-co-pilots-for-mid-budget-sequencing-20261206-090147.html",
+    "timestamp": "20261206-090147",
+    "full_timestamp": "2026-12-06T09:01:47-08:00",
+    "summary": "Hollywood studios increasingly adopt AI as creative co-pilots for mid-budget sequencing, focusing on high-fidelity collaboration rather than low-cost automation to streamline complex VFX and editing pipelines.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "AI co-pilot tools film production mid-budget 2026 workflow changes",
+    "source_count": 12,
+    "tags": "film production, ai co-pilot, vfx workflow, entertainment tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
