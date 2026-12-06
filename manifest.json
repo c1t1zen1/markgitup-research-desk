@@ -28118,5 +28118,18 @@
     "source_count": 12,
     "tags": "Quantum Computing, Crypto Trading, AI Security, Post-Quantum Cryptography",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2154,
+    "topic": "EU Enacts Strict Synthetic Media Mandates for Real-Time Content Moderation",
+    "file": "html/article-2154-eu-enacts-strict-synthetic-media-mandates-for-real-time-content-moderati-20261206-000225.html",
+    "timestamp": "20261206-000225",
+    "full_timestamp": "2026-12-06T00:02:25-08:00",
+    "summary": "The EU mandates real-time synthetic media disclosure via Article 50 of the AI Act, requiring watermarking and provenance verification for public feeds starting August 2026 to combat deepfakes.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU new deepfake legislation real-time content moderation 2026",
+    "source_count": 12,
+    "tags": "Deepfake Legislation, Synthetic Media, EU AI Act, Content Moderation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
