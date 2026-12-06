@@ -28131,5 +28131,18 @@
     "source_count": 12,
     "tags": "Deepfake Legislation, Synthetic Media, EU AI Act, Content Moderation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2155,
+    "topic": "AI-Driven Microtransaction Fraud Alerts Using Behavioral Biometrics",
+    "file": "html/article-2155-ai-driven-microtransaction-fraud-alerts-using-behavioral-biometrics-20261206-010152.html",
+    "timestamp": "20261206-010152",
+    "full_timestamp": "2026-12-06T01:01:52-08:00",
+    "summary": "AI-driven behavioral biometrics now detect microtransaction fraud by analyzing typing cadence and device grip angles, offering a real-time defense against credential theft that traditional passwords cannot stop.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "behavioral biometrics microtransaction fraud detection banking 2026",
+    "source_count": 12,
+    "tags": "behavioral biometrics, microtransactions, banking security, real-time fraud",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
