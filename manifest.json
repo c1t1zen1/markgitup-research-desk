@@ -28157,5 +28157,18 @@
     "source_count": 12,
     "tags": "cinematography, ai production, independent film, virtual cinematographer",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2157,
+    "topic": "Apple Introduces New Neural Interface Chip for Haptic AI Feedback",
+    "file": "html/article-2157-apple-introduces-new-neural-interface-chip-for-haptic-ai-feedback-20261206-030144.html",
+    "timestamp": "20261206-030144",
+    "full_timestamp": "2026-12-06T03:01:44-08:00",
+    "summary": "Apple's M6 chip introduces a Dual 16-core Neural Engine for on-device AI, while industry speculation suggests future neural interfaces may enable haptic feedback for AI-driven interfaces.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M-series neural interface chip haptic feedback 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Neural Interface, Haptic AI, Hardware Innovation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
