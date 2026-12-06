@@ -28274,5 +28274,18 @@
     "source_count": 12,
     "tags": "Apple Privacy, On-Device AI, Local Learning, Data Security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2166,
+    "topic": "New Federal Rules Ban AI Deepfakes in Presidential Debates",
+    "file": "html/article-2166-new-federal-rules-ban-ai-deepfakes-in-presidential-debates-20261206-120148.html",
+    "timestamp": "20261206-120148",
+    "full_timestamp": "2026-12-06T12:01:48-08:00",
+    "summary": "New federal rules are being drafted to ban AI deepfakes in presidential debates, complementing a patchwork of state laws regulating synthetic media disclosure ahead of the 2026 election cycle.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "2026 US election rules ban AI deepfakes presidential debates",
+    "source_count": 12,
+    "tags": "US Elections, AI Regulation, Political Discourse, Deepfake Policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
