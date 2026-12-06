@@ -28105,5 +28105,18 @@
     "source_count": 10,
     "tags": "US Intelligence, AI Automation, Data Retention, Surveillance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2153,
+    "topic": "Quantum-Resistant Crypto Signatures Enable Secure AI Bot Transactions",
+    "file": "html/article-2153-quantum-resistant-crypto-signatures-enable-secure-ai-bot-transactions-20261205-230300.html",
+    "timestamp": "20261205-230300",
+    "full_timestamp": "2026-12-05T23:03:00-08:00",
+    "summary": "Quantum-resistant cryptographic standards now protect AI trading bots from future decryption threats, shifting focus from raw speed to long-term security resilience in automated financial systems.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "quantum-resistant crypto signatures AI trading bots 2026 security",
+    "source_count": 12,
+    "tags": "Quantum Computing, Crypto Trading, AI Security, Post-Quantum Cryptography",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
