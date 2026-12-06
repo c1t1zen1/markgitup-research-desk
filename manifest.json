@@ -28027,5 +28027,18 @@
     "source_count": 12,
     "tags": "AI policy, campaign finance, federal regulation, Washington",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2147,
+    "topic": "Synthetic Media Provenance Tracking for Copyright in Global Film Distribution",
+    "file": "html/article-2147-synthetic-media-provenance-tracking-for-copyright-in-global-film-distrib-20261205-172224.html",
+    "timestamp": "20261205-172224",
+    "full_timestamp": "2026-12-05T17:22:24-08:00",
+    "summary": "Synthetic media provenance tracking, utilizing C2PA and watermarks, is becoming crucial for copyright protection in global film distribution.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "C2PA standards adoption generative video copyright 2026",
+    "source_count": 12,
+    "tags": "C2PA, Media Provenance, Film Copyright, Synthetic Media",
+    "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf"
   }
 ]
