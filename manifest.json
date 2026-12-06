@@ -28248,5 +28248,18 @@
     "source_count": 12,
     "tags": "film production, ai co-pilot, vfx workflow, entertainment tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2164,
+    "topic": "Autonomous AI Agents Rewrite Corporate Compliance Workflows Globally",
+    "file": "html/article-2164-autonomous-ai-agents-rewrite-corporate-compliance-workflows-globally-20261206-100142.html",
+    "timestamp": "20261206-100142",
+    "full_timestamp": "2026-12-06T10:01:42-08:00",
+    "summary": "Autonomous AI agents are transforming enterprise legal and HR workflows globally, replacing manual compliance tasks with intelligent execution while introducing new governance challenges.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous AI agents corporate compliance workflows 2026",
+    "source_count": 12,
+    "tags": "AI Compliance, Corporate Automation, Enterprise AI, Regulatory Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
