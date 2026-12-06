@@ -28261,5 +28261,18 @@
     "source_count": 12,
     "tags": "AI Compliance, Corporate Automation, Enterprise AI, Regulatory Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2165,
+    "topic": "Apple Unveils 'Privacy Shield' Protocol for On-Device AI Training",
+    "file": "html/article-2165-apple-unveils-privacy-shield-protocol-for-on-device-ai-training-20261206-110148.html",
+    "timestamp": "20261206-110148",
+    "full_timestamp": "2026-12-06T11:01:48-08:00",
+    "summary": "Apple's new privacy framework enables local AI training without transmitting raw user data, leveraging differential privacy and on-device foundation models to address privacy concerns.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple Privacy Shield protocol on-device AI training 2026",
+    "source_count": 12,
+    "tags": "Apple Privacy, On-Device AI, Local Learning, Data Security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
