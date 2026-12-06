@@ -28066,5 +28066,18 @@
     "source_count": 12,
     "tags": "edge ai, deepfake detection, video verification, on-device security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2150,
+    "topic": "Regulatory Crackdown on Synthetic Voice Cloning in Global Banking",
+    "file": "html/article-2150-regulatory-crackdown-on-synthetic-voice-cloning-in-global-banking-20261205-200146.html",
+    "timestamp": "20261205-200146",
+    "full_timestamp": "2026-12-05T20:01:46-08:00",
+    "summary": "New 2026 EU directives ban unverified synthetic voices in automated banking interactions, shifting compliance from text-based LLMs to audio disclosure.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU AI Act synthetic voice cloning banking regulations 2026 enforcement",
+    "source_count": 12,
+    "tags": "Regulatory Tech, Synthetic Media, Financial Compliance, AI Governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
