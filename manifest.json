@@ -28144,5 +28144,18 @@
     "source_count": 12,
     "tags": "behavioral biometrics, microtransactions, banking security, real-time fraud",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2156,
+    "topic": "Hollywood Studios Adopt Real-Time AI Directors for Low-Budget Productions",
+    "file": "html/article-2156-hollywood-studios-adopt-real-time-ai-directors-for-low-budget-production-20261206-020138.html",
+    "timestamp": "20261206-020138",
+    "full_timestamp": "2026-12-06T02:01:38-08:00",
+    "summary": "Independent filmmakers bypass expensive VFX teams by deploying autonomous AI directors to manage complex shots and lighting in real-time during shoots.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood studios real-time AI directors low budget 2026",
+    "source_count": 12,
+    "tags": "cinematography, ai production, independent film, virtual cinematographer",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
