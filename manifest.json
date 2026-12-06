@@ -28053,5 +28053,18 @@
     "source_count": 12,
     "tags": "AI labeling, content provenance, TikTok, platform policy",
     "model_names": "/home/pi/models/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf + GPT 5.6 Luna"
+  },
+  {
+    "article_number": 2149,
+    "topic": "Quantized Video Models Enable Real-Time Deepfake Detection on Edge Devices",
+    "file": "html/article-2149-quantized-video-models-enable-real-time-deepfake-detection-on-edge-devic-20261205-190156.html",
+    "timestamp": "20261205-190156",
+    "full_timestamp": "2026-12-05T19:01:56-08:00",
+    "summary": "Quantized video models enable real-time deepfake detection on edge devices by compressing computational requirements, allowing authentication on smartphones and resource-constrained hardware where server-side auditing is impractical.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "quantized video models edge device deepfake detection 2026",
+    "source_count": 12,
+    "tags": "edge ai, deepfake detection, video verification, on-device security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
