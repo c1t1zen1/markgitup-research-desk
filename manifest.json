@@ -28092,5 +28092,18 @@
     "source_count": 12,
     "tags": "macOS Privacy, On-Device Security, AI Anomaly Detection, Apple Silicon",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2152,
+    "topic": "US Agency Deploys AI Agents to Automate Cross-Border Data Retention",
+    "file": "html/article-2152-us-agency-deploys-ai-agents-to-automate-cross-border-data-retention-20261205-220149.html",
+    "timestamp": "20261205-220149",
+    "full_timestamp": "2026-12-05T22:01:49-08:00",
+    "summary": "US Intelligence agencies are deploying autonomous AI agents to manage real-time cross-border data retention, marking a procedural shift in surveillance operations distinct from general monitoring concerns.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence agency AI agents automated cross-border data retention 2026",
+    "source_count": 10,
+    "tags": "US Intelligence, AI Automation, Data Retention, Surveillance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
