@@ -28300,5 +28300,18 @@
     "source_count": 12,
     "tags": "AI regulation, digital advertising, synthetic media, consumer protection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2168,
+    "topic": "Global Coalition Finalizes Real-Time Deepfake Detection Protocol for Elections",
+    "file": "html/article-2168-global-coalition-finalizes-real-time-deepfake-detection-protocol-for-ele-20261206-140230.html",
+    "timestamp": "20261206-140230",
+    "full_timestamp": "2026-12-06T14:02:30-08:00",
+    "summary": "Global coalition finalizes real-time deepfake detection protocol for elections, mandating forensic verification of political media before broadcast to prevent AI interference.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UNESCO new treaty real-time deepfake detection election integrity 2026",
+    "source_count": 12,
+    "tags": "election security, synthetic media, AI regulation, digital forensics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
