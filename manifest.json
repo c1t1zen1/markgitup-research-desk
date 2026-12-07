@@ -28326,5 +28326,18 @@
     "source_count": 12,
     "tags": "AI Video Generation, Streaming Industry, Cost Cutting, Synthetic Media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2170,
+    "topic": "FDA Approves First AI Therapist for Adolescent Depression Screening",
+    "file": "html/article-2170-fda-approves-first-ai-therapist-for-adolescent-depression-screening-20261206-160156.html",
+    "timestamp": "20261206-160156",
+    "full_timestamp": "2026-12-06T16:01:56-08:00",
+    "summary": "FDA approves first AI system for adolescent depression screening, marking a shift toward predictive care in youth mental health.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI therapist for adolescent depression screening 2026",
+    "source_count": 12,
+    "tags": "AI Healthcare, Mental Health, FDA Approval, Digital Therapeutics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
