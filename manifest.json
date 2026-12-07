@@ -28430,5 +28430,18 @@
     "source_count": 12,
     "tags": "energy grid, smart homes, AI agent, climate resilience",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2178,
+    "topic": "Apple Bans Third-Party Local AI Plugins from macOS Ecosystem",
+    "file": "html/article-2178-apple-bans-third-party-local-ai-plugins-from-macos-ecosystem-20261207-000159.html",
+    "timestamp": "20261207-000159",
+    "full_timestamp": "2026-12-07T00:01:59-08:00",
+    "summary": "Following privacy backlash, Apple restricts non-certified local AI stacks to protect on-device data integrity.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple bans third-party local AI plugins macOS 2026",
+    "source_count": 12,
+    "tags": "macOS security, Apple ecosystem, local AI, developer restrictions",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
