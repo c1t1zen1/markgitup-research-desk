@@ -28391,5 +28391,18 @@
     "source_count": 12,
     "tags": "financial regulation, AI compliance, SEC, real-time auditing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2175,
+    "topic": "Central Banks Mandate Real-Time AI Audit Trails for Cross-Border Settlements",
+    "file": "html/article-2175-central-banks-mandate-real-time-ai-audit-trails-for-cross-border-settlem-20261206-210152.html",
+    "timestamp": "20261206-210152",
+    "full_timestamp": "2026-12-06T21:01:52-08:00",
+    "summary": "Regulators are mandating real-time AI audit trails for cross-border settlements, fundamentally altering global capital flow trust and speed through live verification layers.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks mandate AI audit trails cross-border banking settlements 2026",
+    "source_count": 12,
+    "tags": "fintech regulation, AI compliance, cross-border payments, central bank policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
