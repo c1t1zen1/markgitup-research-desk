@@ -28339,5 +28339,18 @@
     "source_count": 12,
     "tags": "AI Healthcare, Mental Health, FDA Approval, Digital Therapeutics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2171,
+    "topic": "M-Series Macs Deploy Local LLMs for Instant Video Editing",
+    "file": "html/article-2171-m-series-macs-deploy-local-llms-for-instant-video-editing-20261206-170227.html",
+    "timestamp": "20261206-170227",
+    "full_timestamp": "2026-12-06T17:02:27-08:00",
+    "summary": "M-Series Macs leverage unified memory and high bandwidth chips like the M5 Ultra to run quantized local LLMs, enabling instant video editing workflows without cloud latency.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-series chips local LLM inference video editing 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Local Inference, Video Editing, M-Series",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
