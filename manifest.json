@@ -28378,5 +28378,18 @@
     "source_count": 12,
     "tags": "quantum finance, algorithmic trading, blackrock, AI agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2174,
+    "topic": "SEC Mandates Real-Time Audit Logs for All Generative AI Financial Models",
+    "file": "html/article-2174-sec-mandates-real-time-audit-logs-for-all-generative-ai-financial-models-20261206-200149.html",
+    "timestamp": "20261206-200149",
+    "full_timestamp": "2026-12-06T20:01:49-08:00",
+    "summary": "Regulatory bodies are shifting from post-hoc verification to mandatory, live monitoring of AI-driven financial disclosures to prevent hallucinations.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC rules requiring real-time audit trails for generative AI financial reporting 2026",
+    "source_count": 12,
+    "tags": "financial regulation, AI compliance, SEC, real-time auditing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
