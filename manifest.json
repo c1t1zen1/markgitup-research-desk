@@ -28456,5 +28456,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Neural Translation, On-Device AI, Video Conferencing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2180,
+    "topic": "AutoML Agents Rewrite Global Supply Chain Logistics in Real-Time",
+    "file": "html/article-2180-automl-agents-rewrite-global-supply-chain-logistics-in-real-time-20261207-020136.html",
+    "timestamp": "20261207-020136",
+    "full_timestamp": "2026-12-07T02:01:36-08:00",
+    "summary": "Autonomous AI agents are reshaping global supply chains by dynamically rerouting shipments based on live geopolitical and weather data, enabling real-time operational transformation beyond traditional rule-based systems.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous AI agents optimize global supply chain logistics 2026",
+    "source_count": 12,
+    "tags": "supply chain automation, autonomous agents, industrial AI, real-time optimization",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
