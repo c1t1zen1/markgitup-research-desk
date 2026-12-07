@@ -28365,5 +28365,18 @@
     "source_count": 10,
     "tags": "AI Defense, Cyber Security, NATO, Geopolitics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2173,
+    "topic": "BlackRock Unveils 'Quantum Alpha' AI Agent for Real-Time Market Sentiment",
+    "file": "html/article-2173-blackrock-unveils-quantum-alpha-ai-agent-for-real-time-market-sentiment-20261206-190148.html",
+    "timestamp": "20261206-190148",
+    "full_timestamp": "2026-12-06T19:01:48-08:00",
+    "summary": "BlackRock researchers present AlphaAgents, a multi-agent LLM framework for equity research and portfolio management, potentially enhancing decision-making through specialized agent collaboration.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock Quantum Alpha AI agent real-time market sentiment trading 2026",
+    "source_count": 12,
+    "tags": "quantum finance, algorithmic trading, blackrock, AI agents",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
