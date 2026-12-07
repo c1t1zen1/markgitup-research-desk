@@ -28443,5 +28443,18 @@
     "source_count": 12,
     "tags": "macOS security, Apple ecosystem, local AI, developer restrictions",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2179,
+    "topic": "M-Series Chips Enable Real-Time Neural Translation During Live Calls",
+    "file": "html/article-2179-m-series-chips-enable-real-time-neural-translation-during-live-calls-20261207-010217.html",
+    "timestamp": "20261207-010217",
+    "full_timestamp": "2026-12-07T01:02:17-08:00",
+    "summary": "Apple's new M6 and M5 Ultra chips enable on-device neural inference, potentially allowing real-time language translation during live video calls without cloud dependency.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-series chips real-time neural translation live calls 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Neural Translation, On-Device AI, Video Conferencing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
