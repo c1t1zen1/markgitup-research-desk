@@ -28352,5 +28352,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Local Inference, Video Editing, M-Series",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2172,
+    "topic": "NATO Deploys AI Agents to Automate Cyber Defense Protocols Globally",
+    "file": "html/article-2172-nato-deploys-ai-agents-to-automate-cyber-defense-protocols-globally-20261206-180140.html",
+    "timestamp": "20261206-180140",
+    "full_timestamp": "2026-12-06T18:01:40-08:00",
+    "summary": "NATO deploys autonomous AI agents for real-time cyber defense protocols across its 32 member states, marking a geopolitical shift toward sovereign nations adopting autonomous threat neutralization.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NATO AI agents cyber defense protocols 2026 deployment",
+    "source_count": 10,
+    "tags": "AI Defense, Cyber Security, NATO, Geopolitics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
