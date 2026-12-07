@@ -28469,5 +28469,18 @@
     "source_count": 12,
     "tags": "supply chain automation, autonomous agents, industrial AI, real-time optimization",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2181,
+    "topic": "Central Banks Mandate Quantum-Resistant AI Models for Cross-Border Settlements",
+    "file": "html/article-2181-central-banks-mandate-quantum-resistant-ai-models-for-cross-border-settl-20261207-030224.html",
+    "timestamp": "20261207-030224",
+    "full_timestamp": "2026-12-07T03:02:24-08:00",
+    "summary": "New 2026 cross-border regulations mandate quantum-resistant AI models for settlement systems, distinguishing technical cryptographic requirements from general audit compliance.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "2026 central banks quantum resistant AI banking protocols",
+    "source_count": 12,
+    "tags": "quantum finance, AI security, central banking, 2026 regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
