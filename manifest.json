@@ -28404,5 +28404,18 @@
     "source_count": 12,
     "tags": "fintech regulation, AI compliance, cross-border payments, central bank policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2176,
+    "topic": "Regulators Crack Down on 'Uncanny Valley' AI Presenters in Corporate Training",
+    "file": "html/article-2176-regulators-crack-down-on-uncanny-valley-ai-presenters-in-corporate-train-20261206-220215.html",
+    "timestamp": "20261206-220215",
+    "full_timestamp": "2026-12-06T22:02:15-08:00",
+    "summary": "Regulators are tightening AI video rules in 2026, mandating human oversight for synthetic speakers to address psychological discomfort and 'uncanny valley' effects.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "regulatory ban uncanny valley AI video presenters corporate training 2026",
+    "source_count": 12,
+    "tags": "AI regulation, corporate training, synthetic media, consumer protection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
