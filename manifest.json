@@ -28599,5 +28599,18 @@
     "source_count": 10,
     "tags": "synthetic media, content provenance, deepfakes, streaming regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2191,
+    "topic": "New EU AI Act Bans 'Emotional Manipulation' in All Social Media Ads",
+    "file": "html/article-2191-new-eu-ai-act-bans-emotional-manipulation-in-all-social-media-ads-20261208-070239.html",
+    "timestamp": "20261208-070239",
+    "full_timestamp": "2026-12-08T07:02:39-08:00",
+    "summary": "The EU AI Act introduces new prohibitions against algorithms designed to elicit strong emotional responses in social media ads, distinct from prior political targeting restrictions.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "EU AI Act emotional manipulation social media ads 2026",
+    "source_count": 12,
+    "tags": "Regulatory Policy, Social Media, AI Ethics, Consumer Protection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
