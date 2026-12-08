@@ -28495,5 +28495,18 @@
     "source_count": 12,
     "tags": "autonomous agents, financial tech, corporate governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2183,
+    "topic": "Quantum-Hybrid Bots Outperform Classical AI in Crypto Volatility",
+    "file": "html/article-2183-quantum-hybrid-bots-outperform-classical-ai-in-crypto-volatility-20261207-230219.html",
+    "timestamp": "20261207-230219",
+    "full_timestamp": "2026-12-07T23:02:19-08:00",
+    "summary": "Quantum-resistant algorithms are presented as a potential breakthrough for predicting crypto volatility, though sources primarily highlight commercial platforms rather than technical superiority over classical AI.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "quantum hybrid AI crypto trading bot performance 2026 results",
+    "source_count": 12,
+    "tags": "quantum computing, crypto trading, AI finance, algorithmic efficiency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
