@@ -28638,5 +28638,18 @@
     "source_count": 12,
     "tags": "macOS, AI inference, Apple Silicon, developer tools",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2194,
+    "topic": "US Election Boards Ban Deepfake Audio in Federal Campaign Finance Reports",
+    "file": "html/article-2194-us-election-boards-ban-deepfake-audio-in-federal-campaign-finance-report-20261208-100137.html",
+    "timestamp": "20261208-100137",
+    "full_timestamp": "2026-12-08T10:01:37-08:00",
+    "summary": "US Election Boards ban deepfake audio in federal campaign finance reports, distinguishing biometric verification enforcement from broader state-level content bans.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US election boards ban deepfake audio federal campaign finance reports 2026",
+    "source_count": 12,
+    "tags": "election law, deepfakes, campaign finance, US politics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
