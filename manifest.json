@@ -28586,5 +28586,18 @@
     "source_count": 12,
     "tags": "RegTech, Banking Compliance, Generative AI, Financial Audit",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2190,
+    "topic": "Streaming Platforms Mandate Watermarking for All Synthetic Footage",
+    "file": "html/article-2190-streaming-platforms-mandate-watermarking-for-all-synthetic-footage-20261208-060143.html",
+    "timestamp": "20261208-060143",
+    "full_timestamp": "2026-12-08T06:01:43-08:00",
+    "summary": "Major video distributors are enforcing mandatory metadata embedding on all AI-generated visual assets to combat deepfake proliferation and ensure content provenance.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "streaming platforms mandate digital watermarking synthetic footage 2026",
+    "source_count": 10,
+    "tags": "synthetic media, content provenance, deepfakes, streaming regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
