@@ -28482,5 +28482,18 @@
     "source_count": 12,
     "tags": "quantum finance, AI security, central banking, 2026 regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2182,
+    "topic": "Bloomberg AI Hosts First Global Economic Summit Without Human Moderators",
+    "file": "html/article-2182-bloomberg-ai-hosts-first-global-economic-summit-without-human-moderators-20261207-220159.html",
+    "timestamp": "20261207-220159",
+    "full_timestamp": "2026-12-07T22:01:59-08:00",
+    "summary": "Bloomberg deploys autonomous AI panelists for real-time market analysis at a global summit, marking first major financial institution to replace human economists entirely.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "Bloomberg AI host economic summit December 2026 no human moderators",
+    "source_count": 12,
+    "tags": "autonomous agents, financial tech, corporate governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
