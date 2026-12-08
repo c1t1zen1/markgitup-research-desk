@@ -28560,5 +28560,18 @@
     "source_count": 12,
     "tags": "smart grid, edge computing, AI regulation, energy resilience",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2188,
+    "topic": "Regulators Ban 'Emotional AI' in Corporate Performance Reviews",
+    "file": "html/article-2188-regulators-ban-emotional-ai-in-corporate-performance-reviews-20261208-040150.html",
+    "timestamp": "20261208-040150",
+    "full_timestamp": "2026-12-08T04:01:50-08:00",
+    "summary": "EU regulators ban emotion recognition AI in corporate performance reviews starting August 2026, targeting facial expressions and tone to curb workplace monitoring.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "EU bans emotional AI performance reviews 2026 policy",
+    "source_count": 12,
+    "tags": "Corporate Ethics, AI Regulation, HR Tech, EU Policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
