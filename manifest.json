@@ -28625,5 +28625,18 @@
     "source_count": 12,
     "tags": "BlackRock, Quantum Security, Financial Regulation, AI Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2193,
+    "topic": "MacOS 18.5 Unlocks Native Quantized LLM Inference for Developers",
+    "file": "html/article-2193-macos-18-5-unlocks-native-quantized-llm-inference-for-developers-20261208-090257.html",
+    "timestamp": "20261208-090257",
+    "full_timestamp": "2026-12-08T09:02:57-08:00",
+    "summary": "macOS 18.5 finally enables native quantized LLM inference on Apple Silicon, removing reliance on external plugins and streamlining local AI development for developers.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "macOS 18.5 native quantized LLM inference developer tools 2026 latest",
+    "source_count": 12,
+    "tags": "macOS, AI inference, Apple Silicon, developer tools",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
