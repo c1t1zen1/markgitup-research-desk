@@ -28664,5 +28664,18 @@
     "source_count": 12,
     "tags": "AI regulation, mental health, legal ethics, synthetic emotion",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2196,
+    "topic": "TikTok Bans Generative AI Filters in US Elections",
+    "file": "html/article-2196-tiktok-bans-generative-ai-filters-in-us-elections-20261208-120136.html",
+    "timestamp": "20261208-120136",
+    "full_timestamp": "2026-12-08T12:01:36-08:00",
+    "summary": "TikTok enforces a strict prohibition on algorithmically created visual effects during the 2026 US midterms to ensure voter authenticity.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok ban generative AI filters US elections 2026",
+    "source_count": 11,
+    "tags": "social media regulation, election integrity, generative AI, content moderation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
