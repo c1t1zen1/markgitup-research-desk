@@ -28677,5 +28677,18 @@
     "source_count": 11,
     "tags": "social media regulation, election integrity, generative AI, content moderation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2197,
+    "topic": "Apple Bans Generative UI Elements in macOS System Settings",
+    "file": "html/article-2197-apple-bans-generative-ui-elements-in-macos-system-settings-20261208-130143.html",
+    "timestamp": "20261208-130143",
+    "full_timestamp": "2026-12-08T13:01:43-08:00",
+    "summary": "Apple restricts AI-generated UI components within macOS System Settings to address privacy concerns from AI agents, marking a shift from synthetic media bans.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple bans generative UI elements macOS system settings 2026",
+    "source_count": 12,
+    "tags": "macOS security, Apple policy, generative UI, local inference",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
