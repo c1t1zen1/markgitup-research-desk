@@ -28508,5 +28508,18 @@
     "source_count": 12,
     "tags": "quantum computing, crypto trading, AI finance, algorithmic efficiency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2184,
+    "topic": "Hollywood Studios Mandate Local AI Models for All Green Screen Work",
+    "file": "html/article-2184-hollywood-studios-mandate-local-ai-models-for-all-green-screen-work-20261208-000142.html",
+    "timestamp": "20261208-000142",
+    "full_timestamp": "2026-12-08T00:01:42-08:00",
+    "summary": "Hollywood studios are enforcing strict local AI processing rules for green screen work to prevent data leaks during high-sensitivity visual effects creation.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Hollywood studios mandate local AI models green screen production 2026",
+    "source_count": 12,
+    "tags": "Film Industry, AI Privacy, Local Processing, Green Screen",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
