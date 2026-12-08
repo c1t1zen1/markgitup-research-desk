@@ -28534,5 +28534,18 @@
     "source_count": 12,
     "tags": "AI regulation, corporate lobbying, policy making, tech ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2186,
+    "topic": "EU Bans 'Emotional AI' in Political Ad Targeting",
+    "file": "html/article-2186-eu-bans-emotional-ai-in-political-ad-targeting-20261208-020157.html",
+    "timestamp": "20261208-020157",
+    "full_timestamp": "2026-12-08T02:01:57-08:00",
+    "summary": "The EU is introducing a landmark 2026 ban specifically targeting AI systems designed to manipulate voter emotions during political advertising, marking a shift from fact-checking to emotional integrity.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU regulation emotional AI political ad targeting bans 2026",
+    "source_count": 12,
+    "tags": "election integrity, EU regulation, AI ethics, deepfake policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
