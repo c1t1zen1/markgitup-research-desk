@@ -28651,5 +28651,18 @@
     "source_count": 12,
     "tags": "election law, deepfakes, campaign finance, US politics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2195,
+    "topic": "AI Therapists Face New Scrutiny Over Emotional Authenticity in US Courts",
+    "file": "html/article-2195-ai-therapists-face-new-scrutiny-over-emotional-authenticity-in-us-courts-20261208-110144.html",
+    "timestamp": "20261208-110144",
+    "full_timestamp": "2026-12-08T11:01:44-08:00",
+    "summary": "US regulators mandate that generative AI in mental health cannot simulate genuine emotional empathy to prevent harm, with seven states now banning AI therapy chatbots as of 2026.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "US courts ban AI therapists simulating emotional empathy for therapy 2026 latest",
+    "source_count": 12,
+    "tags": "AI regulation, mental health, legal ethics, synthetic emotion",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
