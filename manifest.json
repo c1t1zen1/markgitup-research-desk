@@ -28573,5 +28573,18 @@
     "source_count": 12,
     "tags": "Corporate Ethics, AI Regulation, HR Tech, EU Policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2189,
+    "topic": "Fed Requires Real-Time AI Audit Logs for All Commercial Banks",
+    "file": "html/article-2189-fed-requires-real-time-ai-audit-logs-for-all-commercial-banks-20261208-050223.html",
+    "timestamp": "20261208-050223",
+    "full_timestamp": "2026-12-08T05:02:23-08:00",
+    "summary": "Federal Reserve mandates real-time AI audit logs for commercial banks under new 2026 model risk guidance, enforcing unalterable trails for autonomous systems.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "Federal Reserve mandates real-time audit logs generative AI financial models 2026",
+    "source_count": 12,
+    "tags": "RegTech, Banking Compliance, Generative AI, Financial Audit",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
