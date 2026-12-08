@@ -28612,5 +28612,18 @@
     "source_count": 12,
     "tags": "Regulatory Policy, Social Media, AI Ethics, Consumer Protection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2192,
+    "topic": "BlackRock Mandates Quantum-Resistant AI for Regulatory Compliance",
+    "file": "html/article-2192-blackrock-mandates-quantum-resistant-ai-for-regulatory-compliance-20261208-080154.html",
+    "timestamp": "20261208-080154",
+    "full_timestamp": "2026-12-08T08:01:54-08:00",
+    "summary": "BlackRock's regulatory focus now mandates quantum-resistant AI for compliance, shifting from pure performance to preventing future decryption risks.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock quantum resistant AI compliance mandate 2026",
+    "source_count": 12,
+    "tags": "BlackRock, Quantum Security, Financial Regulation, AI Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
