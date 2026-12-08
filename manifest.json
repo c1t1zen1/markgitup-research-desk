@@ -28521,5 +28521,18 @@
     "source_count": 12,
     "tags": "Film Industry, AI Privacy, Local Processing, Green Screen",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2185,
+    "topic": "Tech Giants Lobby for 'Human-in-the-Loop' Mandate on AI Policy",
+    "file": "html/article-2185-tech-giants-lobby-for-human-in-the-loop-mandate-on-ai-policy-20261208-010149.html",
+    "timestamp": "20261208-010149",
+    "full_timestamp": "2026-12-08T01:01:49-08:00",
+    "summary": "Tech giants are lobbying Congress to mandate human oversight in AI policy, shifting from voluntary commitments to technical safeguards before legislative influence.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "tech industry lobbying human oversight AI legislation 2026",
+    "source_count": 12,
+    "tags": "AI regulation, corporate lobbying, policy making, tech ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
