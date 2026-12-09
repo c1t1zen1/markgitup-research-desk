@@ -28742,5 +28742,18 @@
     "source_count": 12,
     "tags": "streaming regulation, AI ethics, film production, content labeling",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2202,
+    "topic": "Major Streaming Services Mandate 'Human-in-the-Loop' Verification for All AI Scripted Scenes",
+    "file": "html/article-2202-major-streaming-services-mandate-human-in-the-loop-verification-for-all-20261208-180242.html",
+    "timestamp": "20261208-180242",
+    "full_timestamp": "2026-12-08T18:02:42-08:00",
+    "summary": "Major streaming services are mandated to enforce human oversight during AI scripted scene creation, shifting focus from watermarking to verifying creative direction and blocking.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "streaming services mandate human verification AI scripted scenes 2026",
+    "source_count": 12,
+    "tags": "content moderation, artificial intelligence, streaming industry, labor policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
