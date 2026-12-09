@@ -28989,5 +28989,18 @@
     "source_count": 12,
     "tags": "AI video production, broadcast regulation, deepfake detection, media compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2221,
+    "topic": "Federal Reserve Bans AI Credit Scoring Without Human Audit",
+    "file": "html/article-2221-federal-reserve-bans-ai-credit-scoring-without-human-audit-20261209-130234.html",
+    "timestamp": "20261209-130234",
+    "full_timestamp": "2026-12-09T13:02:34-08:00",
+    "summary": "The Federal Reserve has introduced a groundbreaking prohibition on real-time algorithmic credit scoring without mandatory human verification, marking a major shift in financial regulation.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Federal Reserve AI credit scoring human audit mandate 2026",
+    "source_count": 12,
+    "tags": "financial-regulation, AI-oversight, credit-scoring, central-banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
