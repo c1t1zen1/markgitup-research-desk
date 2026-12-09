@@ -28924,5 +28924,18 @@
     "source_count": 12,
     "tags": "Regulatory Compliance, Quantum Computing, Financial Tech, AI Auditing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2216,
+    "topic": "Senate Passes Legislation Requiring Human Oversight for All AI Lobbying Tactics",
+    "file": "html/article-2216-senate-passes-legislation-requiring-human-oversight-for-all-ai-lobbying-20261209-080150.html",
+    "timestamp": "20261209-080150",
+    "full_timestamp": "2026-12-09T08:01:50-08:00",
+    "summary": "Senate passes legislation mandating human oversight for all AI lobbying tactics, marking a legislative response to unchecked algorithmic influence in policy-making.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "US Senate bill requiring human oversight AI lobbying tactics 2026",
+    "source_count": 10,
+    "tags": "AI Policy, Washington DC, Legislative Action, Corporate Influence",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
