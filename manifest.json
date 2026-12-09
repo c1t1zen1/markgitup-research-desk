@@ -28768,5 +28768,18 @@
     "source_count": 12,
     "tags": "AI regulation, mental health tech, clinical validation, digital therapeutics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2204,
+    "topic": "SEC Mandates Real-Time Quantum-Safe AI Audits for Hedge Funds",
+    "file": "html/article-2204-sec-mandates-real-time-quantum-safe-ai-audits-for-hedge-funds-20261208-201211.html",
+    "timestamp": "20261208-201211",
+    "full_timestamp": "2026-12-08T20:12:11-08:00",
+    "summary": "SEC mandates quantum-safe AI audits for hedge funds by 2026, requiring post-quantum cryptography integration within LLM inference pipelines to ensure market integrity and investor trust.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC new rules quantum resistant AI trading hedge funds 2026",
+    "source_count": 12,
+    "tags": "Quantum Computing, Financial Regulation, AI Auditing, Hedge Funds",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
