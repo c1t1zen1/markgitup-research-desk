@@ -28911,5 +28911,18 @@
     "source_count": 12,
     "tags": "financial-regulation, synthetic-media, corporate-governance, AI-ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2215,
+    "topic": "SEC Finalizes Real-Time Quantum-Safe Audit Mandate for Hedge Funds",
+    "file": "html/article-2215-sec-finalizes-real-time-quantum-safe-audit-mandate-for-hedge-funds-20261209-070230.html",
+    "timestamp": "20261209-070230",
+    "full_timestamp": "2026-12-09T07:02:30-08:00",
+    "summary": "SEC finalizes real-time quantum-safe audit mandate for hedge funds, prioritizing cryptographic resilience alongside AI compliance in 2026 enforcement actions.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC mandates real-time quantum-safe AI audits for hedge funds 2026",
+    "source_count": 12,
+    "tags": "Regulatory Compliance, Quantum Computing, Financial Tech, AI Auditing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
