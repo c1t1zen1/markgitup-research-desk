@@ -28820,5 +28820,18 @@
     "source_count": 12,
     "tags": "social media regulation, AI moderation, TikTok policy, real-time verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2208,
+    "topic": "FBI Unveils New AI Forensics Unit to Combat Deepfake Election Interference",
+    "file": "html/article-2208-fbi-unveils-new-ai-forensics-unit-to-combat-deepfake-election-interferen-20261209-000152.html",
+    "timestamp": "20261209-000152",
+    "full_timestamp": "2026-12-09T00:01:52-08:00",
+    "summary": "The FBI established a dedicated task force to investigate AI-powered election interference in 2026, collaborating with platforms to remove synthetic content amid rising deepfake threats.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "FBI establishes new AI forensics unit deepfake election interference 2026",
+    "source_count": 12,
+    "tags": "US Law Enforcement, AI Forensics, Election Security, Synthetic Media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
