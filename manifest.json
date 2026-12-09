@@ -28885,5 +28885,18 @@
     "source_count": 12,
     "tags": "AI Regulation, Contract Law, EU Policy, Legal Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2213,
+    "topic": "Central Banks Ban Real-Time Credit Scoring Without Human Audit",
+    "file": "html/article-2213-central-banks-ban-real-time-credit-scoring-without-human-audit-20261209-050154.html",
+    "timestamp": "20261209-050154",
+    "full_timestamp": "2026-12-09T05:01:54-08:00",
+    "summary": "Regulators are shifting away from purely algorithmic credit decisions to enforce mandatory human oversight before any automated lending approval is granted.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks ban real-time credit scoring without human audit 2026",
+    "source_count": 12,
+    "tags": "fintech regulation, credit scoring, AI oversight, banking policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
