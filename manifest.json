@@ -28937,5 +28937,18 @@
     "source_count": 10,
     "tags": "AI Policy, Washington DC, Legislative Action, Corporate Influence",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2217,
+    "topic": "New York State Bans AI-Generated Voter Roll Data Usage",
+    "file": "html/article-2217-new-york-state-bans-ai-generated-voter-roll-data-usage-20261209-090200.html",
+    "timestamp": "20261209-090200",
+    "full_timestamp": "2026-12-09T09:02:00-08:00",
+    "summary": "New York State Attorney General James warns citizens against using AI tools to access or synthesize voter roll data, emphasizing official channels for accurate registration information.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "NY State prohibits AI scraping voter registration lists 2026",
+    "source_count": 12,
+    "tags": "voter integrity, local regulation, AI ethics, election security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
