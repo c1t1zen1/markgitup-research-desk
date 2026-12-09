@@ -29015,5 +29015,18 @@
     "source_count": 12,
     "tags": "regulatory-tech, eu-ai-act, public-sector, automation-bans",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2223,
+    "topic": "Global AI Council Bans 'Synthetic Persona' Use in Diplomatic Summits",
+    "file": "html/article-2223-global-ai-council-bans-synthetic-persona-use-in-diplomatic-summits-20261209-150149.html",
+    "timestamp": "20261209-150149",
+    "full_timestamp": "2026-12-09T15:01:49-08:00",
+    "summary": "First international body to legally prohibit AI-generated human avatars for real-time diplomatic negotiation and record-keeping, addressing deepfake threats to truth in diplomacy.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN or G7 bans synthetic persona deepfakes diplomatic summits 2026",
+    "source_count": 12,
+    "tags": "deepfake legislation, synthetic media, international relations, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
