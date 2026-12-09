@@ -28729,5 +28729,18 @@
     "source_count": 12,
     "tags": "macOS, local AI, enterprise privacy, M5 chip",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2201,
+    "topic": "Netflix Introduces 'Human-Verified' Credits for All AI-Assisted Scenes",
+    "file": "html/article-2201-netflix-introduces-human-verified-credits-for-all-ai-assisted-scenes-20261208-170140.html",
+    "timestamp": "20261208-170140",
+    "full_timestamp": "2026-12-08T17:01:40-08:00",
+    "summary": "Netflix mandates explicit human credit lines for all AI-assisted scenes under new contractual guidelines, shifting industry standards beyond mere watermarking.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix mandatory human verification credits policy AI filmmaking 2026",
+    "source_count": 12,
+    "tags": "streaming regulation, AI ethics, film production, content labeling",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
