@@ -28716,5 +28716,18 @@
     "source_count": 12,
     "tags": "deepfake legislation, synthetic media, international law, digital forensics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2200,
+    "topic": "Apple M5 Silicon Mandates Local Privacy-First LLMs for Enterprise",
+    "file": "html/article-2200-apple-m5-silicon-mandates-local-privacy-first-llms-for-enterprise-20261208-160155.html",
+    "timestamp": "20261208-160155",
+    "full_timestamp": "2026-12-08T16:01:55-08:00",
+    "summary": "Apple M5 Silicon mandates local privacy-first LLMs for enterprise deployments via macOS 18.5, eliminating cloud inference for sensitive data processing.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple M5 Silicon mandate local privacy-first LLM enterprise 2026",
+    "source_count": 12,
+    "tags": "macOS, local AI, enterprise privacy, M5 chip",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
