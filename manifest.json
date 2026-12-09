@@ -28755,5 +28755,18 @@
     "source_count": 12,
     "tags": "content moderation, artificial intelligence, streaming industry, labor policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2203,
+    "topic": "Global Health Agencies Mandate AI-Verified Diagnostic Accuracy for Mental Health Apps",
+    "file": "html/article-2203-global-health-agencies-mandate-ai-verified-diagnostic-accuracy-for-menta-20261208-190142.html",
+    "timestamp": "20261208-190142",
+    "full_timestamp": "2026-12-08T19:01:42-08:00",
+    "summary": "Global health agencies are shifting focus from banning emotional AI to mandating diagnostic accuracy for mental health apps, addressing systemic safety gaps in consumer chatbots.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "WHO mandates AI diagnostic accuracy verification mental health apps 2026",
+    "source_count": 12,
+    "tags": "AI regulation, mental health tech, clinical validation, digital therapeutics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
