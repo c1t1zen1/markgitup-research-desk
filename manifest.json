@@ -28950,5 +28950,18 @@
     "source_count": 12,
     "tags": "voter integrity, local regulation, AI ethics, election security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2218,
+    "topic": "Smart Homes Adopt 'Neural Mesh' Network for Decentralized Device Control",
+    "file": "html/article-2218-smart-homes-adopt-neural-mesh-network-for-decentralized-device-control-20261209-100211.html",
+    "timestamp": "20261209-100211",
+    "full_timestamp": "2026-12-09T10:02:11-08:00",
+    "summary": "Smart homes are shifting toward decentralized 'neural mesh' architectures where devices self-organize locally, prioritizing resilience and predictive AI over centralized cloud control.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "2026 smart home neural mesh network decentralized automation",
+    "source_count": 12,
+    "tags": "smart homes, IoT architecture, decentralized tech, neural networks",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
