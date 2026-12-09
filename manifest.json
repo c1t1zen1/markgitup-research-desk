@@ -28807,5 +28807,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Healthcare AI, Local LLMs, Regulatory Compliance, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2207,
+    "topic": "TikTok Enacts Real-Time 'Human-in-the-Loop' Moderation for AI-Generated Content",
+    "file": "html/article-2207-tiktok-enacts-real-time-human-in-the-loop-moderation-for-ai-generated-co-20261208-230146.html",
+    "timestamp": "20261208-230146",
+    "full_timestamp": "2026-12-08T23:01:46-08:00",
+    "summary": "TikTok mandates live human verification for AI-generated videos before publication, shifting detection from post-publication to pre-publication compliance.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok real-time human-in-the-loop moderation AI generated content 2026",
+    "source_count": 12,
+    "tags": "social media regulation, AI moderation, TikTok policy, real-time verification",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
