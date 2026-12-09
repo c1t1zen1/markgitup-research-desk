@@ -28794,5 +28794,18 @@
     "source_count": 12,
     "tags": "macOS 19.0, healthcare AI, local LLM, HIPAA compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2206,
+    "topic": "Apple M5 Pro Mandates Local LLMs for All Healthcare Data",
+    "file": "html/article-2206-apple-m5-pro-mandates-local-llms-for-all-healthcare-data-20261208-220144.html",
+    "timestamp": "20261208-220144",
+    "full_timestamp": "2026-12-08T22:01:44-08:00",
+    "summary": "Apple M5 Pro mandates local LLMs for healthcare data on Apple Silicon, shifting privacy from voluntary to strict regulatory requirement.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M5 Pro mandatory local LLM isolation healthcare enterprise regulations 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Healthcare AI, Local LLMs, Regulatory Compliance, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
