@@ -29002,5 +29002,18 @@
     "source_count": 12,
     "tags": "financial-regulation, AI-oversight, credit-scoring, central-banking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2222,
+    "topic": "New EU AI Act Bans 'Ghost Agents' in Local Government Procurement Bids",
+    "file": "html/article-2222-new-eu-ai-act-bans-ghost-agents-in-local-government-procurement-bids-20261209-140152.html",
+    "timestamp": "20261209-140152",
+    "full_timestamp": "2026-12-09T14:01:52-08:00",
+    "summary": "EU AI Act bans 'Ghost Agents' in municipal bids; enforcement actions target loss-of-control incidents and automated bidding bots.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "EU AI Act bans ghost agents local government procurement 2026",
+    "source_count": 12,
+    "tags": "regulatory-tech, eu-ai-act, public-sector, automation-bans",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
