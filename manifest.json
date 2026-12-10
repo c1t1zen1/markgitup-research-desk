@@ -29197,5 +29197,18 @@
     "source_count": 12,
     "tags": "financial regulation, AI governance, market stability, central banking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2237,
+    "topic": "Hedge Funds Face New EU Tax on AI-Driven Alpha Signals",
+    "file": "html/article-2237-hedge-funds-face-new-eu-tax-on-ai-driven-alpha-signals-20261210-050150.html",
+    "timestamp": "20261210-050150",
+    "full_timestamp": "2026-12-10T05:01:50-08:00",
+    "summary": "Hedge funds face new EU transparency requirements for AI-driven alpha signals. While bans on ghost agents remain, revenue generation and data disclosure rules create fresh compliance challenges in the European financial sector.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "EU tax on AI-driven alpha signals hedge funds 2026",
+    "source_count": 12,
+    "tags": "fintech regulation, AI trading, EU finance, quantitative investing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
