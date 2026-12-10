@@ -29093,5 +29093,18 @@
     "source_count": 12,
     "tags": "AI regulation, streaming media, synthetic content, human oversight",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2229,
+    "topic": "TikTok Bans AI-Generated Influencers for Political Campaigns Globally",
+    "file": "html/article-2229-tiktok-bans-ai-generated-influencers-for-political-campaigns-globally-20261209-210201.html",
+    "timestamp": "20261209-210201",
+    "full_timestamp": "2026-12-09T21:02:01-08:00",
+    "summary": "TikTok introduces strict guidelines prohibiting AI-generated influencers from participating in political campaigns globally, distinguishing organic content rights from paid advertising restrictions ahead of the 2026 elections.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok ban AI influencers political campaigns 2026 regulations",
+    "source_count": 12,
+    "tags": "AI regulation, short-form video, synthetic influencers, political technology",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
