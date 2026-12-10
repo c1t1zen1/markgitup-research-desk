@@ -29223,5 +29223,18 @@
     "source_count": 12,
     "tags": "macOS hardware, LLM inference, Apple silicon, edge computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2239,
+    "topic": "Tech Giants Lobby for 'Human-in-the-Loop' Mandates on AI Taxonomy",
+    "file": "html/article-2239-tech-giants-lobby-for-human-in-the-loop-mandates-on-ai-taxonomy-20261210-070157.html",
+    "timestamp": "20261210-070157",
+    "full_timestamp": "2026-12-10T07:01:57-08:00",
+    "summary": "Tech giants are aggressively lobbying for 'human-in-the-loop' mandates as a self-regulation strategy to preempt government intervention on AI taxonomy.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "tech companies lobby AI taxonomies human oversight 2026",
+    "source_count": 12,
+    "tags": "AI regulation, corporate lobbying, policy drafting, technology ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
