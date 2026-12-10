@@ -29210,5 +29210,18 @@
     "source_count": 12,
     "tags": "fintech regulation, AI trading, EU finance, quantitative investing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2238,
+    "topic": "Apple Replaces M-Series with Proprietary Neural Engine for LLMs",
+    "file": "html/article-2238-apple-replaces-m-series-with-proprietary-neural-engine-for-llms-20261210-060151.html",
+    "timestamp": "20261210-060151",
+    "full_timestamp": "2026-12-10T06:01:51-08:00",
+    "summary": "Apple's M6 chip introduces a Dual 16-core Neural Engine optimized for local AI inference, marking a shift toward dedicated on-device neural processing for quantized LLMs.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple M-series chips proprietary neural engine 2026 LLM performance",
+    "source_count": 12,
+    "tags": "macOS hardware, LLM inference, Apple silicon, edge computing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
