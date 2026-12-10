@@ -29145,5 +29145,18 @@
     "source_count": 12,
     "tags": "corporate compliance, AI ethics, deepfakes, employee privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2233,
+    "topic": "Global Regulators Crack Down on Synthetic Influencers in Fashion Shows",
+    "file": "html/article-2233-global-regulators-crack-down-on-synthetic-influencers-in-fashion-shows-20261210-010213.html",
+    "timestamp": "20261210-010213",
+    "full_timestamp": "2026-12-10T01:02:13-08:00",
+    "summary": "Global regulators enforce strict synthetic persona bans in live fashion shows, requiring AI disclosure and consent for models, creating a high-pressure compliance landscape distinct from financial reporting.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "fashion industry bans synthetic persona models runway 2026",
+    "source_count": 12,
+    "tags": "fashion tech, synthetic media, regulatory enforcement, runway standards",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
