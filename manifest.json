@@ -29132,5 +29132,18 @@
     "source_count": 12,
     "tags": "AI filmmaking, Hollywood regulations, synthetic media, content verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2232,
+    "topic": "Global Regulators Crack Down on Deepfake Corporate Training Data",
+    "file": "html/article-2232-global-regulators-crack-down-on-deepfake-corporate-training-data-20261210-000148.html",
+    "timestamp": "20261210-000148",
+    "full_timestamp": "2026-12-10T00:01:48-08:00",
+    "summary": "Global regulators now mandate verification of non-consensual biometric data for corporate AI safety models, addressing a critical gap in existing deepfake bans.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "regulators ban AI training data for corporate safety protocols 2026",
+    "source_count": 12,
+    "tags": "corporate compliance, AI ethics, deepfakes, employee privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
