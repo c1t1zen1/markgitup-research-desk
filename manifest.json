@@ -29054,5 +29054,18 @@
     "source_count": 12,
     "tags": "Edge Computing, LLM Inference, Apple Silicon, Hybrid Architecture",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2226,
+    "topic": "Global Regulators Crack Down on 'Synthetic Influencers' in Fashion Shows",
+    "file": "html/article-2226-global-regulators-crack-down-on-synthetic-influencers-in-fashion-shows-20261209-180153.html",
+    "timestamp": "20261209-180153",
+    "full_timestamp": "2026-12-09T18:01:53-08:00",
+    "summary": "Global regulators are tightening controls on AI-generated models in fashion shows, mandating disclosure and detection metadata to protect human talent and consumer trust.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "regulatory ban synthetic influencers fashion runway shows 2026",
+    "source_count": 12,
+    "tags": "fashion technology, regulatory compliance, synthetic media, influencer marketing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
