@@ -29028,5 +29028,18 @@
     "source_count": 12,
     "tags": "deepfake legislation, synthetic media, international relations, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2224,
+    "topic": "Banks Adopt Mandatory 'Human-in-the-Loop' for Cross-Border AI Swaps",
+    "file": "html/article-2224-banks-adopt-mandatory-human-in-the-loop-for-cross-border-ai-swaps-20261209-160141.html",
+    "timestamp": "20261209-160141",
+    "full_timestamp": "2026-12-09T16:01:41-08:00",
+    "summary": "Banks are adopting mandatory human-in-the-loop oversight for cross-border AI swaps to satisfy converging global regulatory demands prioritizing accountability and fairness.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "regulatory mandate human oversight cross-border AI financial trading 2026",
+    "source_count": 12,
+    "tags": "fintech regulation, AI compliance, banking security, cross-border trade",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
