@@ -29171,5 +29171,18 @@
     "source_count": 12,
     "tags": "macos 16, local llm, fintech security, privacy-first ai",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2235,
+    "topic": "Global Mandate Requires Real-Time Biometric Verification for Synthetic Media Broadcasts",
+    "file": "html/article-2235-global-mandate-requires-real-time-biometric-verification-for-synthetic-m-20261210-030154.html",
+    "timestamp": "20261210-030154",
+    "full_timestamp": "2026-12-10T03:01:54-08:00",
+    "summary": "Emerging global mandates now demand real-time biometric overlays for synthetic media broadcasts, distinguishing live verification from static file bans.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "new deepfake legislation real-time biometric verification synthetic media broadcast 2026",
+    "source_count": 12,
+    "tags": "Deepfake Legislation, Synthetic Media, Real-Time Verification, Biometric Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
