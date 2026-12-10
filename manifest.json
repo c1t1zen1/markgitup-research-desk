@@ -29288,5 +29288,18 @@
     "source_count": 12,
     "tags": "legal-tech, judicial-oversight, ai-regulation, liability",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2244,
+    "topic": "Federal Election Commission Bans 'Synthetic Voices' in Candidate Speeches",
+    "file": "html/article-2244-federal-election-commission-bans-synthetic-voices-in-candidate-speeches-20261210-120308.html",
+    "timestamp": "20261210-120308",
+    "full_timestamp": "2026-12-10T12:03:08-08:00",
+    "summary": "The Federal Election Commission targets synthetic voices in candidate speeches, extending transparency bans from visual deepfakes to generative audio.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "Election Commission rules on synthetic voice AI candidates 2026",
+    "source_count": 12,
+    "tags": "US Politics, AI Regulation, Synthetic Media, Election Law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
