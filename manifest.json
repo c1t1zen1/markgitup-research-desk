@@ -29106,5 +29106,18 @@
     "source_count": 12,
     "tags": "AI regulation, short-form video, synthetic influencers, political technology",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2230,
+    "topic": "Chipmakers Shift to On-Device Neural Processing for Privacy",
+    "file": "html/article-2230-chipmakers-shift-to-on-device-neural-processing-for-privacy-20261209-220203.html",
+    "timestamp": "20261209-220203",
+    "full_timestamp": "2026-12-09T22:02:03-08:00",
+    "summary": "Chipmakers are shifting toward proprietary neural engines embedded in silicon to prevent cloud data leakage during sensitive local inference tasks.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "semiconductor manufacturers on-device neural engine privacy standards 2026",
+    "source_count": 12,
+    "tags": "semiconductors, on-device AI, privacy, chip design",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
