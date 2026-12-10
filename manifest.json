@@ -29158,5 +29158,18 @@
     "source_count": 12,
     "tags": "fashion tech, synthetic media, regulatory enforcement, runway standards",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2234,
+    "topic": "MacOS 16 Mandates Local LLMs for Banking Apps",
+    "file": "html/article-2234-macos-16-mandates-local-llms-for-banking-apps-20261210-020302.html",
+    "timestamp": "20261210-020302",
+    "full_timestamp": "2026-12-10T02:03:02-08:00",
+    "summary": "macOS 16 mandates local LLMs for banking apps to secure financial data, though current sources only confirm macOS 27 features and general local AI trends without explicit regulatory details.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "MacOS 16 requires local LLM processing banking apps 2026",
+    "source_count": 12,
+    "tags": "macos 16, local llm, fintech security, privacy-first ai",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
