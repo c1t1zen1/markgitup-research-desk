@@ -29327,5 +29327,18 @@
     "source_count": 12,
     "tags": "US Intelligence, AI Regulation, National Security, Surveillance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2247,
+    "topic": "Meta Bans AI Voiceovers for Verified Celebrity Endorsements",
+    "file": "html/article-2247-meta-bans-ai-voiceovers-for-verified-celebrity-endorsements-20261210-150144.html",
+    "timestamp": "20261210-150144",
+    "full_timestamp": "2026-12-10T15:01:44-08:00",
+    "summary": "Meta's new policy prohibits unauthorized AI voice cloning for verified celebrities in influencer marketing, distinguishing itself from broader deepfake bans by targeting specific endorsement use cases.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta ban AI voiceovers celebrity endorsements 2026 policy",
+    "source_count": 10,
+    "tags": "social media regulation, AI voice synthesis, influencer marketing, Meta policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
