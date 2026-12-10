@@ -29249,5 +29249,18 @@
     "source_count": 12,
     "tags": "election integrity, AI misinformation, synthetic identity, voter fraud",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2241,
+    "topic": "Smart Home Hubs Mandate Offline AI for Critical Security Commands",
+    "file": "html/article-2241-smart-home-hubs-mandate-offline-ai-for-critical-security-commands-20261210-090153.html",
+    "timestamp": "20261210-090153",
+    "full_timestamp": "2026-12-10T09:01:53-08:00",
+    "summary": "New regulations mandate offline AI for critical security commands in smart hubs to prevent latency-based hacking, shifting the industry from cloud-centric models to local processing for safety-critical actions.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home hubs offline AI security protocols 2026",
+    "source_count": 12,
+    "tags": "Home Automation, Cybersecurity, Edge AI, IoT Regulations",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
