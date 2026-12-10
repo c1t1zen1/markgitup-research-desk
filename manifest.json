@@ -29184,5 +29184,18 @@
     "source_count": 12,
     "tags": "Deepfake Legislation, Synthetic Media, Real-Time Verification, Biometric Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2236,
+    "topic": "Central Banks Require 'Human-in-the-Loop' for Algorithmic Liquidity Swaps",
+    "file": "html/article-2236-central-banks-require-human-in-the-loop-for-algorithmic-liquidity-swaps-20261210-040151.html",
+    "timestamp": "20261210-040151",
+    "full_timestamp": "2026-12-10T04:01:51-08:00",
+    "summary": "Global central banks are mandating human validation for high-frequency algorithmic trades to curb volatility and prevent autonomous liquidity swarms.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "central banks mandate human oversight algorithmic liquidity swaps 2026",
+    "source_count": 12,
+    "tags": "financial regulation, AI governance, market stability, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
