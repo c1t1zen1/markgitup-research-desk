@@ -29119,5 +29119,18 @@
     "source_count": 12,
     "tags": "semiconductors, on-device AI, privacy, chip design",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2231,
+    "topic": "Hollywood Studios Mandate 'Human-in-the-Loop' for AI Script-to-Scene Workflows",
+    "file": "html/article-2231-hollywood-studios-mandate-human-in-the-loop-for-ai-script-to-scene-workf-20261209-230149.html",
+    "timestamp": "20261209-230149",
+    "full_timestamp": "2026-12-09T23:01:49-08:00",
+    "summary": "Major film studios enforce new 'human-in-the-loop' mandates requiring director approval of every AI-generated scene before final rendering.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood studios mandatory human oversight AI video generation scripts 2026",
+    "source_count": 12,
+    "tags": "AI filmmaking, Hollywood regulations, synthetic media, content verification",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
