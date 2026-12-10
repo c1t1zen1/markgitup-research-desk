@@ -29262,5 +29262,18 @@
     "source_count": 12,
     "tags": "Home Automation, Cybersecurity, Edge AI, IoT Regulations",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2242,
+    "topic": "SEC Scrutinizes AI Bot Disclosure Rules for Crypto Futures",
+    "file": "html/article-2242-sec-scrutinizes-ai-bot-disclosure-rules-for-crypto-futures-20261210-100151.html",
+    "timestamp": "20261210-100151",
+    "full_timestamp": "2026-12-10T10:01:51-08:00",
+    "summary": "The SEC has proposed 'Regulation Crypto Assets' to mandate transparency in crypto investment contracts, shifting from enforcement-based regulation to a framework requiring specific disclosure rules for algorithmic trading and decision-making processes.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC new rules AI trading bots crypto futures disclosure 2026",
+    "source_count": 12,
+    "tags": "Regulatory Tech, Crypto Futures, AI Compliance, Financial Markets",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
