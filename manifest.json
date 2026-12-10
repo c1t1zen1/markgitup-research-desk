@@ -29301,5 +29301,18 @@
     "source_count": 12,
     "tags": "US Politics, AI Regulation, Synthetic Media, Election Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2245,
+    "topic": "EU Bans 'Ghost Writers' in EU Parliament AI Drafts",
+    "file": "html/article-2245-eu-bans-ghost-writers-in-eu-parliament-ai-drafts-20261210-130153.html",
+    "timestamp": "20261210-130153",
+    "full_timestamp": "2026-12-10T13:01:53-08:00",
+    "summary": "EU lawmakers now manually verify every sentence in policy proposals after disabling built-in AI drafting tools to prevent unauthorized generation of legislative text.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "European Parliament bans AI ghost writers for legislative drafts 2026",
+    "source_count": 12,
+    "tags": "EU Legislation, AI Governance, Parliamentary Process, Synthetic Media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
