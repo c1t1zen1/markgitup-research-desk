@@ -29379,5 +29379,18 @@
     "source_count": 10,
     "tags": "financial reporting, regulatory compliance, AI ethics, SEC action",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2251,
+    "topic": "Quantum-Resistant Encryption Mandates Real-Time AI Video Decryption",
+    "file": "html/article-2251-quantum-resistant-encryption-mandates-real-time-ai-video-decryption-20261210-190313.html",
+    "timestamp": "20261210-190313",
+    "full_timestamp": "2026-12-10T19:03:13-08:00",
+    "summary": "A new mandate requires real-time AI video decryption using post-quantum cryptography to secure streams against future quantum computing threats.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "quantum-resistant encryption real-time AI video streaming 2026",
+    "source_count": 12,
+    "tags": "Quantum Security, AI Video Streaming, Encryption Standards, Tech Policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
