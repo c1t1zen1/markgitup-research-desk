@@ -29626,5 +29626,18 @@
     "source_count": 10,
     "tags": "AI regulation, Smart Home Security, Voice Biometrics, EU Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2270,
+    "topic": "BlackRock Mandates 'Explainable Alpha' for All Quantitative Funds",
+    "file": "html/article-2270-blackrock-mandates-explainable-alpha-for-all-quantitative-funds-20261211-140334.html",
+    "timestamp": "20261211-140334",
+    "full_timestamp": "2026-12-11T14:03:34-08:00",
+    "summary": "BlackRock now mandates 'Explainable Alpha' for all quantitative funds, shifting focus from opaque performance to regulatory compliance and transparent reasoning.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock new regulation explainable AI alpha hedge funds 2026",
+    "source_count": 11,
+    "tags": "quantum finance, regulatory tech, AI governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
