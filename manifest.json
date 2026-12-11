@@ -29470,5 +29470,18 @@
     "source_count": 12,
     "tags": "AI regulation, deepfakes, financial fraud, corporate governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2258,
+    "topic": "Smart Home Hubs Require Local Neural Processing for Privacy Compliance",
+    "file": "html/article-2258-smart-home-hubs-require-local-neural-processing-for-privacy-compliance-20261211-020149.html",
+    "timestamp": "20261211-020149",
+    "full_timestamp": "2026-12-11T02:01:49-08:00",
+    "summary": "Federal privacy mandates now require smart home hubs to process critical automation logic locally, eliminating cloud dependencies to prevent data interception.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home hubs mandate offline AI processing 2026 privacy regulations",
+    "source_count": 9,
+    "tags": "IoT Security, Smart Home, Privacy Regulations, Offline AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
