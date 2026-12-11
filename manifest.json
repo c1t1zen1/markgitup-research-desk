@@ -29392,5 +29392,18 @@
     "source_count": 12,
     "tags": "Quantum Security, AI Video Streaming, Encryption Standards, Tech Policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2252,
+    "topic": "FCC Enforces Real-Time Voice Fingerprint Verification for All Candidate Ads",
+    "file": "html/article-2252-fcc-enforces-real-time-voice-fingerprint-verification-for-all-candidate-20261210-200152.html",
+    "timestamp": "20261210-200152",
+    "full_timestamp": "2026-12-10T20:01:52-08:00",
+    "summary": "The FCC has announced real-time voice fingerprint verification for candidate ads to combat deepfake proliferation in swing states.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FCC mandates real-time voice fingerprint verification for 2026 US elections",
+    "source_count": 11,
+    "tags": "election security, voice biometrics, synthetic media regulation, FCC policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
