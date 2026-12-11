@@ -29600,5 +29600,18 @@
     "source_count": 10,
     "tags": "fintech regulation, privacy tech, blockchain compliance, anti-money laundering",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2268,
+    "topic": "Apple M5 Max Enables Local AI Agents for Enterprise Workflows",
+    "file": "html/article-2268-apple-m5-max-enables-local-ai-agents-for-enterprise-workflows-20261211-120220.html",
+    "timestamp": "20261211-120220",
+    "full_timestamp": "2026-12-11T12:02:20-08:00",
+    "summary": "Apple's M5 Max chip enables local AI agents for enterprise workflows, prioritizing privacy and on-device processing without cloud dependency.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M5 Max local AI agents enterprise workflows 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, Local AI, Enterprise Computing, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
