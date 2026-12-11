@@ -29574,5 +29574,18 @@
     "source_count": 12,
     "tags": "national security, AI regulation, intelligence, surveillance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2266,
+    "topic": "Netflix Implements Real-Time Neural Style Transfer for Live Broadcasts",
+    "file": "html/article-2266-netflix-implements-real-time-neural-style-transfer-for-live-broadcasts-20261211-100151.html",
+    "timestamp": "20261211-100151",
+    "full_timestamp": "2026-12-11T10:01:51-08:00",
+    "summary": "Netflix deploys proprietary AI to transform video aesthetics during live broadcasts without post-production rendering, though sources only confirm its streaming identity.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix real-time neural style transfer live broadcast 2026",
+    "source_count": 10,
+    "tags": "real-time AI, streaming tech, generative video",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
