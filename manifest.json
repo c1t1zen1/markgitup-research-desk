@@ -29431,5 +29431,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, EU AI Regulation, Local LLMs, Enterprise Inference",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2255,
+    "topic": "Apple's New 'LocalStack' Mandates Offline Neural Processing for All Mac Users",
+    "file": "html/article-2255-apple-s-new-localstack-mandates-offline-neural-processing-for-all-mac-us-20261210-230149.html",
+    "timestamp": "20261210-230149",
+    "full_timestamp": "2026-12-10T23:01:49-08:00",
+    "summary": "Apple's new 'LocalStack' mandates offline neural processing for all Macs, shifting from hardware-only updates to a regulatory requirement for core functions.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple LocalStack mandate offline neural processing macOS 2026",
+    "source_count": 10,
+    "tags": "macOS, local ai, privacy, regulatory tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
