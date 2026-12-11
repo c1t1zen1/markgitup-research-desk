@@ -29587,5 +29587,18 @@
     "source_count": 10,
     "tags": "real-time AI, streaming tech, generative video",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2267,
+    "topic": "Central Banks Mandate Zero-Knowledge Proofs for Cross-Border Crypto Settlements",
+    "file": "html/article-2267-central-banks-mandate-zero-knowledge-proofs-for-cross-border-crypto-sett-20261211-110155.html",
+    "timestamp": "20261211-110155",
+    "full_timestamp": "2026-12-11T11:01:55-08:00",
+    "summary": "Regulators are mandating zero-knowledge proofs for cross-border crypto settlements, forcing traditional banking to verify transaction legitimacy without exposing sensitive account details.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks zero-knowledge proofs cross-border crypto settlements 2026",
+    "source_count": 10,
+    "tags": "fintech regulation, privacy tech, blockchain compliance, anti-money laundering",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
