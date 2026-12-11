@@ -29418,5 +29418,18 @@
     "source_count": 12,
     "tags": "regulatory-tech, algorithmic-trading, securities-law, financial-surveillance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2254,
+    "topic": "Apple M-Series LLMs Face New EU Ban on Local Training",
+    "file": "html/article-2254-apple-m-series-llms-face-new-eu-ban-on-local-training-20261210-220307.html",
+    "timestamp": "20261210-220307",
+    "full_timestamp": "2026-12-10T22:03:07-08:00",
+    "summary": "New EU regulations specifically target the deployment of locally trained M-Series Apple Silicon LLMs for enterprise inference, distinct from prior consumer data bans.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "EU AI Act Apple M-series local LLM training restrictions 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, EU AI Regulation, Local LLMs, Enterprise Inference",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
