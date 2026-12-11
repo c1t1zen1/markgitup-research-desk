@@ -29444,5 +29444,18 @@
     "source_count": 10,
     "tags": "macOS, local ai, privacy, regulatory tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2256,
+    "topic": "FDA Approves First AI-Powered Diagnostic for Early Alzheimer's Detection",
+    "file": "html/article-2256-fda-approves-first-ai-powered-diagnostic-for-early-alzheimer-s-detection-20261211-000139.html",
+    "timestamp": "20261211-000139",
+    "full_timestamp": "2026-12-11T00:01:39-08:00",
+    "summary": "FDA guidance on AI diagnostic systems shifts mental health toward predictive care, though specific Alzheimer's approval details remain unverified in provided snippets.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI tool early Alzheimer's diagnosis 2026",
+    "source_count": 7,
+    "tags": "AI Health, Neurology, FDA Approval, Predictive Medicine",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
