@@ -29548,5 +29548,18 @@
     "source_count": 12,
     "tags": "election integrity, AI misinformation, digital rights, global policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2264,
+    "topic": "Apple M5 Max Unlocks 100GB Local Context Window for LLMs",
+    "file": "html/article-2264-apple-m5-max-unlocks-100gb-local-context-window-for-llms-20261211-080138.html",
+    "timestamp": "20261211-080138",
+    "full_timestamp": "2026-12-11T08:01:38-08:00",
+    "summary": "Apple's M5 Max chip enables unprecedented 100GB local context windows for LLMs, removing cloud dependency while leveraging new hardware architecture.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple M5 Max chip 100GB local context window LLMs 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, Local LLMs, Hardware Innovation, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
