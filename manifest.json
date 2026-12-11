@@ -29613,5 +29613,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Local AI, Enterprise Computing, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2269,
+    "topic": "New EU AI Act Mandates Real-Time Voice Biometrics for All Smart Speakers",
+    "file": "html/article-2269-new-eu-ai-act-mandates-real-time-voice-biometrics-for-all-smart-speakers-20261211-130150.html",
+    "timestamp": "20261211-130150",
+    "full_timestamp": "2026-12-11T13:01:50-08:00",
+    "summary": "New EU AI Act mandates real-time voice biometrics for smart speakers, shifting focus from privacy to live verification compliance across household devices.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "EU AI Act real-time voice biometrics smart speakers 2026",
+    "source_count": 10,
+    "tags": "AI regulation, Smart Home Security, Voice Biometrics, EU Law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
