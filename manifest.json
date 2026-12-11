@@ -29509,5 +29509,18 @@
     "source_count": 11,
     "tags": "legal tech, bar exam, AI regulation, US Supreme Court",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2261,
+    "topic": "SEC Crackdown on 'Black Box' Hedge Fund Alpha Models",
+    "file": "html/article-2261-sec-crackdown-on-black-box-hedge-fund-alpha-models-20261211-050145.html",
+    "timestamp": "20261211-050145",
+    "full_timestamp": "2026-12-11T05:01:45-08:00",
+    "summary": "SEC regulators are mandating hedge funds disclose reasoning behind algorithmic trade decisions before quarterly reports to combat opaque 'black box' models.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC rules requiring explainable AI trading models for public filings 2026",
+    "source_count": 10,
+    "tags": "quantum finance, algorithmic trading, regulatory compliance, SEC enforcement",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
