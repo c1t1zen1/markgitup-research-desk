@@ -29483,5 +29483,18 @@
     "source_count": 9,
     "tags": "IoT Security, Smart Home, Privacy Regulations, Offline AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2259,
+    "topic": "Global Summit Bans Autonomous AI Agents in Critical Infrastructure",
+    "file": "html/article-2259-global-summit-bans-autonomous-ai-agents-in-critical-infrastructure-20261211-030152.html",
+    "timestamp": "20261211-030152",
+    "full_timestamp": "2026-12-11T03:01:52-08:00",
+    "summary": "Global regulators have unified rules banning fully autonomous coding agents from managing critical infrastructure like power grids and transport systems.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "2026 global summit ban autonomous AI agents critical infrastructure",
+    "source_count": 12,
+    "tags": "autonomous agents, critical infrastructure, global regulation, AI safety",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
