@@ -29639,5 +29639,18 @@
     "source_count": 11,
     "tags": "quantum finance, regulatory tech, AI governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2271,
+    "topic": "FDA Approves First AI Therapist for Severe Depression in 2026",
+    "file": "html/article-2271-fda-approves-first-ai-therapist-for-severe-depression-in-2026-20261211-150147.html",
+    "timestamp": "20261211-150147",
+    "full_timestamp": "2026-12-11T15:01:47-08:00",
+    "summary": "In 2026, the FDA approves an autonomous AI entity for independent psychotherapy sessions targeting severe depression, marking a historic shift from diagnostic tools to active therapeutic agents.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI therapist depression treatment 2026 breakthrough",
+    "source_count": 10,
+    "tags": "AI mental health, FDA approval, depression treatment, autonomous agents",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
