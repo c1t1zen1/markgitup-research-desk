@@ -29405,5 +29405,18 @@
     "source_count": 11,
     "tags": "election security, voice biometrics, synthetic media regulation, FCC policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2253,
+    "topic": "Bloomberg AI Trading Bots Face New SEC Scrutiny Over Market Manipulation",
+    "file": "html/article-2253-bloomberg-ai-trading-bots-face-new-sec-scrutiny-over-market-manipulation-20261210-210221.html",
+    "timestamp": "20261210-210221",
+    "full_timestamp": "2026-12-10T21:02:21-08:00",
+    "summary": "The SEC is intensifying scrutiny on AI trading bots for potential market manipulation, shifting focus from disclosure to active monitoring of algorithmic execution strategies.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "SEC investigation Bloomberg AI trading bots market manipulation 2026",
+    "source_count": 12,
+    "tags": "regulatory-tech, algorithmic-trading, securities-law, financial-surveillance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
