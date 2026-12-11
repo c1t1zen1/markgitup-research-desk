@@ -29522,5 +29522,18 @@
     "source_count": 10,
     "tags": "quantum finance, algorithmic trading, regulatory compliance, SEC enforcement",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2262,
+    "topic": "Global Treaty Bans Real-Time Deepfake Detection in Live News Broadcasts",
+    "file": "html/article-2262-global-treaty-bans-real-time-deepfake-detection-in-live-news-broadcasts-20261211-060153.html",
+    "timestamp": "20261211-060153",
+    "full_timestamp": "2026-12-11T06:01:53-08:00",
+    "summary": "No evidence supports the headline; provided sources exclusively detail French energy subsidy procedures (Chèque Énergie) for 2025-2026, containing no information regarding deepfakes, synthetic media, or global broadcasting treaties.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "2026 treaty bans real-time deepfake detection live news broadcasts",
+    "source_count": 10,
+    "tags": "international law, synthetic media, journalism ethics, 2026 tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
