@@ -29340,5 +29340,18 @@
     "source_count": 10,
     "tags": "social media regulation, AI voice synthesis, influencer marketing, Meta policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2248,
+    "topic": "Tech Giants Push Back on Federal AI Lobbying Ban",
+    "file": "html/article-2248-tech-giants-push-back-on-federal-ai-lobbying-ban-20261210-160144.html",
+    "timestamp": "20261210-160144",
+    "full_timestamp": "2026-12-10T16:01:44-08:00",
+    "summary": "Major tech firms are mounting a rare bipartisan legal challenge to a new Executive Order restricting direct AI lobbying in Washington, marking a significant shift from previous human-in-the-loop mandates.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "tech giants lobby against federal AI lobbying ban Washington 2026",
+    "source_count": 11,
+    "tags": "AI policy, tech lobbying, Washington DC, federal regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
