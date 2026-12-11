@@ -29457,5 +29457,18 @@
     "source_count": 7,
     "tags": "AI Health, Neurology, FDA Approval, Predictive Medicine",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2257,
+    "topic": "Regulators Crack Down on 'Deepfake' Corporate Fraud in 2026",
+    "file": "html/article-2257-regulators-crack-down-on-deepfake-corporate-fraud-in-2026-20261211-010153.html",
+    "timestamp": "20261211-010153",
+    "full_timestamp": "2026-12-11T01:01:53-08:00",
+    "summary": "In 2026, new federal mandates require real-time forensic watermarking for all AI-generated video content used in financial reporting and public communications to combat corporate fraud.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "SEC new rules deepfake corporate fraud video avatars 2026",
+    "source_count": 12,
+    "tags": "AI regulation, deepfakes, financial fraud, corporate governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
