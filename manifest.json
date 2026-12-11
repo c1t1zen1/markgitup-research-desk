@@ -29366,5 +29366,18 @@
     "source_count": 12,
     "tags": "EU AI Act, Local AI, Data Privacy, Synthetic Data",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2250,
+    "topic": "SEC Finalizes Ban on AI-Generated Financial Forecasts in Public Filings",
+    "file": "html/article-2250-sec-finalizes-ban-on-ai-generated-financial-forecasts-in-public-filings-20261210-180151.html",
+    "timestamp": "20261210-180151",
+    "full_timestamp": "2026-12-10T18:01:51-08:00",
+    "summary": "Regulators are now enforcing strict prohibitions on using generative models to create forward-looking statements without explicit human verification, marking a major shift from mere disclosure requirements to active prevention of synthetic data in official documents.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC ban AI generated financial forecasts public filings 2026",
+    "source_count": 10,
+    "tags": "financial reporting, regulatory compliance, AI ethics, SEC action",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
