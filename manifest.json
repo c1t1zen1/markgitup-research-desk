@@ -29353,5 +29353,18 @@
     "source_count": 11,
     "tags": "AI policy, tech lobbying, Washington DC, federal regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2249,
+    "topic": "New EU AI Act Bans Pre-Training on Sensitive Consumer Data",
+    "file": "html/article-2249-new-eu-ai-act-bans-pre-training-on-sensitive-consumer-data-20261210-170147.html",
+    "timestamp": "20261210-170147",
+    "full_timestamp": "2026-12-10T17:01:47-08:00",
+    "summary": "The new EU AI Act explicitly prohibits training foundational models on non-anonymized personal data, forcing Mac-based local deployments to rely strictly on synthetic or public datasets.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "EU AI Act ban pre-training consumer data 2026",
+    "source_count": 12,
+    "tags": "EU AI Act, Local AI, Data Privacy, Synthetic Data",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
