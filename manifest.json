@@ -29704,5 +29704,18 @@
     "source_count": 12,
     "tags": "quantum computing, financial tech, AI trading, BlackRock",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2276,
+    "topic": "Senate Passes Historic AI Lobbying Disclosure Act for 2027 Elections",
+    "file": "html/article-2276-senate-passes-historic-ai-lobbying-disclosure-act-for-2027-elections-20261211-200152.html",
+    "timestamp": "20261211-200152",
+    "full_timestamp": "2026-12-11T20:01:52-08:00",
+    "summary": "Senate passes historic AI lobbying disclosure act for 2027 elections, marking a novel regulatory step forcing firms to publicly disclose expenditures rather than technical bans.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate AI lobbying disclosure bill 2026 Washington DC",
+    "source_count": 12,
+    "tags": "AI Policy, Lobbying, US Senate, Tech Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
