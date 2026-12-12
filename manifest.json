@@ -29665,5 +29665,18 @@
     "source_count": 10,
     "tags": "macos privacy, data sovereignty, local ai regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2273,
+    "topic": "Hollywood Studios Mandate Real-Time AI Watermarking for Streaming",
+    "file": "html/article-2273-hollywood-studios-mandate-real-time-ai-watermarking-for-streaming-20261211-170144.html",
+    "timestamp": "20261211-170144",
+    "full_timestamp": "2026-12-11T17:01:44-08:00",
+    "summary": "Major film studios are enforcing mandatory real-time AI watermarking on all new releases to combat generative forgery in global markets.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Hollywood studios mandate real-time AI watermarking streaming 2026",
+    "source_count": 10,
+    "tags": "AI Video, Streaming Rights, Deepfakes, Hollywood",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
