@@ -29691,5 +29691,18 @@
     "source_count": 12,
     "tags": "Quantum Security, Fintech Regulation, AI Governance, Post-Quantum Cryptography",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2275,
+    "topic": "BlackRock Unlocks Quantum-Proof Alpha Models for Crypto Trading",
+    "file": "html/article-2275-blackrock-unlocks-quantum-proof-alpha-models-for-crypto-trading-20261211-190149.html",
+    "timestamp": "20261211-190149",
+    "full_timestamp": "2026-12-11T19:01:49-08:00",
+    "summary": "BlackRock's quantum-resistant algorithms promise secure crypto trading strategies, though current evidence focuses on general AI bots and BlackRock's institutional identity rather than specific quantum breakthroughs.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "BlackRock quantum-resistant AI crypto trading bot performance 2026",
+    "source_count": 12,
+    "tags": "quantum computing, financial tech, AI trading, BlackRock",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
