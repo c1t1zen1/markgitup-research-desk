@@ -29678,5 +29678,18 @@
     "source_count": 10,
     "tags": "AI Video, Streaming Rights, Deepfakes, Hollywood",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2274,
+    "topic": "Quantum-Resistant Encryption Mandated for All Banking AI Models by 2027",
+    "file": "html/article-2274-quantum-resistant-encryption-mandated-for-all-banking-ai-models-by-2027-20261211-180207.html",
+    "timestamp": "20261211-180207",
+    "full_timestamp": "2026-12-11T18:02:07-08:00",
+    "summary": "Financial institutions face a critical transition by 2027 to mandate quantum-resistant encryption within their proprietary AI models, driven by NIST's post-quantum cryptography standards.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "NIST quantum-resistant encryption standards banking AI implementation 2026",
+    "source_count": 12,
+    "tags": "Quantum Security, Fintech Regulation, AI Governance, Post-Quantum Cryptography",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
