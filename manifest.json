@@ -29717,5 +29717,18 @@
     "source_count": 12,
     "tags": "AI Policy, Lobbying, US Senate, Tech Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2277,
+    "topic": "Fed Mandates Real-Time AI Audit Logs for All Quantitative Funds",
+    "file": "html/article-2277-fed-mandates-real-time-ai-audit-logs-for-all-quantitative-funds-20261211-210151.html",
+    "timestamp": "20261211-210151",
+    "full_timestamp": "2026-12-11T21:01:51-08:00",
+    "summary": "Federal regulators are shifting from ex-post validation to mandatory live observability of algorithmic decision-making processes in quantitative funds.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Federal Reserve requires real-time audit logs for AI trading models 2026",
+    "source_count": 12,
+    "tags": "financial regulation, AI compliance, quantitative trading, central bank policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
