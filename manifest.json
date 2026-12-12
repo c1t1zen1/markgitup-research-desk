@@ -29743,5 +29743,18 @@
     "source_count": 10,
     "tags": "international law, deepfakes, diplomacy, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2279,
+    "topic": "Global Mandate Requires Real-Time Voter Biometric Verification at Polling Stations",
+    "file": "html/article-2279-global-mandate-requires-real-time-voter-biometric-verification-at-pollin-20261211-230106.html",
+    "timestamp": "20261211-230106",
+    "full_timestamp": "2026-12-11T23:01:06-08:00",
+    "summary": "No credible evidence supports a global mandate for real-time biometric voter verification; provided sources confirm the UN's general purpose but contain no data on election integrity mandates or biometric requirements.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "UN resolution real-time biometric voter verification 2026 election security",
+    "source_count": 12,
+    "tags": "election integrity, biometric verification, AI fraud, global governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
