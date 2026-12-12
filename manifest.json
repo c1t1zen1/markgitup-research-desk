@@ -29652,5 +29652,18 @@
     "source_count": 10,
     "tags": "AI mental health, FDA approval, depression treatment, autonomous agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2272,
+    "topic": "MacOS Enforces Strict Data Residency Rules for Local LLMs",
+    "file": "html/article-2272-macos-enforces-strict-data-residency-rules-for-local-llms-20261211-160222.html",
+    "timestamp": "20261211-160222",
+    "full_timestamp": "2026-12-11T16:02:22-08:00",
+    "summary": "macOS 27 enforces strict data residency rules for local LLMs, mandating that locally trained models physically reside within specific geographic jurisdictions.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "macos data residency laws local llm training 2026",
+    "source_count": 10,
+    "tags": "macos privacy, data sovereignty, local ai regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
