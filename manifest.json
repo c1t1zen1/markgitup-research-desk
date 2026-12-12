@@ -29756,5 +29756,18 @@
     "source_count": 12,
     "tags": "election integrity, biometric verification, AI fraud, global governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2280,
+    "topic": "JPMorgan Chase Deploys Quantum-Safe AI for High-Frequency Trading",
+    "file": "html/article-2280-jpmorgan-chase-deploys-quantum-safe-ai-for-high-frequency-trading-20261212-000100.html",
+    "timestamp": "20261212-000100",
+    "full_timestamp": "2026-12-12T00:01:00-08:00",
+    "summary": "JPMorgan Chase deploys quantum-safe AI for high-frequency trading to prevent future decryption attacks. This marks a major integration of post-quantum cryptography into real-time algorithmic models.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "JPMorgan Chase quantum safe AI high frequency trading 2026",
+    "source_count": 10,
+    "tags": "financial technology, cybersecurity, quantum computing, banking regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
