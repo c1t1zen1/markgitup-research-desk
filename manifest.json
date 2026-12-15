@@ -29808,5 +29808,18 @@
     "source_count": 10,
     "tags": "regulatory-tech, crypto-compliance, AI-monitoring, financial-regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2284,
+    "topic": "Hollywood Mandates Real-Time AI Watermarking for Streaming",
+    "file": "html/article-2284-hollywood-mandates-real-time-ai-watermarking-for-streaming-20261215-050126.html",
+    "timestamp": "20261215-050126",
+    "full_timestamp": "2026-12-15T05:01:26-08:00",
+    "summary": "Hollywood studios mandate real-time AI watermarking for streaming content to distinguish human-made footage from synthetic generation.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood studios mandate real-time AI watermarking streaming 2026",
+    "source_count": 12,
+    "tags": "film industry, ai regulation, content creation, streaming",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
