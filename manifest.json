@@ -29821,5 +29821,18 @@
     "source_count": 12,
     "tags": "film industry, ai regulation, content creation, streaming",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2285,
+    "topic": "Fed Mandates Quantum-Safe AI for High-Frequency Trading",
+    "file": "html/article-2285-fed-mandates-quantum-safe-ai-for-high-frequency-trading-20261215-060159.html",
+    "timestamp": "20261215-060159",
+    "full_timestamp": "2026-12-15T06:01:59-08:00",
+    "summary": "New regulatory focus mandates quantum-resistant algorithms in high-frequency trading systems under federal oversight.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "Federal Reserve quantum safe AI high frequency trading mandate 2026",
+    "source_count": 10,
+    "tags": "financial regulation, quantum computing, AI security, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
