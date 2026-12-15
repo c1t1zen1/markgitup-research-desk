@@ -29938,5 +29938,18 @@
     "source_count": 12,
     "tags": "AI healthcare, mental health regulation, FDA approval, digital therapeutics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2294,
+    "topic": "NASA Mandates Real-Time AI Safety Protocols for Mars Rover Missions",
+    "file": "html/article-2294-nasa-mandates-real-time-ai-safety-protocols-for-mars-rover-missions-20261215-150204.html",
+    "timestamp": "20261215-150204",
+    "full_timestamp": "2026-12-15T15:02:04-08:00",
+    "summary": "NASA has no public mandate for real-time AI safety protocols on Mars rovers; current search evidence lists only general agency missions and recent telescope launches.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "NASA mandates real-time AI safety protocols Mars rover 2026",
+    "source_count": 10,
+    "tags": "space exploration, AI safety, NASA, Mars mission",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
