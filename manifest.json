@@ -29795,5 +29795,18 @@
     "source_count": 11,
     "tags": "AI regulation, autonomous agents, cybersecurity, code transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2283,
+    "topic": "SEC Approves First Real-Time AI Compliance Bot for Crypto Exchanges",
+    "file": "html/article-2283-sec-approves-first-real-time-ai-compliance-bot-for-crypto-exchanges-20261215-040153.html",
+    "timestamp": "20261215-040153",
+    "full_timestamp": "2026-12-15T04:01:53-08:00",
+    "summary": "The SEC's mandate of live AI compliance monitoring for crypto exchanges represents a historic regulatory shift from post-trade audits to continuous behavioral surveillance.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC approves real-time AI compliance bot crypto exchanges 2026",
+    "source_count": 10,
+    "tags": "regulatory-tech, crypto-compliance, AI-monitoring, financial-regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
