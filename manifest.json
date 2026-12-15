@@ -29925,5 +29925,18 @@
     "source_count": 10,
     "tags": "entertainment regulation, live streaming tech, biometric security, AI detection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2293,
+    "topic": "FDA Approves First FDA-Certified AI Therapist for Depression Treatment",
+    "file": "html/article-2293-fda-approves-first-fda-certified-ai-therapist-for-depression-treatment-20261215-140123.html",
+    "timestamp": "20261215-140123",
+    "full_timestamp": "2026-12-15T14:01:23-08:00",
+    "summary": "The FDA has approved the first fully autonomous AI agent for delivering clinical therapy sessions without human oversight, marking a significant regulatory milestone in mental health.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI therapist depression treatment 2026",
+    "source_count": 12,
+    "tags": "AI healthcare, mental health regulation, FDA approval, digital therapeutics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
