@@ -29873,5 +29873,18 @@
     "source_count": 10,
     "tags": "deepfakes, synthetic media, EU regulation, social media policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2289,
+    "topic": "US Intelligence Agency Deploys 'Sentinel' AI for Predictive Threat Mapping",
+    "file": "html/article-2289-us-intelligence-agency-deploys-sentinel-ai-for-predictive-threat-mapping-20261215-100128.html",
+    "timestamp": "20261215-100128",
+    "full_timestamp": "2026-12-15T10:01:28-08:00",
+    "summary": "US Intelligence agencies are exploring autonomous AI tools like 'Sentinel' to synthesize open-source data into real-time geopolitical threat maps for national security.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence Sentinel AI predictive threat mapping 2026",
+    "source_count": 12,
+    "tags": "national security, AI surveillance, predictive analytics, intelligence",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
