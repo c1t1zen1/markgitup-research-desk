@@ -29886,5 +29886,18 @@
     "source_count": 12,
     "tags": "national security, AI surveillance, predictive analytics, intelligence",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2290,
+    "topic": "Global Treaty Bans Generative AI in Public Healthcare Records",
+    "file": "html/article-2290-global-treaty-bans-generative-ai-in-public-healthcare-records-20261215-110119.html",
+    "timestamp": "20261215-110119",
+    "full_timestamp": "2026-12-15T11:01:19-08:00",
+    "summary": "No evidence supports a global UN treaty banning generative AI in healthcare records; available sources confirm UN's general structure and unrelated cyber incidents, not medical data restrictions.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN treaty ban generative AI public healthcare records 2026",
+    "source_count": 11,
+    "tags": "healthcare regulation, AI ethics, global policy, patient privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
