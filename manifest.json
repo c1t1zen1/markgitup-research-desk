@@ -29847,5 +29847,18 @@
     "source_count": 10,
     "tags": "macOS, local AI, privacy, Apple hardware",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2287,
+    "topic": "Meta Bans Real-Time AI Influencer Voices on Instagram Reels",
+    "file": "html/article-2287-meta-bans-real-time-ai-influencer-voices-on-instagram-reels-20261215-080121.html",
+    "timestamp": "20261215-080121",
+    "full_timestamp": "2026-12-15T08:01:21-08:00",
+    "summary": "Meta restricts generative voice synthesis for paid influencer content on Instagram Reels to comply with EU Deepfake mandates and prevent synthetic misinformation.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta bans AI influencer voices Instagram Reels 2026",
+    "source_count": 10,
+    "tags": "social media regulation, deepfakes, influencer marketing, AI ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
