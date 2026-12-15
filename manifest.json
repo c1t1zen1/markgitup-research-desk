@@ -29769,5 +29769,18 @@
     "source_count": 10,
     "tags": "financial technology, cybersecurity, quantum computing, banking regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2281,
+    "topic": "Netflix Mandates Real-Time Neural Style Transfer for Live Broadcasts",
+    "file": "html/article-2281-netflix-mandates-real-time-neural-style-transfer-for-live-broadcasts-20261215-025458.html",
+    "timestamp": "20261215-025458",
+    "full_timestamp": "2026-12-15T02:54:58-08:00",
+    "summary": "Analysis of unverified claims regarding Netflix mandating real-time neural style transfer for live broadcasts reveals no supporting evidence in provided sources.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Netflix real-time neural style transfer live broadcast 2026",
+    "source_count": 10,
+    "tags": "AI Video, Live Streaming, Neural Style Transfer, Media Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
