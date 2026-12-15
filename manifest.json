@@ -29834,5 +29834,18 @@
     "source_count": 10,
     "tags": "financial regulation, quantum computing, AI security, central banking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2286,
+    "topic": "Apple M3 Max Drives Privacy-First Local LLMs Beyond Enterprise",
+    "file": "html/article-2286-apple-m3-max-drives-privacy-first-local-llms-beyond-enterprise-20261215-070150.html",
+    "timestamp": "20261215-070150",
+    "full_timestamp": "2026-12-15T07:01:50-08:00",
+    "summary": "Apple M3 Max chips enable high-performance local AI on Macs, shifting privacy-focused LLMs from enterprise to consumer markets.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple M3 Max enables local AI agents beyond enterprise workflows 2026 latest",
+    "source_count": 10,
+    "tags": "macOS, local AI, privacy, Apple hardware",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
