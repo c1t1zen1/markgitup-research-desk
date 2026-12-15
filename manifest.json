@@ -29782,5 +29782,18 @@
     "source_count": 10,
     "tags": "AI Video, Live Streaming, Neural Style Transfer, Media Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2282,
+    "topic": "Global Regulators Ban 'Ghost Code' in Autonomous AI Agents",
+    "file": "html/article-2282-global-regulators-ban-ghost-code-in-autonomous-ai-agents-20261215-030127.html",
+    "timestamp": "20261215-030127",
+    "full_timestamp": "2026-12-15T03:01:27-08:00",
+    "summary": "Global regulators are establishing frameworks requiring full transparency and auditability for autonomous AI code agents to address security concerns from recent high-profile breaches.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "regulations ban ghost code autonomous AI agents 2026",
+    "source_count": 11,
+    "tags": "AI regulation, autonomous agents, cybersecurity, code transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
