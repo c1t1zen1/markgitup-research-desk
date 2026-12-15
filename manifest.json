@@ -29860,5 +29860,18 @@
     "source_count": 10,
     "tags": "social media regulation, deepfakes, influencer marketing, AI ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2288,
+    "topic": "EU Enacts Real-Time Deepfake Detection Mandate for All Social Platforms",
+    "file": "html/article-2288-eu-enacts-real-time-deepfake-detection-mandate-for-all-social-platforms-20261215-090122.html",
+    "timestamp": "20261215-090122",
+    "full_timestamp": "2026-12-15T09:01:22-08:00",
+    "summary": "No evidence supports EU deepfake legislation; provided sources cover sports forums and dairy science calculators.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU deepfake detection mandate social media platforms 2026 enforcement",
+    "source_count": 10,
+    "tags": "deepfakes, synthetic media, EU regulation, social media policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
