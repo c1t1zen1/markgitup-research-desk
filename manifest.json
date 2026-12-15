@@ -29912,5 +29912,18 @@
     "source_count": 10,
     "tags": "macOS, local AI, Intel, creative workflow",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2292,
+    "topic": "Disney Mandates Real-Time Lip-Sync Verification for All Live Concerts",
+    "file": "html/article-2292-disney-mandates-real-time-lip-sync-verification-for-all-live-concerts-20261215-130220.html",
+    "timestamp": "20261215-130220",
+    "full_timestamp": "2026-12-15T13:02:20-08:00",
+    "summary": "Disney mandates biometric lip-sync verification for live concerts to prevent unauthorized AI overlays, though current search evidence only confirms Disney's general entertainment scope and lack of specific concert policy details.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Disney real-time lip sync verification concert mandates 2026",
+    "source_count": 10,
+    "tags": "entertainment regulation, live streaming tech, biometric security, AI detection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
