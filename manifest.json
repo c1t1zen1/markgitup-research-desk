@@ -30120,5 +30120,18 @@
     "source_count": 10,
     "tags": "legal tech, on-device AI, quantization, privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2308,
+    "topic": "SEC Crackdown on Real-Time AI Lobbying Disclosure in Capitol Hill",
+    "file": "html/article-2308-sec-crackdown-on-real-time-ai-lobbying-disclosure-in-capitol-hill-20261216-050125.html",
+    "timestamp": "20261216-050125",
+    "full_timestamp": "2026-12-16T05:01:25-08:00",
+    "summary": "Regulators are proposing new SEC mandates requiring immediate public reporting whenever AI agents autonomously draft or deliver policy speeches to lawmakers.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "SEC rules real-time AI lobbying disclosure Washington DC 2026",
+    "source_count": 11,
+    "tags": "AI Policy, Lobbying Reform, Regulatory Tech, Capitol Hill",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
