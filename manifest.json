@@ -30003,5 +30003,18 @@
     "source_count": 10,
     "tags": "regulatory-tech, crypto-exchanges, AI-trading, financial-stability",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2299,
+    "topic": "China Unveils Mandatory Real-Time AI Audio Fingerprinting for Global Video Platforms",
+    "file": "html/article-2299-china-unveils-mandatory-real-time-ai-audio-fingerprinting-for-global-vid-20261215-200129.html",
+    "timestamp": "20261215-200129",
+    "full_timestamp": "2026-12-15T20:01:29-08:00",
+    "summary": "China mandates real-time AI audio fingerprinting for global video platforms to combat deepfake voice synthesis and unauthorized dubbing, a regulatory move with no public details.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "China mandates real-time AI audio fingerprinting video platforms 2026",
+    "source_count": 10,
+    "tags": "AI regulation, Deepfakes, Audio technology, Global policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
