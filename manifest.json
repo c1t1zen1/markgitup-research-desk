@@ -30185,5 +30185,18 @@
     "source_count": 12,
     "tags": "Regulation, AI Safety, Infrastructure, Code",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2313,
+    "topic": "NVIDIA Omniverse 7 Launches Real-Time AI Video Synthesis for Industrial Twins",
+    "file": "html/article-2313-nvidia-omniverse-7-launches-real-time-ai-video-synthesis-for-industrial-20261216-100215.html",
+    "timestamp": "20261216-100215",
+    "full_timestamp": "2026-12-16T10:02:15-08:00",
+    "summary": "NVIDIA Omniverse 7 introduces real-time AI video synthesis specifically for industrial digital twin workflows, distinguishing itself from consumer-focused AI generation through factory floor applications.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "NVIDIA Omniverse 7 real-time AI video synthesis industrial twins 2026",
+    "source_count": 10,
+    "tags": "Industrial AI, Digital Twins, Real-Time Rendering, Manufacturing Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
