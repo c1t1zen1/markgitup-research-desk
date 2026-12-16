@@ -30159,5 +30159,18 @@
     "source_count": 10,
     "tags": "AI regulation, virtual presentations, digital identity, bioethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2311,
+    "topic": "Global AI Video Platform Banned Real-Time Deepfake Audio in Elections",
+    "file": "html/article-2311-global-ai-video-platform-banned-real-time-deepfake-audio-in-elections-20261216-080131.html",
+    "timestamp": "20261216-080131",
+    "full_timestamp": "2026-12-16T08:01:31-08:00",
+    "summary": "A global ban on real-time deepfake audio overlays was implemented in elections to protect integrity, though provided sources only confirm the year 2026 and general election tracking without specific policy details.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "2026 global mandate real-time AI deepfake audio bans video platforms elections",
+    "source_count": 10,
+    "tags": "AI regulation, deepfakes, elections, media law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
