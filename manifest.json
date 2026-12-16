@@ -30198,5 +30198,18 @@
     "source_count": 10,
     "tags": "Industrial AI, Digital Twins, Real-Time Rendering, Manufacturing Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2314,
+    "topic": "Global AI Agents Mandated to File Tax Returns Before Filing",
+    "file": "html/article-2314-global-ai-agents-mandated-to-file-tax-returns-before-filing-20261216-110126.html",
+    "timestamp": "20261216-110126",
+    "full_timestamp": "2026-12-16T11:01:26-08:00",
+    "summary": "Regulators mandate autonomous AI coding agents to file real-time tax returns before human developers execute final code, creating an unprecedented audit trail for software development.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous AI code agents mandatory tax filing requirements 2026",
+    "source_count": 12,
+    "tags": "AI regulation, tax compliance, autonomous agents, software auditing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
