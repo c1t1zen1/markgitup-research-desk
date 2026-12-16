@@ -30094,5 +30094,18 @@
     "source_count": 10,
     "tags": "legal-tech, e-discovery, court-rules, AI-regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2306,
+    "topic": "EU Bans Real-Time AI Voice Cloning for Corporate Board Meetings",
+    "file": "html/article-2306-eu-bans-real-time-ai-voice-cloning-for-corporate-board-meetings-20261216-030140.html",
+    "timestamp": "20261216-030140",
+    "full_timestamp": "2026-12-16T03:01:40-08:00",
+    "summary": "No evidence found in provided sources confirms an EU ban on real-time AI voice cloning for corporate board meetings; the supplied materials only define the EU's structure and functions.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "EU regulation bans real-time AI voice cloning corporate board meetings 2026",
+    "source_count": 10,
+    "tags": "Regulation, Corporate Governance, Deepfakes, Voice Cloning",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
