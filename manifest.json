@@ -30133,5 +30133,18 @@
     "source_count": 11,
     "tags": "AI Policy, Lobbying Reform, Regulatory Tech, Capitol Hill",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2309,
+    "topic": "Fed Reshapes Fed Funds Rate Algorithm to Prioritize Inflation Data",
+    "file": "html/article-2309-fed-reshapes-fed-funds-rate-algorithm-to-prioritize-inflation-data-20261216-060136.html",
+    "timestamp": "20261216-060136",
+    "full_timestamp": "2026-12-16T06:01:36-08:00",
+    "summary": "The Federal Reserve is reportedly replacing its standard interest rate calculation with a proprietary AI-driven model that dynamically weights real-time inflation metrics over traditional economic indicators.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Federal Reserve updates algorithm for Fed funds rate decision 2026",
+    "source_count": 12,
+    "tags": "central banking, artificial intelligence, monetary policy, inflation tracking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
