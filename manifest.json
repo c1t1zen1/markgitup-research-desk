@@ -29977,5 +29977,18 @@
     "source_count": 10,
     "tags": "Fintech, Central Banking, Systemic Risk, Generative AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2297,
+    "topic": "New macOS Privacy Framework Blocks Cloud AI Data Exfiltration",
+    "file": "html/article-2297-new-macos-privacy-framework-blocks-cloud-ai-data-exfiltration-20261215-180127.html",
+    "timestamp": "20261215-180127",
+    "full_timestamp": "2026-12-15T18:01:27-08:00",
+    "summary": "New macOS privacy framework blocks cloud AI data exfiltration through system-level controls, distinguishing it from hardware-centric narratives.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "macOS new privacy framework blocks cloud AI data 2026",
+    "source_count": 12,
+    "tags": "macOS, privacy framework, local AI, data security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
