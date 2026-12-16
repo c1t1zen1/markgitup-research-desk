@@ -30068,5 +30068,18 @@
     "source_count": 10,
     "tags": "US Elections, AI Regulation, Campaign Finance, Political Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2304,
+    "topic": "SEC Crackdown on 'Black Box' Algorithms in Credit Underwriting",
+    "file": "html/article-2304-sec-crackdown-on-black-box-algorithms-in-credit-underwriting-20261216-010130.html",
+    "timestamp": "20261216-010130",
+    "full_timestamp": "2026-12-16T01:01:30-08:00",
+    "summary": "The SEC has begun targeting non-explainable algorithms in credit underwriting, demanding transparency for loan approvals, though specific regulatory bans remain unconfirmed in the provided evidence.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "SEC new rules black box AI credit underwriting 2026",
+    "source_count": 10,
+    "tags": "financial regulation, explainability, credit scoring, AI governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
