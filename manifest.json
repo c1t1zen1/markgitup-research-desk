@@ -29964,5 +29964,18 @@
     "source_count": 11,
     "tags": "election integrity, EU legislation, AI verification, democratic process",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2296,
+    "topic": "Central Banks Mandate Real-Time AI Stress Testing for Global Markets",
+    "file": "html/article-2296-central-banks-mandate-real-time-ai-stress-testing-for-global-markets-20261215-170129.html",
+    "timestamp": "20261215-170129",
+    "full_timestamp": "2026-12-15T17:01:29-08:00",
+    "summary": "While generative AI for financial reporting is evolving, current evidence shows no central bank mandates for real-time stress testing; existing sources reference unrelated entities named 'Central' in California.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "Central Banks mandate real-time AI stress testing global markets 2026",
+    "source_count": 10,
+    "tags": "Fintech, Central Banking, Systemic Risk, Generative AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
