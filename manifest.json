@@ -30250,5 +30250,18 @@
     "source_count": 10,
     "tags": "Japan AI regulation, biometric consent, corporate training tech, real-time avatar",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2318,
+    "topic": "EU Parliament Passes Bill Banning Real-Time AI Deepfakes in Parliamentary Debates",
+    "file": "html/article-2318-eu-parliament-passes-bill-banning-real-time-ai-deepfakes-in-parliamentar-20261216-150123.html",
+    "timestamp": "20261216-150123",
+    "full_timestamp": "2026-12-16T15:01:23-08:00",
+    "summary": "EU Parliament has enacted legislation targeting real-time AI deepfakes in live parliamentary debates, marking a significant evolution from previous bans on voice cloning and corporate board meetings.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU Parliament bill real-time AI deepfake ban parliamentary debates 2026",
+    "source_count": 10,
+    "tags": "European Legislation, Parliamentary Security, AI Deepfakes, Election Integrity",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
