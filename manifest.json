@@ -29990,5 +29990,18 @@
     "source_count": 12,
     "tags": "macOS, privacy framework, local AI, data security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2298,
+    "topic": "Singapore Mandates Real-Time AI Circuit Breakers for Crypto Exchanges",
+    "file": "html/article-2298-singapore-mandates-real-time-ai-circuit-breakers-for-crypto-exchanges-20261215-190126.html",
+    "timestamp": "20261215-190126",
+    "full_timestamp": "2026-12-15T19:01:26-08:00",
+    "summary": "Singapore mandates real-time AI circuit breakers for crypto exchanges, prioritizing proactive algorithmic trading pauses over passive compliance frameworks.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "Singapore regulatory mandate real-time AI circuit breakers crypto exchanges 2026",
+    "source_count": 10,
+    "tags": "regulatory-tech, crypto-exchanges, AI-trading, financial-stability",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
