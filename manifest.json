@@ -30146,5 +30146,18 @@
     "source_count": 12,
     "tags": "central banking, artificial intelligence, monetary policy, inflation tracking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2310,
+    "topic": "Global Mandate Requires Real-Time AI Avatar Consent for Live Virtual Presentations",
+    "file": "html/article-2310-global-mandate-requires-real-time-ai-avatar-consent-for-live-virtual-pre-20261216-070130.html",
+    "timestamp": "20261216-070130",
+    "full_timestamp": "2026-12-16T07:01:30-08:00",
+    "summary": "A new framework mandates real-time consent and biometric verification for AI avatars in live broadcasts, distinguishing itself from prior voice cloning bans by focusing on explicit deployment authorization.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "global regulation real-time AI avatar consent virtual presenters 2026",
+    "source_count": 10,
+    "tags": "AI regulation, virtual presentations, digital identity, bioethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
