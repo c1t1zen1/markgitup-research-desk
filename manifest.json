@@ -30055,5 +30055,18 @@
     "source_count": 10,
     "tags": "US Intelligence, AI Surveillance, Deepfakes, Classified Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2303,
+    "topic": "SEC Finalizes New Rules on AI-Generated Candidate Speeches",
+    "file": "html/article-2303-sec-finalizes-new-rules-on-ai-generated-candidate-speeches-20261216-000126.html",
+    "timestamp": "20261216-000126",
+    "full_timestamp": "2026-12-16T00:01:26-08:00",
+    "summary": "The SEC's regulatory focus on AI-generated candidate speech centers on disclosure and authenticity standards, though provided search evidence only confirms the agency's general mandate over securities markets rather than specific election rulemaking.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "SEC regulations AI generated candidate speech 2026",
+    "source_count": 10,
+    "tags": "US Elections, AI Regulation, Campaign Finance, Political Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
