@@ -30029,5 +30029,18 @@
     "source_count": 10,
     "tags": "Quantum Finance, Alpha Trading, Institutional AI, DeFi Arbitrage",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2301,
+    "topic": "Apple M4 Pro Unveils 'Neural Engine X' for On-Device Video Generation",
+    "file": "html/article-2301-apple-m4-pro-unveils-neural-engine-x-for-on-device-video-generation-20261215-220123.html",
+    "timestamp": "20261215-220123",
+    "full_timestamp": "2026-12-15T22:01:23-08:00",
+    "summary": "Apple M4 Pro chip introduces 'Neural Engine X' for on-device video generation, eliminating cloud dependency through dedicated hardware acceleration.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M4 Pro Neural Engine X on-device AI video generation capabilities 2026",
+    "source_count": 11,
+    "tags": "Apple Silicon, On-Device AI, Video Editing, Hardware Innovation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
