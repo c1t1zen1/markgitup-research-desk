@@ -30042,5 +30042,18 @@
     "source_count": 11,
     "tags": "Apple Silicon, On-Device AI, Video Editing, Hardware Innovation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2302,
+    "topic": "NSA Unveils 'Project Aegis' for Real-Time Deepfake Detection in Classified Channels",
+    "file": "html/article-2302-nsa-unveils-project-aegis-for-real-time-deepfake-detection-in-classified-20261215-230127.html",
+    "timestamp": "20261215-230127",
+    "full_timestamp": "2026-12-15T23:01:27-08:00",
+    "summary": "NSA's 'Project Aegis' aims to detect deepfakes in classified channels using AI tools, though specific program details remain unverified in the provided sources.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NSA Project Aegis real-time deepfake detection classified intelligence channels 2026",
+    "source_count": 10,
+    "tags": "US Intelligence, AI Surveillance, Deepfakes, Classified Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
