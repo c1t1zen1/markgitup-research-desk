@@ -29951,5 +29951,18 @@
     "source_count": 10,
     "tags": "space exploration, AI safety, NASA, Mars mission",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2295,
+    "topic": "EU Enacts Real-Time AI Voting Integrity Protocol for EU Parliament Elections",
+    "file": "html/article-2295-eu-enacts-real-time-ai-voting-integrity-protocol-for-eu-parliament-elect-20261215-160125.html",
+    "timestamp": "20261215-160125",
+    "full_timestamp": "2026-12-15T16:01:25-08:00",
+    "summary": "The European Union has not enacted a real-time AI voting integrity protocol for upcoming parliamentary elections; available sources confirm the EU's general legislative and economic framework but contain no evidence of such specific AI mandates.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU Parliament election real-time AI verification protocol 2026",
+    "source_count": 11,
+    "tags": "election integrity, EU legislation, AI verification, democratic process",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
