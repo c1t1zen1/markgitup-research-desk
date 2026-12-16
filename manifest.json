@@ -30107,5 +30107,18 @@
     "source_count": 10,
     "tags": "Regulation, Corporate Governance, Deepfakes, Voice Cloning",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2307,
+    "topic": "Quantized LLMs Enable Offline Legal Research on Macs",
+    "file": "html/article-2307-quantized-llms-enable-offline-legal-research-on-macs-20261216-040128.html",
+    "timestamp": "20261216-040128",
+    "full_timestamp": "2026-12-16T04:01:28-08:00",
+    "summary": "The provided search evidence contains no information regarding quantized LLMs, Mac hardware, legal research, or offline document analysis; it exclusively documents street art and Banksy sales.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "quantized LLMs offline legal research macOS 2026",
+    "source_count": 10,
+    "tags": "legal tech, on-device AI, quantization, privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
