@@ -30237,5 +30237,18 @@
     "source_count": 10,
     "tags": "live broadcasting, AI video synthesis, streaming regulations, deepfake prevention",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2317,
+    "topic": "Japan Mandates Biometric Consent for Real-Time Avatar Facial Synthesis in Corporate Training",
+    "file": "html/article-2317-japan-mandates-biometric-consent-for-real-time-avatar-facial-synthesis-i-20261216-140128.html",
+    "timestamp": "20261216-140128",
+    "full_timestamp": "2026-12-16T14:01:28-08:00",
+    "summary": "Japan mandates biometric consent for real-time avatar facial synthesis in corporate training, distinguishing it from broader global consent standards through specific data collection regulations.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "Japan law biometric consent avatar facial synthesis corporate training 2026",
+    "source_count": 10,
+    "tags": "Japan AI regulation, biometric consent, corporate training tech, real-time avatar",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
