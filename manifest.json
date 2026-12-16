@@ -30172,5 +30172,18 @@
     "source_count": 10,
     "tags": "AI regulation, deepfakes, elections, media law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2312,
+    "topic": "EU Bans Real-Time AI Code Review for Critical Infrastructure Upgrades",
+    "file": "html/article-2312-eu-bans-real-time-ai-code-review-for-critical-infrastructure-upgrades-20261216-090124.html",
+    "timestamp": "20261216-090124",
+    "full_timestamp": "2026-12-16T09:01:24-08:00",
+    "summary": "EU regulatory scrutiny intensifies on autonomous AI agents modifying safety-critical infrastructure, highlighting a distinct gap from bans on synthetic media.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "EU regulation real-time AI code review critical infrastructure 2026",
+    "source_count": 12,
+    "tags": "Regulation, AI Safety, Infrastructure, Code",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
