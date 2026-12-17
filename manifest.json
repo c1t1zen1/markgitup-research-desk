@@ -30445,5 +30445,18 @@
     "source_count": 10,
     "tags": "crypto regulation, AI trading, market manipulation, SEC enforcement",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2333,
+    "topic": "Hedge Funds Face New Real-Time Latency Tax on AI Trading Signals",
+    "file": "html/article-2333-hedge-funds-face-new-real-time-latency-tax-on-ai-trading-signals-20261217-060123.html",
+    "timestamp": "20261217-060123",
+    "full_timestamp": "2026-12-17T06:01:23-08:00",
+    "summary": "Hedge funds face a new latency tax where regulators may penalize AI trading models failing strict millisecond execution thresholds.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC real-time latency tax AI trading signals 2026",
+    "source_count": 11,
+    "tags": "quant finance, AI regulation, market manipulation, regulatory tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
