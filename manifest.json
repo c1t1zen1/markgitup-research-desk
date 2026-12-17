@@ -30380,5 +30380,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, EU AI Regulation, Local Inference, Data Sovereignty",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2328,
+    "topic": "Netflix Mandates Real-Time Human-Verified Casting for Live Drama Productions",
+    "file": "html/article-2328-netflix-mandates-real-time-human-verified-casting-for-live-drama-product-20261217-010125.html",
+    "timestamp": "20261217-010125",
+    "full_timestamp": "2026-12-17T01:01:25-08:00",
+    "summary": "Netflix mandates human actors for live drama roles, reversing previous synthetic media bans by requiring real-time verification of casting.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix requires human verification AI casting live drama 2026",
+    "source_count": 10,
+    "tags": "streaming regulation, live-action cinema, human-in-the-loop, AI ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
