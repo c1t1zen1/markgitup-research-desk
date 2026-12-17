@@ -30536,5 +30536,18 @@
     "source_count": 10,
     "tags": "AI finance, streaming tech, credit scoring, 2026 trends",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2340,
+    "topic": "TikTok Bans AI Voice Cloning for Creator Monetization",
+    "file": "html/article-2340-tiktok-bans-ai-voice-cloning-for-creator-monetization-20261217-130117.html",
+    "timestamp": "20261217-130117",
+    "full_timestamp": "2026-12-17T13:01:17-08:00",
+    "summary": "TikTok shifts focus from AI voice detection to preventing creators from using synthetic voices to bypass ad revenue caps.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok bans AI voice cloning monetization creator policy 2026",
+    "source_count": 10,
+    "tags": "social media, AI regulation, creator economy, voice synthesis",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
