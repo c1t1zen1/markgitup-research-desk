@@ -30510,5 +30510,18 @@
     "source_count": 10,
     "tags": "AI regulation, federal contracting, Nvidia, model transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2338,
+    "topic": "Fintech Giants Shift to On-Premise AI Fraud Models Amid Cloud Scrutiny",
+    "file": "html/article-2338-fintech-giants-shift-to-on-premise-ai-fraud-models-amid-cloud-scrutiny-20261217-110120.html",
+    "timestamp": "20261217-110120",
+    "full_timestamp": "2026-12-17T11:01:20-08:00",
+    "summary": "Following new data sovereignty mandates, major financial institutions are abandoning centralized cloud models for localized, on-premise AI agents to avoid cross-border regulatory penalties.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "banking firms on-premise AI fraud detection 2026 regulations",
+    "source_count": 12,
+    "tags": "fintech security, on-premise AI, banking regulation, data sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
