@@ -30432,5 +30432,18 @@
     "source_count": 10,
     "tags": "national security, AI regulation, surveillance technology, intelligence reform",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2332,
+    "topic": "SEC Fines Crypto Bot Operators for Unreported Manipulation in Q4 2026",
+    "file": "html/article-2332-sec-fines-crypto-bot-operators-for-unreported-manipulation-in-q4-2026-20261217-050120.html",
+    "timestamp": "20261217-050120",
+    "full_timestamp": "2026-12-17T05:01:20-08:00",
+    "summary": "SEC enforcement shifts to penalizing unreported crypto bot networks for market manipulation in Q4 2026.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC fines crypto trading bots for unreported market manipulation 2026",
+    "source_count": 10,
+    "tags": "crypto regulation, AI trading, market manipulation, SEC enforcement",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
