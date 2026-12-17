@@ -30497,5 +30497,18 @@
     "source_count": 12,
     "tags": "AI Misinformation, Election Security, Global Standards, Deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2337,
+    "topic": "Nvidia Demands Real-Time Inference Transparency for Federal Contracts",
+    "file": "html/article-2337-nvidia-demands-real-time-inference-transparency-for-federal-contracts-20261217-100130.html",
+    "timestamp": "20261217-100130",
+    "full_timestamp": "2026-12-17T10:01:30-08:00",
+    "summary": "Nvidia faces potential new federal requirements for real-time AI inference transparency in government contracts, though current sources only confirm its market position and product offerings.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Nvidia AI transparency mandate federal government contracts 2026",
+    "source_count": 10,
+    "tags": "AI regulation, federal contracting, Nvidia, model transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
