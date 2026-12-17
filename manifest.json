@@ -30354,5 +30354,18 @@
     "source_count": 10,
     "tags": "social media regulation, generative video, creator economy, digital rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2326,
+    "topic": "SEC Mandates Real-Time AI Audit Trails for All Financial Statements",
+    "file": "html/article-2326-sec-mandates-real-time-ai-audit-trails-for-all-financial-statements-20261216-230120.html",
+    "timestamp": "20261216-230120",
+    "full_timestamp": "2026-12-16T23:01:20-08:00",
+    "summary": "New SEC mandates require immutable AI audit trails for financial reporting, shifting focus from disclosure to verifiable model outputs across quarterly filings.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC real-time AI audit trails financial reporting mandate 2026",
+    "source_count": 10,
+    "tags": "financial regulation, generative AI compliance, SEC mandates, audit transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
