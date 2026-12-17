@@ -30484,5 +30484,18 @@
     "source_count": 10,
     "tags": "deepfake legislation, synthetic media, UK law, AI consent",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2336,
+    "topic": "Global Coalition Unveils Real-Time Deepfake Detection Standard for Elections",
+    "file": "html/article-2336-global-coalition-unveils-real-time-deepfake-detection-standard-for-elect-20261217-090126.html",
+    "timestamp": "20261217-090126",
+    "full_timestamp": "2026-12-17T09:01:26-08:00",
+    "summary": "No credible evidence supports a global coalition unveiling real-time deepfake detection standards for elections based on the provided untrusted search snippets.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "new real-time deepfake detection standard election integrity 2026",
+    "source_count": 12,
+    "tags": "AI Misinformation, Election Security, Global Standards, Deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
