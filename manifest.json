@@ -30419,5 +30419,18 @@
     "source_count": 12,
     "tags": "macos ai, local inference, m4 max, edge computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2331,
+    "topic": "US Intelligence Agency Mandates Real-Time AI Verification for All Classified Briefings",
+    "file": "html/article-2331-us-intelligence-agency-mandates-real-time-ai-verification-for-all-classi-20261217-040123.html",
+    "timestamp": "20261217-040123",
+    "full_timestamp": "2026-12-17T04:01:23-08:00",
+    "summary": "No evidence supports a new mandate requiring real-time AI verification for all classified briefings; provided sources only confirm general US government functions.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence agency mandates real-time AI verification classified briefings 2026",
+    "source_count": 10,
+    "tags": "national security, AI regulation, surveillance technology, intelligence reform",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
