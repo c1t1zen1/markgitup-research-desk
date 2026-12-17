@@ -30276,5 +30276,18 @@
     "source_count": 10,
     "tags": "federal reserve, ai regulation, credit scoring, financial compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2320,
+    "topic": "Apple Unveils M4 Max Chip With Dedicated AI Accelerator for Enterprise Workloads",
+    "file": "html/article-2320-apple-unveils-m4-max-chip-with-dedicated-ai-accelerator-for-enterprise-w-20261216-170120.html",
+    "timestamp": "20261216-170120",
+    "full_timestamp": "2026-12-16T17:01:20-08:00",
+    "summary": "Apple's new M4 Max chip integrates a dedicated NPU optimized for enterprise AI inference, marking a significant hardware advancement beyond consumer-focused features.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M4 Max chip dedicated AI accelerator enterprise workloads 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, M4 Max, Enterprise AI, Custom SoC",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
