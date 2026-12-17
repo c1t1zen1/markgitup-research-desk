@@ -30523,5 +30523,18 @@
     "source_count": 12,
     "tags": "fintech security, on-premise AI, banking regulation, data sovereignty",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2339,
+    "topic": "Major Streaming Platforms Shift to Real-Time AI-Credit Scoring for Subscriptions",
+    "file": "html/article-2339-major-streaming-platforms-shift-to-real-time-ai-credit-scoring-for-subsc-20261217-120123.html",
+    "timestamp": "20261217-120123",
+    "full_timestamp": "2026-12-17T12:01:23-08:00",
+    "summary": "Major streaming platforms are shifting toward real-time AI credit scoring to assess subscriber financial health before renewing contracts, diverging from traditional content mandates.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "streaming platforms real-time AI credit scoring subscription fees 2026",
+    "source_count": 10,
+    "tags": "AI finance, streaming tech, credit scoring, 2026 trends",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
