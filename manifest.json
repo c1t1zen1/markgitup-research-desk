@@ -30458,5 +30458,18 @@
     "source_count": 11,
     "tags": "quant finance, AI regulation, market manipulation, regulatory tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2334,
+    "topic": "EU Enacts Real-Time Neural Net Watermarking for All Synthetic Video",
+    "file": "html/article-2334-eu-enacts-real-time-neural-net-watermarking-for-all-synthetic-video-20261217-070228.html",
+    "timestamp": "20261217-070228",
+    "full_timestamp": "2026-12-17T07:02:28-08:00",
+    "summary": "The EU mandates real-time neural watermarking for all synthetic video, prioritizing technical enforcement over financial compliance to combat deepfakes.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "2026 EU mandatory neural network watermarking synthetic video laws",
+    "source_count": 12,
+    "tags": "EU regulation, synthetic media, digital rights, AI watermarking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
