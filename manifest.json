@@ -30562,5 +30562,18 @@
     "source_count": 11,
     "tags": "legal-tech, AI regulation, judiciary reform, US law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2342,
+    "topic": "Apple M5 Pro Mandates On-Device Neural Engine for Medical Imaging",
+    "file": "html/article-2342-apple-m5-pro-mandates-on-device-neural-engine-for-medical-imaging-20261217-150202.html",
+    "timestamp": "20261217-150202",
+    "full_timestamp": "2026-12-17T15:02:02-08:00",
+    "summary": "Apple M5 Pro Mandates On-Device Neural Engine for Medical Imaging",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M5 Pro medical imaging neural engine mandate 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, Medical AI, Regulatory Compliance, Neural Engine",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
