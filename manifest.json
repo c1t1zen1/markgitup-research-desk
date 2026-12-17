@@ -30289,5 +30289,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, M4 Max, Enterprise AI, Custom SoC",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2321,
+    "topic": "Senate Passes Bill Requiring Real-Time Lobbyist ID for AI Advocates",
+    "file": "html/article-2321-senate-passes-bill-requiring-real-time-lobbyist-id-for-ai-advocates-20261216-180135.html",
+    "timestamp": "20261216-180135",
+    "full_timestamp": "2026-12-16T18:01:35-08:00",
+    "summary": "Senate passes legislation mandating real-time identity verification for human agents controlling AI advocacy tools, distinct from financial disclosure rules.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate bill requiring real-time AI lobbyist identification 2026",
+    "source_count": 11,
+    "tags": "AI lobbying, Washington DC, Senate legislation, identity verification",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
