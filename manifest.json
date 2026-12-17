@@ -30302,5 +30302,18 @@
     "source_count": 11,
     "tags": "AI lobbying, Washington DC, Senate legislation, identity verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2322,
+    "topic": "Global Mandate Requires Real-Time AI Agent Tax Filing Compliance",
+    "file": "html/article-2322-global-mandate-requires-real-time-ai-agent-tax-filing-compliance-20261216-190132.html",
+    "timestamp": "20261216-190132",
+    "full_timestamp": "2026-12-16T19:01:32-08:00",
+    "summary": "A new global mandate requires autonomous AI agents to independently file tax returns before their creators can act, shifting regulation from tools to entity-level accountability.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "UN resolution real-time AI agents mandatory tax returns 2026",
+    "source_count": 12,
+    "tags": "AI Regulation, Tax Law, Autonomous Agents, Global Policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
