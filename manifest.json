@@ -30393,5 +30393,18 @@
     "source_count": 10,
     "tags": "streaming regulation, live-action cinema, human-in-the-loop, AI ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2329,
+    "topic": "Apple Unveils Local LLM Stack Mandating Zero-Cloud Processing for Enterprise",
+    "file": "html/article-2329-apple-unveils-local-llm-stack-mandating-zero-cloud-processing-for-enterp-20261217-020121.html",
+    "timestamp": "20261217-020121",
+    "full_timestamp": "2026-12-17T02:01:21-08:00",
+    "summary": "Apple faces new EU mandates forcing local LLM processing on enterprise macOS, shifting away from cloud reliance as per data sovereignty rules.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple M6 Max chip local LLM inference macOS enterprise policy 2026",
+    "source_count": 11,
+    "tags": "macOS security, local AI, enterprise compliance, Apple hardware",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
