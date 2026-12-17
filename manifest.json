@@ -30328,5 +30328,18 @@
     "source_count": 10,
     "tags": "Central Banks, Crypto Regulation, AI Agents, Market Manipulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2324,
+    "topic": "FBI Unveils New AI Voice Forensics Tool to Detect Election Fraud",
+    "file": "html/article-2324-fbi-unveils-new-ai-voice-forensics-tool-to-detect-election-fraud-20261216-210216.html",
+    "timestamp": "20261216-210216",
+    "full_timestamp": "2026-12-16T21:02:16-08:00",
+    "summary": "The FBI's official website and public records confirm its mandate to investigate criminal activity and corruption, but provide no evidence of a new proprietary AI voice forensics tool released for detecting election fraud or manipulated audio in campaign ads.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FBI new AI voice forensics tool election fraud detection 2026",
+    "source_count": 10,
+    "tags": "election security, AI voice forensics, campaign integrity, federal investigation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
