@@ -30315,5 +30315,18 @@
     "source_count": 12,
     "tags": "AI Regulation, Tax Law, Autonomous Agents, Global Policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2323,
+    "topic": "Central Banks Deploy AI Agents to Monitor Crypto Market Manipulation in Real-Time",
+    "file": "html/article-2323-central-banks-deploy-ai-agents-to-monitor-crypto-market-manipulation-in-20261216-200202.html",
+    "timestamp": "20261216-200202",
+    "full_timestamp": "2026-12-16T20:02:02-08:00",
+    "summary": "No credible evidence exists regarding central banks deploying AI agents to monitor crypto markets; provided sources exclusively detail Los Angeles geographic and institutional entities.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "central banks deploy AI agents crypto market manipulation detection 2026",
+    "source_count": 10,
+    "tags": "Central Banks, Crypto Regulation, AI Agents, Market Manipulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
