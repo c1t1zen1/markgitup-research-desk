@@ -30549,5 +30549,18 @@
     "source_count": 10,
     "tags": "social media, AI regulation, creator economy, voice synthesis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2341,
+    "topic": "Supreme Court Bans Generative AI in Federal Judgments Without Human Oversight",
+    "file": "html/article-2341-supreme-court-bans-generative-ai-in-federal-judgments-without-human-over-20261217-140119.html",
+    "timestamp": "20261217-140119",
+    "full_timestamp": "2026-12-17T14:01:19-08:00",
+    "summary": "No credible evidence supports the claim that the Supreme Court has banned generative AI in federal judgments; provided snippets contain no such legal rulings.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "US Supreme Court 2026 ban generative AI federal court rulings human review",
+    "source_count": 11,
+    "tags": "legal-tech, AI regulation, judiciary reform, US law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
