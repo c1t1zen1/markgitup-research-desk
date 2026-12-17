@@ -30263,5 +30263,18 @@
     "source_count": 10,
     "tags": "European Legislation, Parliamentary Security, AI Deepfakes, Election Integrity",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2319,
+    "topic": "Fed Mandates Real-Time AI Credit Scoring Must Disclose Model Weights",
+    "file": "html/article-2319-fed-mandates-real-time-ai-credit-scoring-must-disclose-model-weights-20261216-160115.html",
+    "timestamp": "20261216-160115",
+    "full_timestamp": "2026-12-16T16:01:15-08:00",
+    "summary": "Following SEC crackdowns on black box algorithms, the Federal Reserve now mandates immediate transparency of underlying data weights for all automated credit decisions made within a 24-hour window.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "Federal Reserve rule real-time AI credit scoring model weights disclosure 2026",
+    "source_count": 10,
+    "tags": "federal reserve, ai regulation, credit scoring, financial compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
