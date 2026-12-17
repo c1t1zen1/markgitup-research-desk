@@ -30367,5 +30367,18 @@
     "source_count": 10,
     "tags": "financial regulation, generative AI compliance, SEC mandates, audit transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2327,
+    "topic": "Apple M Series Chips Mandate Local LLM Inference for EU Data Sovereignty",
+    "file": "html/article-2327-apple-m-series-chips-mandate-local-llm-inference-for-eu-data-sovereignty-20261217-000155.html",
+    "timestamp": "20261217-000155",
+    "full_timestamp": "2026-12-17T00:01:55-08:00",
+    "summary": "EU regulators mandate local LLM inference on Apple M-series chips to prevent data leakage, though current evidence only confirms corporate product lines and account management.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M Series chips mandate local LLM inference EU regulation 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, EU AI Regulation, Local Inference, Data Sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
