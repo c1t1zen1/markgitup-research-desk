@@ -30666,5 +30666,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Healthcare AI, Data Residency, Privacy Regulations",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2350,
+    "topic": "Regulators Mandate Biometric Consent for AI Voice Cloning in Corporate Contracts",
+    "file": "html/article-2350-regulators-mandate-biometric-consent-for-ai-voice-cloning-in-corporate-c-20261217-230122.html",
+    "timestamp": "20261217-230122",
+    "full_timestamp": "2026-12-17T23:01:22-08:00",
+    "summary": "New corporate contracts mandate biometric consent for AI voice cloning, requiring explicit permission from individuals whose voices are synthesized in binding agreements.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU AI Act biometric consent voice cloning corporate contracts 2026",
+    "source_count": 10,
+    "tags": "AI regulation, corporate law, voice cloning, EU digital markets act",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
