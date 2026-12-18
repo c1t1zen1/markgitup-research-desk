@@ -30640,5 +30640,18 @@
     "source_count": 10,
     "tags": "AI regulation, healthcare tech, FDA policy, clinical trials",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2348,
+    "topic": "Global AI Agents Mandate Real-Time Human Oversight in Critical Infrastructure",
+    "file": "html/article-2348-global-ai-agents-mandate-real-time-human-oversight-in-critical-infrastru-20261217-210118.html",
+    "timestamp": "20261217-210118",
+    "full_timestamp": "2026-12-17T21:01:18-08:00",
+    "summary": "Global AI Agents Mandate Real-Time Human Oversight in Critical Infrastructure requires verification of autonomous code execution within high-stakes sectors like power grids and transportation, distinguishing this regulatory need from consumer industry restrictions.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "UN mandates real-time human oversight for autonomous AI agents in critical infrastructure 2026",
+    "source_count": 7,
+    "tags": "autonomous agents, critical infrastructure, regulatory oversight, human-in-the-loop",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
