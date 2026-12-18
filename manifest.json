@@ -30679,5 +30679,18 @@
     "source_count": 10,
     "tags": "AI regulation, corporate law, voice cloning, EU digital markets act",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2351,
+    "topic": "Japan Mandates Real-Time AI Watermarking for Domestic Anime Streams",
+    "file": "html/article-2351-japan-mandates-real-time-ai-watermarking-for-domestic-anime-streams-20261218-000121.html",
+    "timestamp": "20261218-000121",
+    "full_timestamp": "2026-12-18T00:01:21-08:00",
+    "summary": "Japan mandates real-time AI watermarking for domestic anime streams to protect cultural integrity, a unique regulatory approach distinct from global election or legal compliance standards.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Japan mandates real-time watermarking domestic anime streams 2026",
+    "source_count": 10,
+    "tags": "Anime Regulation, Real-Time Watermarking, Japanese Tech Policy, Synthetic Media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
