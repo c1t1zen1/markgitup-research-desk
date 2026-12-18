@@ -30601,5 +30601,18 @@
     "source_count": 10,
     "tags": "AI Film Production, Synthetic Media, Hollywood Regulations, Real-Time Verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2345,
+    "topic": "BlackRock Mandates Zero-Cloud LLMs for All Sovereign Wealth Decisions",
+    "file": "html/article-2345-blackrock-mandates-zero-cloud-llms-for-all-sovereign-wealth-decisions-20261217-180123.html",
+    "timestamp": "20261217-180123",
+    "full_timestamp": "2026-12-17T18:01:23-08:00",
+    "summary": "BlackRock's fiduciary mandate requires on-premise inference for sovereign decisions to prevent data leakage, though no public mandate exists yet.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock zero cloud LLM mandate sovereign wealth 2026",
+    "source_count": 11,
+    "tags": "institutional investing, AI regulation, data sovereignty, blackrock",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
