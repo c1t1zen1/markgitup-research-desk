@@ -30575,5 +30575,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Medical AI, Regulatory Compliance, Neural Engine",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2343,
+    "topic": "NATO Bans Generative AI in Cross-Border Data Sharing Protocols",
+    "file": "html/article-2343-nato-bans-generative-ai-in-cross-border-data-sharing-protocols-20261217-160131.html",
+    "timestamp": "20261217-160131",
+    "full_timestamp": "2026-12-17T16:01:31-08:00",
+    "summary": "No evidence supports a NATO ban on generative AI in cross-border data sharing; current sources confirm NATO's founding and membership but contain no policy details on AI restrictions.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NATO prohibits generative AI classified data sharing protocols 2026",
+    "source_count": 10,
+    "tags": "classified data",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
