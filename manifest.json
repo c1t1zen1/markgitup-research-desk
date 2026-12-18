@@ -30627,5 +30627,18 @@
     "source_count": 10,
     "tags": "Election Integrity, AI Regulation, Polling Standards, Federal Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2347,
+    "topic": "FDA Mandates Real-Time AI Hallucination Logs for Clinical Trials",
+    "file": "html/article-2347-fda-mandates-real-time-ai-hallucination-logs-for-clinical-trials-20261217-200126.html",
+    "timestamp": "20261217-200126",
+    "full_timestamp": "2026-12-17T20:01:26-08:00",
+    "summary": "FDA mandates real-time AI hallucination logs for clinical trials to ensure patient safety during human testing phases.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA new rule AI hallucination logs clinical trials 2026",
+    "source_count": 10,
+    "tags": "AI regulation, healthcare tech, FDA policy, clinical trials",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
