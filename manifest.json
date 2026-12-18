@@ -30731,5 +30731,18 @@
     "source_count": 10,
     "tags": "Quantum Security, Banking Tech, AI Encryption, Financial Infrastructure",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2355,
+    "topic": "macOS Developers Prioritize Local Privacy Over Cloud LLMs in 2026",
+    "file": "html/article-2355-macos-developers-prioritize-local-privacy-over-cloud-llms-in-2026-20261218-040210.html",
+    "timestamp": "20261218-040210",
+    "full_timestamp": "2026-12-18T04:02:10-08:00",
+    "summary": "macOS developers increasingly favor local AI stacks to mitigate data leakage and regulatory friction in 2026.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS local AI stack privacy compliance trends 2026",
+    "source_count": 12,
+    "tags": "macOS development, local AI, privacy compliance, on-device computing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
