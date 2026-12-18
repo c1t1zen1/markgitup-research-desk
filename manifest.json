@@ -30705,5 +30705,18 @@
     "source_count": 12,
     "tags": "EU AI Act, Local LLMs, Privacy Compliance, Real-Time Audits",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2353,
+    "topic": "Central Banks Ban Algorithmic High-Frequency Trading in Sovereign Markets",
+    "file": "html/article-2353-central-banks-ban-algorithmic-high-frequency-trading-in-sovereign-market-20261218-020125.html",
+    "timestamp": "20261218-020125",
+    "full_timestamp": "2026-12-18T02:01:25-08:00",
+    "summary": "No credible evidence supports central banks banning AI high-frequency trading; provided search results show unrelated church and business entities named 'Central'.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "central banks ban algorithmic HFT sovereign markets 2026",
+    "source_count": 10,
+    "tags": "sovereign trading, HFT regulation, algorithmic bans, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
