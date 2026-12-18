@@ -30835,5 +30835,18 @@
     "source_count": 10,
     "tags": "election integrity, AI regulation, misinformation, policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2363,
+    "topic": "FDA Approves First AI-Powered Psychiatric Triage for Emergency Rooms",
+    "file": "html/article-2363-fda-approves-first-ai-powered-psychiatric-triage-for-emergency-rooms-20261218-120124.html",
+    "timestamp": "20261218-120124",
+    "full_timestamp": "2026-12-18T12:01:24-08:00",
+    "summary": "The FDA has established clear guidance for AI-driven software in healthcare, marking a pivotal step toward regulatory approval of autonomous systems for prioritizing mental health crises in emergency settings.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI triage tool for emergency psychiatric care 2026",
+    "source_count": 10,
+    "tags": "AI Healthcare, Mental Health Tech, Regulatory Approval, Emergency Care",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
