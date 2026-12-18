@@ -30783,5 +30783,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI ethics, credit scoring, central bank policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2359,
+    "topic": "Meta Bans AI Avatars for Live Sports Broadcasts Without Human Moderation",
+    "file": "html/article-2359-meta-bans-ai-avatars-for-live-sports-broadcasts-without-human-moderation-20261218-080127.html",
+    "timestamp": "20261218-080127",
+    "full_timestamp": "2026-12-18T08:01:27-08:00",
+    "summary": "Meta has banned AI avatars for live sports broadcasts without human moderation due to deepfake risks that could incite fan violence.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "Meta bans AI avatars live sports broadcasts human moderation 2026",
+    "source_count": 10,
+    "tags": "Sports Media, Deepfakes, Real-Time Moderation, Meta",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
