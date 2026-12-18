@@ -30588,5 +30588,18 @@
     "source_count": 10,
     "tags": "classified data",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2344,
+    "topic": "Hollywood Studios Mandate Real-Time AI Actor Consent Logs Before Release",
+    "file": "html/article-2344-hollywood-studios-mandate-real-time-ai-actor-consent-logs-before-release-20261217-170118.html",
+    "timestamp": "20261217-170118",
+    "full_timestamp": "2026-12-17T17:01:18-08:00",
+    "summary": "Following a recent Supreme Court ruling, major studios are legally mandated to implement live verification of synthetic actor usage during production, requiring real-time consent logs before any release.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood studios mandate real-time AI actor consent logs before release 2026",
+    "source_count": 10,
+    "tags": "AI Film Production, Synthetic Media, Hollywood Regulations, Real-Time Verification",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
