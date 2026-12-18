@@ -30770,5 +30770,18 @@
     "source_count": 10,
     "tags": "financial regulation, generative ai compliance, earnings reporting, securities law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2358,
+    "topic": "Fed Res Bans AI Credit Scoring Without Human Audit in 2026",
+    "file": "html/article-2358-fed-res-bans-ai-credit-scoring-without-human-audit-in-2026-20261218-070200.html",
+    "timestamp": "20261218-070200",
+    "full_timestamp": "2026-12-18T07:02:00-08:00",
+    "summary": "The Federal Reserve has mandated that all algorithmic credit decisions must include a mandatory human override step before final approval, marking the first major regulatory intervention specifically targeting AI-driven lending in the U.S. banking sector.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "Federal Reserve bans AI credit scoring without human audit 2026",
+    "source_count": 10,
+    "tags": "financial regulation, AI ethics, credit scoring, central bank policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
