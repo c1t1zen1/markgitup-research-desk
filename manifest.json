@@ -30614,5 +30614,18 @@
     "source_count": 11,
     "tags": "institutional investing, AI regulation, data sovereignty, blackrock",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2346,
+    "topic": "Federal Election Commission Bans AI-Generated Polling Data Without Human Verification",
+    "file": "html/article-2346-federal-election-commission-bans-ai-generated-polling-data-without-human-20261217-190126.html",
+    "timestamp": "20261217-190126",
+    "full_timestamp": "2026-12-17T19:01:26-08:00",
+    "summary": "The Federal Election Commission enforces federal campaign finance laws and monitors donations, yet no official mandate requiring human verification of AI-generated polling exists.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FEC mandates human verification for AI-generated election polling data 2026",
+    "source_count": 10,
+    "tags": "Election Integrity, AI Regulation, Polling Standards, Federal Law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
