@@ -30848,5 +30848,18 @@
     "source_count": 10,
     "tags": "AI Healthcare, Mental Health Tech, Regulatory Approval, Emergency Care",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2364,
+    "topic": "EU Mandates Quantum-Resistant AI Encryption for Cross-Border Settlements",
+    "file": "html/article-2364-eu-mandates-quantum-resistant-ai-encryption-for-cross-border-settlements-20261218-130128.html",
+    "timestamp": "20261218-130128",
+    "full_timestamp": "2026-12-18T13:01:28-08:00",
+    "summary": "The EU mandates quantum-resistant AI encryption for cross-border financial settlements, requiring member states to adopt post-quantum cryptography standards by 2030.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "EU regulatory update quantum-resistant AI encryption cross-border settlements 2026",
+    "source_count": 10,
+    "tags": "Quantum Security, EU Regulations, Fintech Compliance, AI Encryption",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
