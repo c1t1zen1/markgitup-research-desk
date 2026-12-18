@@ -30822,5 +30822,18 @@
     "source_count": 10,
     "tags": "Quantum Computing, Crypto Trading, AI Regulation, Hedge Funds",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2362,
+    "topic": "Federal Election Commission Bans AI-Synthesized Debate Clips Without Timestamps",
+    "file": "html/article-2362-federal-election-commission-bans-ai-synthesized-debate-clips-without-tim-20261218-110122.html",
+    "timestamp": "20261218-110122",
+    "full_timestamp": "2026-12-18T11:01:22-08:00",
+    "summary": "The FCC mandates verifiable human oversight timestamps for all AI-generated debate segments to prevent deepfake misinformation during election cycles.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US FEC bans AI debate clips without timestamps 2026",
+    "source_count": 10,
+    "tags": "election integrity, AI regulation, misinformation, policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
