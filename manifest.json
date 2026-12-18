@@ -30796,5 +30796,18 @@
     "source_count": 10,
     "tags": "Sports Media, Deepfakes, Real-Time Moderation, Meta",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2360,
+    "topic": "Fintech Firms Mandate Quantum-Ready Models for Cross-Border Settlements",
+    "file": "html/article-2360-fintech-firms-mandate-quantum-ready-models-for-cross-border-settlements-20261218-090130.html",
+    "timestamp": "20261218-090130",
+    "full_timestamp": "2026-12-18T09:01:30-08:00",
+    "summary": "Fintech firms are mandating quantum-ready models to ensure cross-border settlement resilience against future cryptographic threats within generative workflows.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "fintech firms mandate quantum-ready AI models cross-border settlements 2026",
+    "source_count": 10,
+    "tags": "Fintech, Quantum Security, Generative AI, Regulatory Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
