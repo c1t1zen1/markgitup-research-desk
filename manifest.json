@@ -30744,5 +30744,18 @@
     "source_count": 12,
     "tags": "macOS development, local AI, privacy compliance, on-device computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2356,
+    "topic": "Intel NPU Mandates Local LLM Execution on Macs for Enterprise Data",
+    "file": "html/article-2356-intel-npu-mandates-local-llm-execution-on-macs-for-enterprise-data-20261218-050126.html",
+    "timestamp": "20261218-050126",
+    "full_timestamp": "2026-12-18T05:01:26-08:00",
+    "summary": "Intel's AI platform positioning suggests potential enterprise hardware mandates, though specific Mac inference restrictions remain unverified in provided sources.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Intel NPU local LLM execution Mac enterprise data 2026",
+    "source_count": 10,
+    "tags": "enterprise ai, mac hardware, intel npu, data sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
