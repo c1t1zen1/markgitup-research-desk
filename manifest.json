@@ -30809,5 +30809,18 @@
     "source_count": 10,
     "tags": "Fintech, Quantum Security, Generative AI, Regulatory Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2361,
+    "topic": "BlackRock Bans Quantum-Resistant AI for Crypto Asset Valuations",
+    "file": "html/article-2361-blackrock-bans-quantum-resistant-ai-for-crypto-asset-valuations-20261218-100159.html",
+    "timestamp": "20261218-100159",
+    "full_timestamp": "2026-12-18T10:01:59-08:00",
+    "summary": "BlackRock has mandated a phase-out of non-quantum-resistant LLMs for crypto valuations to prevent algorithmic trading collapse following quantum computing breakthroughs.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock quantum resistant AI crypto asset valuation ban 2026",
+    "source_count": 10,
+    "tags": "Quantum Computing, Crypto Trading, AI Regulation, Hedge Funds",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
