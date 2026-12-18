@@ -30718,5 +30718,18 @@
     "source_count": 10,
     "tags": "sovereign trading, HFT regulation, algorithmic bans, central banking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2354,
+    "topic": "Global Banks Mandate Quantum-Resistant AI Encryption for Cross-Border Settlements",
+    "file": "html/article-2354-global-banks-mandate-quantum-resistant-ai-encryption-for-cross-border-se-20261218-030130.html",
+    "timestamp": "20261218-030130",
+    "full_timestamp": "2026-12-18T03:01:30-08:00",
+    "summary": "Global banks are mandating quantum-resistant AI encryption to secure cross-border settlements as traditional models face threats from emerging quantum computing capabilities.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "quantum resistant AI encryption mandates global banking settlements 2026",
+    "source_count": 10,
+    "tags": "Quantum Security, Banking Tech, AI Encryption, Financial Infrastructure",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
