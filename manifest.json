@@ -30926,5 +30926,18 @@
     "source_count": 12,
     "tags": "AI regulation, semiconductor policy, data sovereignty, national security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2370,
+    "topic": "Global Markets Shift to AI-Verified Carbon Credits Post-Regulatory Crackdown",
+    "file": "html/article-2370-global-markets-shift-to-ai-verified-carbon-credits-post-regulatory-crack-20261218-190129.html",
+    "timestamp": "20261218-190129",
+    "full_timestamp": "2026-12-18T19:01:29-08:00",
+    "summary": "Following SEC mandates on hallucination logs, financial regulators now require third-party AI audits for carbon offset claims before trading.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "global carbon credit market AI verification standards 2026",
+    "source_count": 11,
+    "tags": "AI regulation, carbon markets, green finance, compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
