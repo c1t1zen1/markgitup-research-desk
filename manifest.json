@@ -31160,5 +31160,18 @@
     "source_count": 11,
     "tags": "Deepfakes, EU Law, Synthetic Media, Social Platforms",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2388,
+    "topic": "Regulators Ban Real-Time AI Video Editing for News Broadcasts",
+    "file": "html/article-2388-regulators-ban-real-time-ai-video-editing-for-news-broadcasts-20261219-130143.html",
+    "timestamp": "20261219-130143",
+    "full_timestamp": "2026-12-19T13:01:43-08:00",
+    "summary": "Regulators have banned real-time AI video editing for news broadcasts, halting live generative tools in journalism despite industry efforts to integrate them.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "2026 news regulations ban real-time AI video editing broadcast",
+    "source_count": 11,
+    "tags": "media regulation, deepfake prevention, broadcast technology, real-time AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
