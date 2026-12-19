@@ -31043,5 +31043,18 @@
     "source_count": 12,
     "tags": "legal-tech, surveillance, judicial-reform, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2379,
+    "topic": "Global Cities Mandate AI-Verified Energy Grid Balancing to Slash Wasted Power",
+    "file": "html/article-2379-global-cities-mandate-ai-verified-energy-grid-balancing-to-slash-wasted-20261219-040125.html",
+    "timestamp": "20261219-040125",
+    "full_timestamp": "2026-12-19T04:01:25-08:00",
+    "summary": "Municipal governments are increasingly mandating AI-verified energy grid balancing to prevent systemic blackouts and waste, marking a critical infrastructure shift distinct from consumer smart home automation.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "cities mandate AI energy grid balancing regulations 2026",
+    "source_count": 12,
+    "tags": "Smart Grids, Urban Tech, Energy Policy, AI Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
