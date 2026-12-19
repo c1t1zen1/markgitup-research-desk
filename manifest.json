@@ -31030,5 +31030,18 @@
     "source_count": 10,
     "tags": "financial-security, fintech, ai-verification, cross-border",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2378,
+    "topic": "US Courts Ban AI-Generated Evidence in High-Stakes Civil Trials",
+    "file": "html/article-2378-us-courts-ban-ai-generated-evidence-in-high-stakes-civil-trials-20261219-030211.html",
+    "timestamp": "20261219-030211",
+    "full_timestamp": "2026-12-19T03:02:11-08:00",
+    "summary": "Following a 2025 Supreme Court ruling, federal judges now strictly prohibit submitting AI-synthesized documents or testimonies as primary evidence in complex litigation without human verification, marking a definitive shift from previous experimental pilot programs.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US courts ban AI-generated evidence civil trials 2026",
+    "source_count": 12,
+    "tags": "legal-tech, surveillance, judicial-reform, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
