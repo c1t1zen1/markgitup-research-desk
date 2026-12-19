@@ -31082,5 +31082,18 @@
     "source_count": 11,
     "tags": "election integrity, deepfake detection, federal law enforcement, AI verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2382,
+    "topic": "Federal Reserve Bans AI Agents from Unsupervised Policy Drafting",
+    "file": "html/article-2382-federal-reserve-bans-ai-agents-from-unsupervised-policy-drafting-20261219-070125.html",
+    "timestamp": "20261219-070125",
+    "full_timestamp": "2026-12-19T07:01:25-08:00",
+    "summary": "The Federal Reserve has introduced a strict prohibition preventing large language models from autonomously generating or editing regulatory drafts without human oversight.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Fed bans AI agents policy drafting 2026 regulations",
+    "source_count": 12,
+    "tags": "Federal Reserve, AI Governance, Policy Drafting, Central Bank",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
