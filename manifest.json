@@ -31056,5 +31056,18 @@
     "source_count": 12,
     "tags": "Smart Grids, Urban Tech, Energy Policy, AI Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2380,
+    "topic": "Netflix Mandates Real-Time AI Voice Cloning Consent for Original Scripts",
+    "file": "html/article-2380-netflix-mandates-real-time-ai-voice-cloning-consent-for-original-scripts-20261219-050123.html",
+    "timestamp": "20261219-050123",
+    "full_timestamp": "2026-12-19T05:01:23-08:00",
+    "summary": "Netflix mandates real-time AI voice consent for original scripts, establishing an industry-wide standard requiring explicit user permission before deploying generative voices in production.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix AI voice cloning consent policy 2026 original scripts",
+    "source_count": 10,
+    "tags": "entertainment regulation, AI ethics, streaming platforms, voice synthesis",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
