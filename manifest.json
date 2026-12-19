@@ -31017,5 +31017,18 @@
     "source_count": 11,
     "tags": "AI hardware, video production, enterprise tech, regulatory compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2377,
+    "topic": "Central Banks Mandate AI-Verified Identity for Cross-Border Remittances",
+    "file": "html/article-2377-central-banks-mandate-ai-verified-identity-for-cross-border-remittances-20261219-020204.html",
+    "timestamp": "20261219-020204",
+    "full_timestamp": "2026-12-19T02:02:04-08:00",
+    "summary": "No evidence supports central banks mandating AI identity verification for cross-border remittances; provided sources list unrelated businesses named 'Central' with no financial policy data.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "Central banks mandate AI verification identity cross-border remittances 2026",
+    "source_count": 10,
+    "tags": "financial-security, fintech, ai-verification, cross-border",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
