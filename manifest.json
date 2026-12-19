@@ -30887,5 +30887,18 @@
     "source_count": 10,
     "tags": "social media regulation, generative AI, youth safety, platform policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2367,
+    "topic": "MacOS Updates Force Local LLM Inference for Privacy Compliance",
+    "file": "html/article-2367-macos-updates-force-local-llm-inference-for-privacy-compliance-20261218-160158.html",
+    "timestamp": "20261218-160158",
+    "full_timestamp": "2026-12-18T16:01:58-08:00",
+    "summary": "macOS 27 Golden Gate mandates local inference for enterprise privacy compliance, blocking cloud offloading unless explicitly opted out by users.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "macOS 15.4 update requires local LLM inference for privacy compliance 2026 latest",
+    "source_count": 10,
+    "tags": "macOS 15.4, Local LLM Inference, Privacy Compliance, Apple Silicon",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
