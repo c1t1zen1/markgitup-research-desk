@@ -30978,5 +30978,18 @@
     "source_count": 10,
     "tags": "legal tech, judicial reform, AI regulation, court procedure",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2374,
+    "topic": "NVIDIA Bans Quantum-Accelerated AI Chips for Government Contracts",
+    "file": "html/article-2374-nvidia-bans-quantum-accelerated-ai-chips-for-government-contracts-20261218-230135.html",
+    "timestamp": "20261218-230135",
+    "full_timestamp": "2026-12-18T23:01:35-08:00",
+    "summary": "NVIDIA restricts advanced quantum-accelerated chips for government contracts, creating a geopolitical tech divide between sovereign clients and commercial markets.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "government bans quantum AI chips NVIDIA 2026",
+    "source_count": 12,
+    "tags": "semiconductor regulation, national security, AI hardware, geopolitical tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
