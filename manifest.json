@@ -30939,5 +30939,18 @@
     "source_count": 11,
     "tags": "AI regulation, carbon markets, green finance, compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2371,
+    "topic": "Apple M-Series Chips Shift to Native Neural Engine for Edge AI",
+    "file": "html/article-2371-apple-m-series-chips-shift-to-native-neural-engine-for-edge-ai-20261218-200123.html",
+    "timestamp": "20261218-200123",
+    "full_timestamp": "2026-12-18T20:01:23-08:00",
+    "summary": "Apple M-Series chips are shifting toward native neural engine integration for local LLM inference, reducing reliance on cloud offloading and enabling faster edge AI processing.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-Series chips native neural engine edge AI inference 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, Edge AI, Neural Engine, Local Inference",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
