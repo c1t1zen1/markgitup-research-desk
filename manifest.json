@@ -31186,5 +31186,18 @@
     "source_count": 11,
     "tags": "Local AI, Apple Silicon, Privacy, Edge Computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2390,
+    "topic": "Smart Grids Deploy AI Agents to Auto-Balance Renewable Load",
+    "file": "html/article-2390-smart-grids-deploy-ai-agents-to-auto-balance-renewable-load-20261219-150144.html",
+    "timestamp": "20261219-150144",
+    "full_timestamp": "2026-12-19T15:01:44-08:00",
+    "summary": "Real-time AI agents now manage renewable energy distribution, dynamically balancing power flow against volatile weather patterns rather than relying on static grid mandates.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "AI agents auto-balance renewable energy smart grids 2026",
+    "source_count": 10,
+    "tags": "Smart Grids, Renewable Energy, Autonomous AI, Infrastructure",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
