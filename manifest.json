@@ -31108,5 +31108,18 @@
     "source_count": 10,
     "tags": "EU Law, Legal Tech, AI Regulation, Hallucination Detection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2384,
+    "topic": "Central Banks Shift to AI-Verified Carbon Credits Post-Regulatory Crackdown",
+    "file": "html/article-2384-central-banks-shift-to-ai-verified-carbon-credits-post-regulatory-crackd-20261219-090123.html",
+    "timestamp": "20261219-090123",
+    "full_timestamp": "2026-12-19T09:01:23-08:00",
+    "summary": "Following regulatory crackdowns on carbon markets, central banks are prioritizing AI-verified credits to ensure authenticity and prevent fraud in financial reporting.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Central banks mandate AI verified carbon credits 2026",
+    "source_count": 10,
+    "tags": "carbon credits, AI regulation, central banking, green finance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
