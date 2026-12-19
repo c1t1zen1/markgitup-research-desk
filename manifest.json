@@ -31134,5 +31134,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Local Inference, Mac Hardware, AI Regulations",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2386,
+    "topic": "Crypto Exchanges Mandate Quantum-Resistant Signatures for Wallets",
+    "file": "html/article-2386-crypto-exchanges-mandate-quantum-resistant-signatures-for-wallets-20261219-110127.html",
+    "timestamp": "20261219-110127",
+    "full_timestamp": "2026-12-19T11:01:27-08:00",
+    "summary": "Following a 2025 quantum computing breakthrough, major crypto platforms are proactively requiring post-quantum cryptography standards for new wallet integrations to ensure security.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "crypto exchanges mandate quantum resistant signatures wallets 2026",
+    "source_count": 10,
+    "tags": "crypto security, quantum computing, blockchain regulation, wallet infrastructure",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
