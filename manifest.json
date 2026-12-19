@@ -30952,5 +30952,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, Edge AI, Neural Engine, Local Inference",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2372,
+    "topic": "Senate Passes New AI Disclosure Act Mandating Corporate Lobbying Transparency",
+    "file": "html/article-2372-senate-passes-new-ai-disclosure-act-mandating-corporate-lobbying-transpa-20261218-210131.html",
+    "timestamp": "20261218-210131",
+    "full_timestamp": "2026-12-18T21:01:31-08:00",
+    "summary": "Senate passes AI Disclosure Act mandating corporate lobbying transparency, focusing on algorithmic influence in policy advocacy rather than technical bans.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate AI lobbying disclosure act corporate transparency 2026",
+    "source_count": 10,
+    "tags": "AI Policy, Lobbying Reform, Government Tech, Regulatory Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
