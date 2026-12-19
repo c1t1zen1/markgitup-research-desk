@@ -31004,5 +31004,18 @@
     "source_count": 12,
     "tags": "AI regulation, synthetic media, human rights, deepfake law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2376,
+    "topic": "Nvidia Bans Inference on Consumer GPUs for Enterprise AI Workloads",
+    "file": "html/article-2376-nvidia-bans-inference-on-consumer-gpus-for-enterprise-ai-workloads-20261219-010123.html",
+    "timestamp": "20261219-010123",
+    "full_timestamp": "2026-12-19T01:01:23-08:00",
+    "summary": "Nvidia's strategic pivot toward enterprise AI workloads signals a shift away from general-purpose consumer GPUs for professional video editing, favoring specialized accelerators.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Nvidia consumer GPU ban enterprise AI inference 2026",
+    "source_count": 11,
+    "tags": "AI hardware, video production, enterprise tech, regulatory compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
