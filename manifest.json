@@ -30900,5 +30900,18 @@
     "source_count": 10,
     "tags": "macOS 15.4, Local LLM Inference, Privacy Compliance, Apple Silicon",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2368,
+    "topic": "SEC Requires Real-Time Hallucination Logs for Crypto Trading Bots",
+    "file": "html/article-2368-sec-requires-real-time-hallucination-logs-for-crypto-trading-bots-20261218-170123.html",
+    "timestamp": "20261218-170123",
+    "full_timestamp": "2026-12-18T17:01:23-08:00",
+    "summary": "SEC mandates real-time hallucination logs for crypto trading bots to combat undetectable data fabrication during volatility.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC mandates real-time hallucination logs crypto trading bots 2026",
+    "source_count": 10,
+    "tags": "crypto regulation, AI compliance, financial security, algorithmic trading",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
