@@ -30913,5 +30913,18 @@
     "source_count": 10,
     "tags": "crypto regulation, AI compliance, financial security, algorithmic trading",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2369,
+    "topic": "Global Chipmakers Ban AI Training on Public Clouds for Sovereign Data",
+    "file": "html/article-2369-global-chipmakers-ban-ai-training-on-public-clouds-for-sovereign-data-20261218-180132.html",
+    "timestamp": "20261218-180132",
+    "full_timestamp": "2026-12-18T18:01:32-08:00",
+    "summary": "Global chipmakers have banned AI training on public clouds to protect sovereign data, creating a critical bottleneck for large model development without exposing sensitive national information.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "2026 chipmakers mandate local GPU training for government data sovereignty",
+    "source_count": 12,
+    "tags": "AI regulation, semiconductor policy, data sovereignty, national security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
