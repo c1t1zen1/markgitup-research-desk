@@ -31069,5 +31069,18 @@
     "source_count": 10,
     "tags": "entertainment regulation, AI ethics, streaming platforms, voice synthesis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2381,
+    "topic": "Federal Agents Deploy AI Detectives to Unmask Deepfake Election Interference",
+    "file": "html/article-2381-federal-agents-deploy-ai-detectives-to-unmask-deepfake-election-interfer-20261219-060120.html",
+    "timestamp": "20261219-060120",
+    "full_timestamp": "2026-12-19T06:01:20-08:00",
+    "summary": "Federal agencies are deploying specialized AI tools to detect deepfake election interference, though available public documentation remains limited.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "Federal agents use AI tools to detect election misinformation deepfakes 2026",
+    "source_count": 11,
+    "tags": "election integrity, deepfake detection, federal law enforcement, AI verification",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
