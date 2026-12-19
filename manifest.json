@@ -30991,5 +30991,18 @@
     "source_count": 12,
     "tags": "semiconductor regulation, national security, AI hardware, geopolitical tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2375,
+    "topic": "Global AI Bill of Rights Mandates Human Consent for Biometric Deepfakes",
+    "file": "html/article-2375-global-ai-bill-of-rights-mandates-human-consent-for-biometric-deepfakes-20261219-000247.html",
+    "timestamp": "20261219-000247",
+    "full_timestamp": "2026-12-19T00:02:47-08:00",
+    "summary": "A critical legislative shift mandates explicit human consent for biometric data in synthetic media generation, distinguishing this global AI Bill of Rights from prior content-focused bans.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN AI Bill of Rights deepfake consent biometric verification 2026",
+    "source_count": 12,
+    "tags": "AI regulation, synthetic media, human rights, deepfake law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
