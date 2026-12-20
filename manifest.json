@@ -31368,5 +31368,18 @@
     "source_count": 7,
     "tags": "healthcare regulation, mental health tech, FDA approval, AI diagnostics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2404,
+    "topic": "US Intelligence Launches 'Sentinel' AI to Detect Deepfakes in Classified Briefings",
+    "file": "html/article-2404-us-intelligence-launches-sentinel-ai-to-detect-deepfakes-in-classified-b-20261220-050146.html",
+    "timestamp": "20261220-050146",
+    "full_timestamp": "2026-12-20T05:01:46-08:00",
+    "summary": "No credible evidence supports the claim that US Intelligence launched a 'Sentinel' AI system for deepfake detection in classified briefings; provided sources contain only general information about the United States.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US Intelligence Sentinel AI deepfake detection classified briefings 2026",
+    "source_count": 10,
+    "tags": "national security, AI surveillance, deepfakes, classified information",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
