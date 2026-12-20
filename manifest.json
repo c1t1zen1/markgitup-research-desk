@@ -31381,5 +31381,18 @@
     "source_count": 10,
     "tags": "national security, AI surveillance, deepfakes, classified information",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2405,
+    "topic": "Central Banks Adopt Quantum-Safe AI Models for Market Predictions",
+    "file": "html/article-2405-central-banks-adopt-quantum-safe-ai-models-for-market-predictions-20261220-060152.html",
+    "timestamp": "20261220-060152",
+    "full_timestamp": "2026-12-20T06:01:52-08:00",
+    "summary": "No credible evidence exists in the provided search results regarding central banks adopting quantum-safe AI for market predictions; all sources relate to unrelated entities named 'Central'.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "central banks quantum safe AI financial forecasting models 2026",
+    "source_count": 10,
+    "tags": "Quantum Computing, Financial Security, AI Regulation, Central Banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
