@@ -31329,5 +31329,18 @@
     "source_count": 11,
     "tags": "Apple Silicon, EU AI Regulation, Local LLMs, Hardware Security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2401,
+    "topic": "Global Banks Mandate Quantum-Resistant AI Fraud Protocols by 2027",
+    "file": "html/article-2401-global-banks-mandate-quantum-resistant-ai-fraud-protocols-by-2027-20261220-020142.html",
+    "timestamp": "20261220-020142",
+    "full_timestamp": "2026-12-20T02:01:42-08:00",
+    "summary": "Traditional banks are accelerating adoption of post-quantum cryptographic standards for real-time AI fraud detection systems by 2027, diverging from crypto-focused mandates.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "global banking quantum-resistant AI fraud detection protocols 2026 mandate",
+    "source_count": 10,
+    "tags": "financial security, quantum computing, AI regulation, banking technology",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
