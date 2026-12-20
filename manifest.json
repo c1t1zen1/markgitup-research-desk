@@ -31225,5 +31225,18 @@
     "source_count": 10,
     "tags": "quantitative finance, regulatory tech, AI governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2393,
+    "topic": "EU Bans Autonomous AI Agents from Drafting EU Legal Contracts",
+    "file": "html/article-2393-eu-bans-autonomous-ai-agents-from-drafting-eu-legal-contracts-20261219-180141.html",
+    "timestamp": "20261219-180141",
+    "full_timestamp": "2026-12-19T18:01:41-08:00",
+    "summary": "The European Union has not issued a blanket ban on autonomous AI agents for drafting legal contracts; current mandates focus on voice cloning and deepfake detection rather than specific contract creation prohibitions.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "EU bans autonomous AI agents drafting legal contracts 2026",
+    "source_count": 10,
+    "tags": "EU AI regulation, legal automation, autonomous agents, contract law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
