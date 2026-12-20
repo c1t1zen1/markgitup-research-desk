@@ -31420,5 +31420,18 @@
     "source_count": 10,
     "tags": "Japan AI regulation, Corporate compliance, Synthetic media, Biometrics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2408,
+    "topic": "Smart Home Hubs Require Human Verification for Critical Automation Actions",
+    "file": "html/article-2408-smart-home-hubs-require-human-verification-for-critical-automation-actio-20261220-090154.html",
+    "timestamp": "20261220-090154",
+    "full_timestamp": "2026-12-20T09:01:54-08:00",
+    "summary": "New regulations now mandate human verification for high-risk smart home automation, shifting focus from data logging to physical confirmation of critical actions.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home hub human verification mandatory automation 2026",
+    "source_count": 10,
+    "tags": "Home Automation, AI Regulation, Consumer Safety, Human-in-the-Loop",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
