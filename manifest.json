@@ -31290,5 +31290,18 @@
     "source_count": 12,
     "tags": "AI regulation, US elections, synthetic media, campaign finance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2398,
+    "topic": "Tech Giants Face EU Fine for Non-Compliant AI Video Avatars",
+    "file": "html/article-2398-tech-giants-face-eu-fine-for-non-compliant-ai-video-avatars-20261219-230153.html",
+    "timestamp": "20261219-230153",
+    "full_timestamp": "2026-12-19T23:01:53-08:00",
+    "summary": "Regulators are cracking down on companies using unverified digital humans in commercial content without proper consent logs, potentially facing billions in fines under new EU content rules.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU fine tech giants non-compliant AI video avatars 2026",
+    "source_count": 11,
+    "tags": "AI regulation, digital humans, EU compliance, corporate fines",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
