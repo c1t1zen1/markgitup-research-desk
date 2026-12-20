@@ -31459,5 +31459,18 @@
     "source_count": 10,
     "tags": "Legal Tech, Judicial AI, Human Oversight, Regulatory Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2411,
+    "topic": "Nvidia Launches Real-Time Neural Radiance Fields for Live Broadcasts",
+    "file": "html/article-2411-nvidia-launches-real-time-neural-radiance-fields-for-live-broadcasts-20261220-120358.html",
+    "timestamp": "20261220-120358",
+    "full_timestamp": "2026-12-20T12:03:58-08:00",
+    "summary": "Evidence provided exclusively details gameplay mechanics for The Sims 4 Athlete career, offering no support for claims regarding Nvidia's real-time neural radiance fields or professional broadcasting technology.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Nvidia real-time neural radiance fields live broadcast 2026",
+    "source_count": 10,
+    "tags": "Real-Time Rendering, Neural Radiance Fields, Broadcast Tech, Video Generation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
