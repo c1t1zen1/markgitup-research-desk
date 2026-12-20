@@ -31433,5 +31433,18 @@
     "source_count": 10,
     "tags": "Home Automation, AI Regulation, Consumer Safety, Human-in-the-Loop",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2409,
+    "topic": "Senate Passes Bill Restricting Foreign AI Lobbyists from Campaigns",
+    "file": "html/article-2409-senate-passes-bill-restricting-foreign-ai-lobbyists-from-campaigns-20261220-100148.html",
+    "timestamp": "20261220-100148",
+    "full_timestamp": "2026-12-20T10:01:48-08:00",
+    "summary": "Senate action defines and restricts foreign-backed AI entities from federal campaigns, addressing a new regulatory gap beyond bans on human actors.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "US Senate legislation restricting foreign AI lobbying in elections 2026",
+    "source_count": 12,
+    "tags": "AI Policy, Election Law, Washington DC, Tech Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
