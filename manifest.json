@@ -31264,5 +31264,18 @@
     "source_count": 7,
     "tags": "Gaming, Procedural Generation, IP Protection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2396,
+    "topic": "Meta Launches 'TruthLens' for Real-Time AI Video Forensics",
+    "file": "html/article-2396-meta-launches-truthlens-for-real-time-ai-video-forensics-20261219-210149.html",
+    "timestamp": "20261219-210149",
+    "full_timestamp": "2026-12-19T21:01:49-08:00",
+    "summary": "Meta's 'TruthLens' tool aims to verify authenticity in short-form AI video content through consumer-facing verification layers.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta TruthLens AI video forensics real-time detection 2026",
+    "source_count": 10,
+    "tags": "social media regulation, AI verification, truth tech, video forensics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
