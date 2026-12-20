@@ -31212,5 +31212,18 @@
     "source_count": 10,
     "tags": "entertainment law, Hollywood, voice cloning, actor rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2392,
+    "topic": "SEC Approves First AI-Trading Bot with Mandatory Human-in-the-Loop Override",
+    "file": "html/article-2392-sec-approves-first-ai-trading-bot-with-mandatory-human-in-the-loop-overr-20261219-170149.html",
+    "timestamp": "20261219-170149",
+    "full_timestamp": "2026-12-19T17:01:49-08:00",
+    "summary": "The SEC has not yet approved an AI trading bot with mandatory human overrides; current evidence only defines the agency's oversight role, not specific regulatory approvals for algorithmic accountability mechanisms.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC approves AI trading bot mandatory human override 2026",
+    "source_count": 10,
+    "tags": "quantitative finance, regulatory tech, AI governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
