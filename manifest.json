@@ -31407,5 +31407,18 @@
     "source_count": 10,
     "tags": "AI regulation, national security, US intelligence, deepfake detection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2407,
+    "topic": "Japan Mandates Real-Time Facial Biometrics for All Corporate Presenters",
+    "file": "html/article-2407-japan-mandates-real-time-facial-biometrics-for-all-corporate-presenters-20261220-080224.html",
+    "timestamp": "20261220-080224",
+    "full_timestamp": "2026-12-20T08:02:24-08:00",
+    "summary": "Japan has introduced strict mandates requiring real-time facial biometric verification for corporate presenters to prevent synthetic impersonation in business settings.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "Japan new law AI video avatar facial biometrics corporate presenters 2026",
+    "source_count": 10,
+    "tags": "Japan AI regulation, Corporate compliance, Synthetic media, Biometrics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
