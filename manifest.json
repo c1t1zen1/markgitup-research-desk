@@ -31355,5 +31355,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI transparency, SEC, corporate governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2403,
+    "topic": "FDA Approves First FDA-Certified AI Therapist for Depression Screening",
+    "file": "html/article-2403-fda-approves-first-fda-certified-ai-therapist-for-depression-screening-20261220-040142.html",
+    "timestamp": "20261220-040142",
+    "full_timestamp": "2026-12-20T04:01:42-08:00",
+    "summary": "The FDA's regulatory framework for AI in mental health remains foundational, yet no autonomous diagnostic agents have been legally deployed for depression screening as claimed.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves first AI therapist depression screening 2026",
+    "source_count": 7,
+    "tags": "healthcare regulation, mental health tech, FDA approval, AI diagnostics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
