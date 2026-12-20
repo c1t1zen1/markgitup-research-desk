@@ -31498,5 +31498,18 @@
     "source_count": 10,
     "tags": "streaming technology, real-time AI, content creation, automated editing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2414,
+    "topic": "Global Summit Bans Synthetic Voices in Diplomatic Summits",
+    "file": "html/article-2414-global-summit-bans-synthetic-voices-in-diplomatic-summits-20261220-150219.html",
+    "timestamp": "20261220-150219",
+    "full_timestamp": "2026-12-20T15:02:19-08:00",
+    "summary": "No international summit has banned synthetic voices; available UN sources confirm AI potential but lack any diplomatic restriction evidence.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN resolution banning AI voices diplomatic summits 2026",
+    "source_count": 12,
+    "tags": "international law, synthetic media, diplomacy, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
