@@ -31446,5 +31446,18 @@
     "source_count": 12,
     "tags": "AI Policy, Election Law, Washington DC, Tech Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2410,
+    "topic": "UK Courts Adopt Mandatory 'Human-in-the-Loop' for All AI Judgments",
+    "file": "html/article-2410-uk-courts-adopt-mandatory-human-in-the-loop-for-all-ai-judgments-20261220-110228.html",
+    "timestamp": "20261220-110228",
+    "full_timestamp": "2026-12-20T11:02:28-08:00",
+    "summary": "The provided search evidence contains no information regarding mandatory 'human-in-the-loop' requirements for AI judgments in UK courts. The available sources only describe general geographical and governmental facts about the United Kingdom.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "UK Supreme Court mandates human override for AI legal rulings 2026",
+    "source_count": 10,
+    "tags": "Legal Tech, Judicial AI, Human Oversight, Regulatory Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
