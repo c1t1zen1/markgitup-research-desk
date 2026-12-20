@@ -31472,5 +31472,18 @@
     "source_count": 10,
     "tags": "Real-Time Rendering, Neural Radiance Fields, Broadcast Tech, Video Generation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2412,
+    "topic": "Fintech Firms Mandate Zero-Trust AI Verification for Cross-Border Payments",
+    "file": "html/article-2412-fintech-firms-mandate-zero-trust-ai-verification-for-cross-border-paymen-20261220-130226.html",
+    "timestamp": "20261220-130226",
+    "full_timestamp": "2026-12-20T13:02:26-08:00",
+    "summary": "Fintech firms are shifting from passive fraud detection to active zero-trust AI verification for high-value cross-border payments, though current evidence lacks specific technical mandates.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "zero trust AI verification protocols cross border fintech payments 2026",
+    "source_count": 10,
+    "tags": "fintech, zero trust, AI verification, cross-border payments",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
