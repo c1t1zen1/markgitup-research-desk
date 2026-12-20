@@ -31238,5 +31238,18 @@
     "source_count": 10,
     "tags": "EU AI regulation, legal automation, autonomous agents, contract law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2394,
+    "topic": "Apple M4 Privacy Core Blocks External Cloud AI Access",
+    "file": "html/article-2394-apple-m4-privacy-core-blocks-external-cloud-ai-access-20261219-190147.html",
+    "timestamp": "20261219-190147",
+    "full_timestamp": "2026-12-19T19:01:47-08:00",
+    "summary": "Apple's M4 Privacy Core enforces hardware isolation for local LLMs, blocking external cloud AI access to protect enterprise data integrity and enforce strict security boundaries.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple M4 chip blocks external cloud AI inference macOS 2026 latest",
+    "source_count": 12,
+    "tags": "macOS, Apple Silicon, Local LLM, Privacy Core",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
