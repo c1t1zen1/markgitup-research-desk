@@ -31251,5 +31251,18 @@
     "source_count": 12,
     "tags": "macOS, Apple Silicon, Local LLM, Privacy Core",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2395,
+    "topic": "Gaming Franchises Mandate AI-Generated Asset Watermarking for Next-Gen Titles",
+    "file": "html/article-2395-gaming-franchises-mandate-ai-generated-asset-watermarking-for-next-gen-t-20261219-200158.html",
+    "timestamp": "20261219-200158",
+    "full_timestamp": "2026-12-19T20:01:58-08:00",
+    "summary": "Gaming franchises are mandating permanent AI watermarking on textures and models to stop competitor asset scraping, diverging from broadcast rules.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "gaming publishers mandate AI-generated asset watermarking 2026",
+    "source_count": 7,
+    "tags": "Gaming, Procedural Generation, IP Protection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
