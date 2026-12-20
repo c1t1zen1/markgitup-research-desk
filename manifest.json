@@ -31277,5 +31277,18 @@
     "source_count": 10,
     "tags": "social media regulation, AI verification, truth tech, video forensics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2397,
+    "topic": "Biden Admin Bans AI-Generated Speech for Federal Campaigns",
+    "file": "html/article-2397-biden-admin-bans-ai-generated-speech-for-federal-campaigns-20261219-220152.html",
+    "timestamp": "20261219-220152",
+    "full_timestamp": "2026-12-19T22:01:52-08:00",
+    "summary": "The Biden administration has banned AI-generated speech for federally funded political ads, marking a significant regulatory shift in digital campaigning that aims to prevent synthetic voices from deceiving voters.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US federal election ban AI generated speech campaigns 2026",
+    "source_count": 12,
+    "tags": "AI regulation, US elections, synthetic media, campaign finance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
