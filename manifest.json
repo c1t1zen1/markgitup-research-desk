@@ -31342,5 +31342,18 @@
     "source_count": 10,
     "tags": "financial security, quantum computing, AI regulation, banking technology",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2402,
+    "topic": "SEC Mandates Real-Time Audit Trails for All AI Financial Forecasts",
+    "file": "html/article-2402-sec-mandates-real-time-audit-trails-for-all-ai-financial-forecasts-20261220-030145.html",
+    "timestamp": "20261220-030145",
+    "full_timestamp": "2026-12-20T03:01:45-08:00",
+    "summary": "The SEC's regulatory framework for financial reporting is evolving to address algorithmic earnings predictions through mandatory transparent logging and audit trails, though specific mandates for real-time AI traceability remain unconfirmed in provided materials.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC new rule real-time audit trails AI financial forecasts 2026",
+    "source_count": 10,
+    "tags": "financial regulation, AI transparency, SEC, corporate governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
