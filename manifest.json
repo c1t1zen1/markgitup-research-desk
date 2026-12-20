@@ -31485,5 +31485,18 @@
     "source_count": 10,
     "tags": "fintech, zero trust, AI verification, cross-border payments",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2413,
+    "topic": "Netflix Unveils 'DeepCut' for Real-Time AI Script Rewrites During Live Streams",
+    "file": "html/article-2413-netflix-unveils-deepcut-for-real-time-ai-script-rewrites-during-live-str-20261220-140148.html",
+    "timestamp": "20261220-140148",
+    "full_timestamp": "2026-12-20T14:01:48-08:00",
+    "summary": "No credible evidence supports Netflix deploying 'DeepCut' AI for real-time script rewrites during live streams; all provided sources describe subscription services, pricing, and content catalogs.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix DeepCut AI script rewriting live stream technology 2026",
+    "source_count": 10,
+    "tags": "streaming technology, real-time AI, content creation, automated editing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
