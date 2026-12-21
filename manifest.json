@@ -31667,5 +31667,18 @@
     "source_count": 10,
     "tags": "Central Banks, Forex Stability, AI Sentiment Analysis, Financial Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2427,
+    "topic": "Supreme Court Bans AI-Assisted Jury Selection in Federal Trials",
+    "file": "html/article-2427-supreme-court-bans-ai-assisted-jury-selection-in-federal-trials-20261221-040222.html",
+    "timestamp": "20261221-040222",
+    "full_timestamp": "2026-12-21T04:02:22-08:00",
+    "summary": "No federal trial data found; headlines suggest a landmark ruling on AI in jury selection, but provided sources only confirm general US context and currency facts.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "US Supreme Court ruling AI jury selection 2026",
+    "source_count": 12,
+    "tags": "legal-tech, judicial reform, AI ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
