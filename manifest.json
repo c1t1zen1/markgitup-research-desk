@@ -31810,5 +31810,18 @@
     "source_count": 10,
     "tags": "macOS 17.5, Local LLMs, Apple Privacy, On-Device AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2438,
+    "topic": "US Intelligence Deploys 'Cognitive Shadow' AI to Counter Deepfakes",
+    "file": "html/article-2438-us-intelligence-deploys-cognitive-shadow-ai-to-counter-deepfakes-20261221-150232.html",
+    "timestamp": "20261221-150232",
+    "full_timestamp": "2026-12-21T15:02:32-08:00",
+    "summary": "No public evidence confirms the deployment of a 'Cognitive Shadow' AI for deepfake countermeasures in US intelligence; current sources only confirm general US government functions.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence agency cognitive shadow AI deepfake counter surveillance 2026",
+    "source_count": 10,
+    "tags": "US Intelligence, AI Surveillance, Deepfake Countermeasures, Cognitive Computing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
