@@ -31589,5 +31589,18 @@
     "source_count": 10,
     "tags": "AI Ethics, Mental Health, EU Law, Clinical Decision Making",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2421,
+    "topic": "SEC Fines Crypto Bots for 'Unfair Advantage' in High-Frequency Trading",
+    "file": "html/article-2421-sec-fines-crypto-bots-for-unfair-advantage-in-high-frequency-trading-20261220-220145.html",
+    "timestamp": "20261220-220145",
+    "full_timestamp": "2026-12-20T22:01:45-08:00",
+    "summary": "Regulators are cracking down on crypto bots using AI for unfair high-frequency trading advantages that violate market transparency laws.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC enforcement action AI crypto trading bots unfair advantage 2026",
+    "source_count": 10,
+    "tags": "Crypto Regulation, High-Frequency Trading, AI Ethics, Market Manipulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
