@@ -31615,5 +31615,18 @@
     "source_count": 12,
     "tags": "AI regulation, corporate training, synthetic voice, EU policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2423,
+    "topic": "EU Bans AI-Generated Speech in All Public Elections by 2026",
+    "file": "html/article-2423-eu-bans-ai-generated-speech-in-all-public-elections-by-2026-20261221-000147.html",
+    "timestamp": "20261221-000147",
+    "full_timestamp": "2026-12-21T00:01:47-08:00",
+    "summary": "The European Union has no current legislation banning AI-generated speech in public elections by 2026; the headline reflects a forecast rather than established fact.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU ban AI speech elections 2026 verification protocols",
+    "source_count": 11,
+    "tags": "election integrity, synthetic media, EU regulation, voice cloning",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
