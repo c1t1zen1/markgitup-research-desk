@@ -31654,5 +31654,18 @@
     "source_count": 10,
     "tags": "autonomous agents, software security, AI ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2426,
+    "topic": "Central Banks Pivot to AI-Driven Sentiment Analysis for Real-Time Forex Stability",
+    "file": "html/article-2426-central-banks-pivot-to-ai-driven-sentiment-analysis-for-real-time-forex-20261221-030211.html",
+    "timestamp": "20261221-030211",
+    "full_timestamp": "2026-12-21T03:02:11-08:00",
+    "summary": "Major central banks are increasingly deploying AI-driven sentiment analysis to monitor global market conditions and mitigate systemic volatility in foreign exchange markets.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "central banks AI sentiment analysis forex stability 2026",
+    "source_count": 10,
+    "tags": "Central Banks, Forex Stability, AI Sentiment Analysis, Financial Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
