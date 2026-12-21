@@ -31550,5 +31550,18 @@
     "source_count": 10,
     "tags": "social media regulation, influencer marketing, deepfakes, content moderation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2418,
+    "topic": "Congress Finalizes 'AI Disclosure Act' Requiring Real-Time Candidate Data Audits",
+    "file": "html/article-2418-congress-finalizes-ai-disclosure-act-requiring-real-time-candidate-data-20261220-190153.html",
+    "timestamp": "20261220-190153",
+    "full_timestamp": "2026-12-20T19:01:53-08:00",
+    "summary": "Congress passes new AI Disclosure Act mandating real-time candidate data audits, marking a legislative shift from foreign lobbying bans to live algorithmic oversight of campaign messaging.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US Congress AI Disclosure Act candidate campaign data real-time audits 2026",
+    "source_count": 10,
+    "tags": "US Politics, AI Regulation, Campaign Finance, Real-Time Audits",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
