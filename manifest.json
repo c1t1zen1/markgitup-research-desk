@@ -31719,5 +31719,18 @@
     "source_count": 12,
     "tags": "AI governance, tech lobbying, contract law, corporate compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2431,
+    "topic": "Hollywood Studios Mandate 'Human-in-the-Loop' for AI VFX Assistants",
+    "file": "html/article-2431-hollywood-studios-mandate-human-in-the-loop-for-ai-vfx-assistants-20261221-080145.html",
+    "timestamp": "20261221-080145",
+    "full_timestamp": "2026-12-21T08:01:45-08:00",
+    "summary": "Major film unions and production companies have finalized a binding agreement requiring all generative video tools to retain human oversight during final rendering stages.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood studios mandate human-in-the-loop AI video effects 2026",
+    "source_count": 11,
+    "tags": "AI filmmaking, VFX regulation, Hollywood labor, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
