@@ -31563,5 +31563,18 @@
     "source_count": 10,
     "tags": "US Politics, AI Regulation, Campaign Finance, Real-Time Audits",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2419,
+    "topic": "Apple Unveils 'NeuralMesh' Chip for On-Device LLM Inference",
+    "file": "html/article-2419-apple-unveils-neuralmesh-chip-for-on-device-llm-inference-20261220-200144.html",
+    "timestamp": "20261220-200144",
+    "full_timestamp": "2026-12-20T20:01:44-08:00",
+    "summary": "Apple's hardware ecosystem enables quantized LLMs to run efficiently on Mac silicon without cloud dependency.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple NeuralMesh chip on-device LLM inference 2026",
+    "source_count": 10,
+    "tags": "hardware, AI inference, Apple, privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
