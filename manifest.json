@@ -31706,5 +31706,18 @@
     "source_count": 10,
     "tags": "IoT, Privacy, Smart Home, On-Device AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2430,
+    "topic": "Tech Lobbyists Face New Ethical Scrutiny Over AI Contract Drafts",
+    "file": "html/article-2430-tech-lobbyists-face-new-ethical-scrutiny-over-ai-contract-drafts-20261221-070147.html",
+    "timestamp": "20261221-070147",
+    "full_timestamp": "2026-12-21T07:01:47-08:00",
+    "summary": "Tech lobbyists face new ethical scrutiny over AI contract drafts, with mandatory disclosure clauses and internal frameworks raising concerns about transparency in policy negotiations.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "AI contract ethics standards tech lobbyists Washington 2026",
+    "source_count": 12,
+    "tags": "AI governance, tech lobbying, contract law, corporate compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
