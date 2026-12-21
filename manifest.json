@@ -31784,5 +31784,18 @@
     "source_count": 10,
     "tags": "AI Video, Streaming Regulation, Deepfake Detection, Virtual Influencers",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2436,
+    "topic": "Federal Reserve Mandates Real-Time Audit Logs for All AI Financial Forecasts",
+    "file": "html/article-2436-federal-reserve-mandates-real-time-audit-logs-for-all-ai-financial-forec-20261221-130144.html",
+    "timestamp": "20261221-130144",
+    "full_timestamp": "2026-12-21T13:01:44-08:00",
+    "summary": "The Federal Reserve has not issued mandates for real-time AI audit logs; current evidence only confirms the Fed's role in monetary policy and regulatory oversight, with no specific findings on algorithmic trading transparency requirements.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "Federal Reserve AI financial reporting audit log mandate 2026",
+    "source_count": 10,
+    "tags": "financial regulation, AI auditing, central banking, transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
