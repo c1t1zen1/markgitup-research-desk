@@ -31732,5 +31732,18 @@
     "source_count": 11,
     "tags": "AI filmmaking, VFX regulation, Hollywood labor, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2432,
+    "topic": "New EU Directive Mandates Facial Recognition Bans in Real-Time Surveillance",
+    "file": "html/article-2432-new-eu-directive-mandates-facial-recognition-bans-in-real-time-surveilla-20261221-090153.html",
+    "timestamp": "20261221-090153",
+    "full_timestamp": "2026-12-21T09:01:53-08:00",
+    "summary": "No new EU Directive mandating facial recognition bans in real-time surveillance has been confirmed; available evidence references past bans in San Francisco and general discussions on biometric privacy rather than a specific recent directive.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU new directive ban facial recognition real-time surveillance 2026",
+    "source_count": 12,
+    "tags": "biometric privacy, EU regulation, surveillance tech, AI law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
