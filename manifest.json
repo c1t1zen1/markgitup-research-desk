@@ -31745,5 +31745,18 @@
     "source_count": 12,
     "tags": "biometric privacy, EU regulation, surveillance tech, AI law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2433,
+    "topic": "Hedge Funds Face New Rules on AI Alpha Strategies",
+    "file": "html/article-2433-hedge-funds-face-new-rules-on-ai-alpha-strategies-20261221-100143.html",
+    "timestamp": "20261221-100143",
+    "full_timestamp": "2026-12-21T10:01:43-08:00",
+    "summary": "Following the crypto bot crackdown, regulators are now mandating full transparency and audit trails for proprietary AI-driven trading models used by institutional investors.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC new regulations AI alpha strategies hedge funds 2026",
+    "source_count": 10,
+    "tags": "financial regulation, algorithmic trading, SEC enforcement, AI compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
