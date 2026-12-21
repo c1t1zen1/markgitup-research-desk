@@ -31641,5 +31641,18 @@
     "source_count": 10,
     "tags": "fintech, cybersecurity, banking regulation, AI privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2425,
+    "topic": "Global Tech Giants Ban 'Sleep Mode' for Autonomous Coding Agents",
+    "file": "html/article-2425-global-tech-giants-ban-sleep-mode-for-autonomous-coding-agents-20261221-020139.html",
+    "timestamp": "20261221-020139",
+    "full_timestamp": "2026-12-21T02:01:39-08:00",
+    "summary": "Global tech firms mandate continuous logging for autonomous coding agents to detect hallucinations and unauthorized execution during work hours.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "tech companies ban sleep mode autonomous coding agents 2026",
+    "source_count": 10,
+    "tags": "autonomous agents, software security, AI ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
