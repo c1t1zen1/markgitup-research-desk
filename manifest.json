@@ -31797,5 +31797,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI auditing, central banking, transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2437,
+    "topic": "MacOS 17.5 Forces Mandatory Local LLMs for All System Apps",
+    "file": "html/article-2437-macos-17-5-forces-mandatory-local-llms-for-all-system-apps-20261221-140151.html",
+    "timestamp": "20261221-140151",
+    "full_timestamp": "2026-12-21T14:01:51-08:00",
+    "summary": "macOS 17.5 mandates on-device LLM inference for core OS apps, shifting from privacy-focused cloud bans to forced local AI integration for system functionality.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS 17.5 mandatory local AI models system requirements 2026",
+    "source_count": 10,
+    "tags": "macOS 17.5, Local LLMs, Apple Privacy, On-Device AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
