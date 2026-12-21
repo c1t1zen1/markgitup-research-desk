@@ -31628,5 +31628,18 @@
     "source_count": 11,
     "tags": "election integrity, synthetic media, EU regulation, voice cloning",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2424,
+    "topic": "Global Banks Mandate 'Local-First' AI for Cross-Border Fraud Detection",
+    "file": "html/article-2424-global-banks-mandate-local-first-ai-for-cross-border-fraud-detection-20261221-010150.html",
+    "timestamp": "20261221-010150",
+    "full_timestamp": "2026-12-21T01:01:50-08:00",
+    "summary": "Global banks are increasingly mandating local-first AI for cross-border fraud detection to prevent real-time data leakage during international transactions.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "global banks mandate local AI models cross-border fraud detection 2026",
+    "source_count": 10,
+    "tags": "fintech, cybersecurity, banking regulation, AI privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
