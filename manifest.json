@@ -31771,5 +31771,18 @@
     "source_count": 11,
     "tags": "Privacy, Local AI, Apple, macOS",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2435,
+    "topic": "Major Streaming Platforms Mandate Real-Time Lip Sync Verification for AI Avatars",
+    "file": "html/article-2435-major-streaming-platforms-mandate-real-time-lip-sync-verification-for-ai-20261221-120144.html",
+    "timestamp": "20261221-120144",
+    "full_timestamp": "2026-12-21T12:01:44-08:00",
+    "summary": "Major streaming platforms are mandating real-time lip sync verification for AI avatars to prevent uncanny valley effects, requiring biometric systems.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "streaming platforms real-time lip sync verification AI avatars 2026",
+    "source_count": 10,
+    "tags": "AI Video, Streaming Regulation, Deepfake Detection, Virtual Influencers",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
