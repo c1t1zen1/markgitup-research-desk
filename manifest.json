@@ -31602,5 +31602,18 @@
     "source_count": 10,
     "tags": "Crypto Regulation, High-Frequency Trading, AI Ethics, Market Manipulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2422,
+    "topic": "Regulatory Crackdown on AI-Generated Voiceovers in Corporate Training",
+    "file": "html/article-2422-regulatory-crackdown-on-ai-generated-voiceovers-in-corporate-training-20261220-230238.html",
+    "timestamp": "20261220-230238",
+    "full_timestamp": "2026-12-20T23:02:38-08:00",
+    "summary": "New legislation targets internal business use of synthetic voices in corporate training, distinguishing itself from bans on public figures.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "2026 EU regulations banning synthetic voiceovers corporate training",
+    "source_count": 12,
+    "tags": "AI regulation, corporate training, synthetic voice, EU policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
