@@ -31693,5 +31693,18 @@
     "source_count": 10,
     "tags": "AI Regulation, Software Development, Ethics, Tech Policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2429,
+    "topic": "Smart Home Hubs Switch to Local-Only AI for Privacy Compliance",
+    "file": "html/article-2429-smart-home-hubs-switch-to-local-only-ai-for-privacy-compliance-20261221-060151.html",
+    "timestamp": "20261221-060151",
+    "full_timestamp": "2026-12-21T06:01:51-08:00",
+    "summary": "IoT manufacturers face privacy mandates forcing a shift from cloud-based processing to mandatory on-device AI inference for smart home hubs.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home hubs local only AI privacy regulation 2026",
+    "source_count": 10,
+    "tags": "IoT, Privacy, Smart Home, On-Device AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
