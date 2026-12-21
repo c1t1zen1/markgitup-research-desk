@@ -31511,5 +31511,18 @@
     "source_count": 12,
     "tags": "international law, synthetic media, diplomacy, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2415,
+    "topic": "MacOS Updates Require Local AI Model Signatures for Privacy",
+    "file": "html/article-2415-macos-updates-require-local-ai-model-signatures-for-privacy-20261220-160146.html",
+    "timestamp": "20261220-160146",
+    "full_timestamp": "2026-12-20T16:01:46-08:00",
+    "summary": "macOS 27 Golden Gate mandates cryptographic signatures on local AI models to enforce privacy, marking a shift from hardware-only mandates to software-enforced model integrity.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "macOS privacy update local AI model cryptographic signatures 2026",
+    "source_count": 11,
+    "tags": "macOS, Apple Privacy, Local AI, Cryptographic Signatures",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
