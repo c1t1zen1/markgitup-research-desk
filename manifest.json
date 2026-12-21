@@ -31576,5 +31576,18 @@
     "source_count": 10,
     "tags": "hardware, AI inference, Apple, privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2420,
+    "topic": "EU Enacts Strict 'Right to Explanation' for AI Therapy Decisions",
+    "file": "html/article-2420-eu-enacts-strict-right-to-explanation-for-ai-therapy-decisions-20261220-210152.html",
+    "timestamp": "20261220-210152",
+    "full_timestamp": "2026-12-20T21:01:52-08:00",
+    "summary": "New EU legislation mandates that AI therapy platforms provide explicit explanations for clinical decisions, enhancing accountability and transparency in automated treatment plans.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "EU regulation AI mental health therapy decision transparency 2026",
+    "source_count": 10,
+    "tags": "AI Ethics, Mental Health, EU Law, Clinical Decision Making",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
