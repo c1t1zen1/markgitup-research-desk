@@ -32096,5 +32096,18 @@
     "source_count": 9,
     "tags": "AI Health, Alzheimer's Research, FDA Approval, Digital Health",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2460,
+    "topic": "Hollywood Studios Mandate AI-Generated Credits for Every Scene in 2026",
+    "file": "html/article-2460-hollywood-studios-mandate-ai-generated-credits-for-every-scene-in-2026-20261222-130112.html",
+    "timestamp": "20261222-130112",
+    "full_timestamp": "2026-12-22T13:01:12-08:00",
+    "summary": "Following SAG-AFTRA breakthroughs, major studios are mandating AI-generated credits for every frame in post-production by 2026.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Hollywood mandates AI credits scene by scene 2026 union rules",
+    "source_count": 11,
+    "tags": "entertainment law, AI regulation, film production, creative credits",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
