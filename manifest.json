@@ -32018,5 +32018,18 @@
     "source_count": 10,
     "tags": "public_procurement, ai_regulation, eu_law, autonomous_agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2454,
+    "topic": "Biden Admin Bans AI-Generated Speech in Federal Court Filings",
+    "file": "html/article-2454-biden-admin-bans-ai-generated-speech-in-federal-court-filings-20261222-070107.html",
+    "timestamp": "20261222-070107",
+    "full_timestamp": "2026-12-22T07:01:07-08:00",
+    "summary": "The Biden administration's executive order mandates that AI-generated speech cannot be filed in federal court proceedings, marking a significant judicial enforcement of AI misinformation policies.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "Biden admin ban AI generated speech federal court filings 2026",
+    "source_count": 10,
+    "tags": "legal-tech, election integrity, deepfakes, judiciary",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
