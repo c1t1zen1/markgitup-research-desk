@@ -32031,5 +32031,18 @@
     "source_count": 10,
     "tags": "legal-tech, election integrity, deepfakes, judiciary",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2455,
+    "topic": "Fintech Giants Face New EU Fines for AI-Generated Synthetic Loan Fraud",
+    "file": "html/article-2455-fintech-giants-face-new-eu-fines-for-ai-generated-synthetic-loan-fraud-20261222-080103.html",
+    "timestamp": "20261222-080103",
+    "full_timestamp": "2026-12-22T08:01:03-08:00",
+    "summary": "EU regulators now penalize institutions using generative AI to create synthetic loan fraud, shifting focus from detection to active enforcement against new financial threats.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "EU fines fintech companies AI generated synthetic loan fraud 2026",
+    "source_count": 10,
+    "tags": "fintech regulation, AI fraud, EU banking, synthetic identity",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
