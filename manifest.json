@@ -31940,5 +31940,18 @@
     "source_count": 12,
     "tags": "AI regulation, Washington policy, corporate transparency, lobbying reform",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2448,
+    "topic": "MacOS 18.0 Mandates Neural Engine Offloading for All LLMs",
+    "file": "html/article-2448-macos-18-0-mandates-neural-engine-offloading-for-all-llms-20261222-010331.html",
+    "timestamp": "20261222-010331",
+    "full_timestamp": "2026-12-22T01:03:31-08:00",
+    "summary": "Apple's privacy-first strategy now mandates on-device LLM execution via macOS 18.0, forcing system apps to utilize M-series Neural Engines exclusively.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "macos 18.0 neural engine local llm mandate 2026",
+    "source_count": 10,
+    "tags": "macos, ai, hardware, privacy, local llm",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
