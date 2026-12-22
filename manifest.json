@@ -32109,5 +32109,18 @@
     "source_count": 11,
     "tags": "entertainment law, AI regulation, film production, creative credits",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2461,
+    "topic": "UK Supreme Court Bans AI Summaries in High-Stakes Civil Litigation",
+    "file": "html/article-2461-uk-supreme-court-bans-ai-summaries-in-high-stakes-civil-litigation-20261222-140111.html",
+    "timestamp": "20261222-140111",
+    "full_timestamp": "2026-12-22T14:01:11-08:00",
+    "summary": "UK Supreme Court establishes precedent by prohibiting generative AI from drafting or summarizing evidence in high-stakes civil litigation, prioritizing judicial independence.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "UK Supreme Court rules on AI summaries civil litigation 2026",
+    "source_count": 12,
+    "tags": "legal-tech, ai-regulation, civil-procedure, judicial-independence",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
