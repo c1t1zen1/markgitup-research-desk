@@ -32057,5 +32057,18 @@
     "source_count": 12,
     "tags": "quantum finance, algorithmic trading, black rock, ai regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2457,
+    "topic": "Meta Bans AI Dancers for Live Brand Activations in 2026",
+    "file": "html/article-2457-meta-bans-ai-dancers-for-live-brand-activations-in-2026-20261222-100158.html",
+    "timestamp": "20261222-100158",
+    "full_timestamp": "2026-12-22T10:01:58-08:00",
+    "summary": "Meta's AI tools allow image creation and shopping assistance, yet no public policy explicitly bans real-time generative avatars for live brand activations on Instagram or Facebook in 2026.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "Meta prohibits AI avatars live brand activations 2026",
+    "source_count": 10,
+    "tags": "metaverse regulation, social media policy, synthetic entertainment",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
