@@ -31992,5 +31992,18 @@
     "source_count": 12,
     "tags": "Regulatory Action, Synthetic Media, Fashion Tech, Deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2452,
+    "topic": "US Intelligence Mandates Localized LLMs to Prevent Foreign Data Exfiltration",
+    "file": "html/article-2452-us-intelligence-mandates-localized-llms-to-prevent-foreign-data-exfiltra-20261222-050113.html",
+    "timestamp": "20261222-050113",
+    "full_timestamp": "2026-12-22T05:01:13-08:00",
+    "summary": "No evidence supports a directive forcing US intelligence tools to run exclusively on local LLMs for data sovereignty; provided sources only confirm the existence of US digital infrastructure.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence agency requires localized LLMs for domestic surveillance systems 2026",
+    "source_count": 10,
+    "tags": "AI regulation, national security, surveillance tech, data sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
