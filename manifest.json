@@ -31875,5 +31875,18 @@
     "source_count": 12,
     "tags": "Quantum Computing, Crypto Trading, AI Security, Post-Quantum Cryptography",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2443,
+    "topic": "Apple Bans Cloud Model Downloads for Privacy-Compliant Macs",
+    "file": "html/article-2443-apple-bans-cloud-model-downloads-for-privacy-compliant-macs-20261221-200158.html",
+    "timestamp": "20261221-200158",
+    "full_timestamp": "2026-12-21T20:01:58-08:00",
+    "summary": "Apple's regulatory and hardware trajectory suggests a forced shift toward exclusive on-device quantized AI for consumer Macs, ending remote inference.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple 2026 Macs local LLM ban cloud downloads privacy",
+    "source_count": 11,
+    "tags": "macOS 17.5, local LLMs, privacy compliance, Apple hardware",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
