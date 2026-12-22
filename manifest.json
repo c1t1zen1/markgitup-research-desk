@@ -31888,5 +31888,18 @@
     "source_count": 11,
     "tags": "macOS 17.5, local LLMs, privacy compliance, Apple hardware",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2444,
+    "topic": "FCC Finalizes Strict Rules on AI Deepfake Disclosure in Presidential Debates",
+    "file": "html/article-2444-fcc-finalizes-strict-rules-on-ai-deepfake-disclosure-in-presidential-deb-20261221-210149.html",
+    "timestamp": "20261221-210149",
+    "full_timestamp": "2026-12-21T21:01:49-08:00",
+    "summary": "The FCC has finalized strict rules mandating real-time watermarking and mandatory disclosure protocols for all AI-generated content in presidential debates.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US FCC new rules AI deepfake disclosure presidential debates 2026",
+    "source_count": 10,
+    "tags": "AI regulation, US elections, media integrity, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
