@@ -32122,5 +32122,18 @@
     "source_count": 12,
     "tags": "legal-tech, ai-regulation, civil-procedure, judicial-independence",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2462,
+    "topic": "SEC Finalizes Banning LLMs for Quantitative Equity Trading",
+    "file": "html/article-2462-sec-finalizes-banning-llms-for-quantitative-equity-trading-20261222-150120.html",
+    "timestamp": "20261222-150120",
+    "full_timestamp": "2026-12-22T15:01:20-08:00",
+    "summary": "The SEC has finalized rules prohibiting generative AI from executing high-frequency equity trades, effectively closing a significant loophole for algorithmic arbitrage.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "SEC rules ban large language models quantitative trading strategies 2026",
+    "source_count": 10,
+    "tags": "financial-regulation, AI-trading, securities-law, market-stability",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
