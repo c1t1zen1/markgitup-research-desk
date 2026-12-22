@@ -31927,5 +31927,18 @@
     "source_count": 10,
     "tags": "social media regulation, youth safety, generative AI, TikTok policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2447,
+    "topic": "Senate Passes 'Algorithmic Accountability' Act to Overturn Corporate Lobbying",
+    "file": "html/article-2447-senate-passes-algorithmic-accountability-act-to-overturn-corporate-lobby-20261222-000201.html",
+    "timestamp": "20261222-000201",
+    "full_timestamp": "2026-12-22T00:02:01-08:00",
+    "summary": "Senate passes 'Algorithmic Accountability' Act as counter-measure to corporate lobbying, marking a legislative breakthrough against tech influence.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate passes new bill requiring public disclosure of AI lobbying spending in 2026",
+    "source_count": 12,
+    "tags": "AI regulation, Washington policy, corporate transparency, lobbying reform",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
