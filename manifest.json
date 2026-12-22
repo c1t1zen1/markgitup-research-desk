@@ -31836,5 +31836,18 @@
     "source_count": 10,
     "tags": "quantum finance, synthetic collusion, financial crime, regulatory tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2440,
+    "topic": "Global Markets Shift to 'Explainable AI' Mandates for Black Box Trading Algorithms",
+    "file": "html/article-2440-global-markets-shift-to-explainable-ai-mandates-for-black-box-trading-al-20261221-170149.html",
+    "timestamp": "20261221-170149",
+    "full_timestamp": "2026-12-21T17:01:49-08:00",
+    "summary": "A new 2026 mandate requires major financial institutions to implement 'explainable AI' logic for all high-frequency trading models, shifting global markets away from opaque black box algorithms.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "regulatory requirements explainable AI trading algorithms 2026",
+    "source_count": 12,
+    "tags": "fintech regulation, algorithmic trading, black box AI, compliance mandates",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
