@@ -31823,5 +31823,18 @@
     "source_count": 10,
     "tags": "US Intelligence, AI Surveillance, Deepfake Countermeasures, Cognitive Computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2439,
+    "topic": "Central Banks Deploy Quantum-AI Hybrids to Detect Synthetic Collusion",
+    "file": "html/article-2439-central-banks-deploy-quantum-ai-hybrids-to-detect-synthetic-collusion-20261221-160245.html",
+    "timestamp": "20261221-160245",
+    "full_timestamp": "2026-12-21T16:02:45-08:00",
+    "summary": "Central banks are deploying quantum-AI hybrids to detect synthetic collusion, yet current search evidence reveals no direct links between these technologies and banking fraud detection.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks quantum AI synthetic collusion detection 2026",
+    "source_count": 10,
+    "tags": "quantum finance, synthetic collusion, financial crime, regulatory tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
