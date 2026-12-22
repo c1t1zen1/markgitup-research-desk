@@ -31979,5 +31979,18 @@
     "source_count": 11,
     "tags": "Apple Silicon, Offline AI, Privacy Regulations, Hardware Innovation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2451,
+    "topic": "Regulators Crack Down on AI 'Deepfake' Influencers in Fashion",
+    "file": "html/article-2451-regulators-crack-down-on-ai-deepfake-influencers-in-fashion-20261222-040159.html",
+    "timestamp": "20261222-040159",
+    "full_timestamp": "2026-12-22T04:01:59-08:00",
+    "summary": "Regulators are shifting focus from social media bans to legal liability for AI-generated human avatars in fashion marketing campaigns.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "2026 FTC enforcement action against synthetic fashion influencers",
+    "source_count": 12,
+    "tags": "Regulatory Action, Synthetic Media, Fashion Tech, Deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
