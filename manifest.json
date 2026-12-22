@@ -31914,5 +31914,18 @@
     "source_count": 10,
     "tags": "streaming media, AI regulation, entertainment law, voice synthesis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2446,
+    "topic": "TikTok Bans AI-Generated Dance Challenges for Under-18s",
+    "file": "html/article-2446-tiktok-bans-ai-generated-dance-challenges-for-under-18s-20261221-230150.html",
+    "timestamp": "20261221-230150",
+    "full_timestamp": "2026-12-21T23:01:50-08:00",
+    "summary": "TikTok has introduced proactive bans on AI-generated dance challenges for under-18s, marking a shift from passive moderation to youth-focused algorithmic restrictions.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok policy ban AI generated dance challenges minors 2026",
+    "source_count": 10,
+    "tags": "social media regulation, youth safety, generative AI, TikTok policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
