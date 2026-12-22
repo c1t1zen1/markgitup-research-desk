@@ -32044,5 +32044,18 @@
     "source_count": 10,
     "tags": "fintech regulation, AI fraud, EU banking, synthetic identity",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2456,
+    "topic": "BlackRock Bans Large Language Models for Core Trading Strategies",
+    "file": "html/article-2456-blackrock-bans-large-language-models-for-core-trading-strategies-20261222-090107.html",
+    "timestamp": "20261222-090107",
+    "full_timestamp": "2026-12-22T09:01:07-08:00",
+    "summary": "BlackRock has halted large language model usage in core trading strategies to mitigate regulatory risks and prevent model hallucination errors.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock AI trading strategy ban 2026 large language models",
+    "source_count": 12,
+    "tags": "quantum finance, algorithmic trading, black rock, ai regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
