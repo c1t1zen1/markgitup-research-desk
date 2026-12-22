@@ -31849,5 +31849,18 @@
     "source_count": 12,
     "tags": "fintech regulation, algorithmic trading, black box AI, compliance mandates",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2441,
+    "topic": "Major Streaming Platforms Ban AI Voiceovers in Original Commercials",
+    "file": "html/article-2441-major-streaming-platforms-ban-ai-voiceovers-in-original-commercials-20261221-180155.html",
+    "timestamp": "20261221-180155",
+    "full_timestamp": "2026-12-21T18:01:55-08:00",
+    "summary": "Major streaming platforms are now banning AI voiceovers in original commercials, shifting focus from lip-sync verification to synthetic audio restrictions for brand advertising.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "streaming platforms ban AI voiceovers original commercials 2026",
+    "source_count": 10,
+    "tags": "AI regulation, streaming ads, voice synthesis, media compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
