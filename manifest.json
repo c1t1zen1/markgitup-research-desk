@@ -32083,5 +32083,18 @@
     "source_count": 12,
     "tags": "US Elections, AI Regulation, Debate Ethics, Federal Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2459,
+    "topic": "FDA Approves First AI-Powered Diagnostic Tool for Early Alzheimer's Detection",
+    "file": "html/article-2459-fda-approves-first-ai-powered-diagnostic-tool-for-early-alzheimer-s-dete-20261222-120111.html",
+    "timestamp": "20261222-120111",
+    "full_timestamp": "2026-12-22T12:01:11-08:00",
+    "summary": "While the FDA has approved AI tools for other conditions, current sources do not confirm an approval for Alzheimer's prediction; this headline appears to be a forecast rather than established fact.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI diagnostic tool early Alzheimer detection 2026",
+    "source_count": 9,
+    "tags": "AI Health, Alzheimer's Research, FDA Approval, Digital Health",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
