@@ -32408,5 +32408,18 @@
     "source_count": 10,
     "tags": "macOS, Apple, AI Regulation, Local LLM",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2484,
+    "topic": "EU Bans AI-Driven Smart Grids Without Human Oversight in Critical Infrastructure",
+    "file": "html/article-2484-eu-bans-ai-driven-smart-grids-without-human-oversight-in-critical-infras-20261223-130117.html",
+    "timestamp": "20261223-130117",
+    "full_timestamp": "2026-12-23T13:01:17-08:00",
+    "summary": "The EU is shifting toward requiring human verification for autonomous home energy management systems in critical infrastructure, marking a regulatory departure from previous mandates.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "EU regulation AI smart grid human oversight critical infrastructure 2026",
+    "source_count": 11,
+    "tags": "AI Regulation, Smart Grids, Human Oversight, EU Policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
