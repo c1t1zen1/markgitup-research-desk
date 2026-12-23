@@ -32343,5 +32343,18 @@
     "source_count": 10,
     "tags": "entertainment law, deepfakes, actor rights, streaming platforms",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2479,
+    "topic": "Global Tech Alliance Mandates Real-Time AI Watermarking for All Video Outputs",
+    "file": "html/article-2479-global-tech-alliance-mandates-real-time-ai-watermarking-for-all-video-ou-20261223-080111.html",
+    "timestamp": "20261223-080111",
+    "full_timestamp": "2026-12-23T08:01:11-08:00",
+    "summary": "No current evidence supports a Global Tech Alliance mandating real-time AI watermarking; provided sources are unrelated to the topic.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Global Tech Alliance real-time AI watermarking video mandates 2026",
+    "source_count": 11,
+    "tags": "AI regulation, deepfake detection, video standards, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
