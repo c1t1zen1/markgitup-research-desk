@@ -32382,5 +32382,18 @@
     "source_count": 12,
     "tags": "elections, AI regulation, campaign strategy, 2026",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2482,
+    "topic": "Senate Passes Bill Banning AI Drafted Legislative Text",
+    "file": "html/article-2482-senate-passes-bill-banning-ai-drafted-legislative-text-20261223-110108.html",
+    "timestamp": "20261223-110108",
+    "full_timestamp": "2026-12-23T11:01:08-08:00",
+    "summary": "Senate passes historic bill explicitly banning legislators from using generative AI to draft final legislative text, marking a major shift toward human-only lawmaking processes.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "US Senate bill banning AI drafted legislation text 2026",
+    "source_count": 12,
+    "tags": "AI regulation, US politics, legislative ethics, federal policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
