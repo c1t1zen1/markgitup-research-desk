@@ -32148,5 +32148,18 @@
     "source_count": 10,
     "tags": "regulatory tech, central banking, algorithmic trading, financial stability",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2464,
+    "topic": "Apple Bans Local LLMs on Macs Without Neural Engine Support",
+    "file": "html/article-2464-apple-bans-local-llms-on-macs-without-neural-engine-support-20261222-170108.html",
+    "timestamp": "20261222-170108",
+    "full_timestamp": "2026-12-22T17:01:08-08:00",
+    "summary": "Apple's new offloading rule prohibits running non-optimized local models on Macs lacking Neural Engine support to ensure compliance.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple bans local AI models on macOS without dedicated hardware 2026 latest",
+    "source_count": 11,
+    "tags": "macOS, local AI, Apple policy, neural engine",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
