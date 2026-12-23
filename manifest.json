@@ -32330,5 +32330,18 @@
     "source_count": 10,
     "tags": "entertainment regulation, live streaming, regional tech policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2478,
+    "topic": "Netflix Unveils 'DeepAct' Protocol Mandating Actor Consent for AI Duplicates",
+    "file": "html/article-2478-netflix-unveils-deepact-protocol-mandating-actor-consent-for-ai-duplicat-20261223-070111.html",
+    "timestamp": "20261223-070111",
+    "full_timestamp": "2026-12-23T07:01:11-08:00",
+    "summary": "Netflix introduces DeepAct protocol requiring explicit opt-in consent for actors whose likenesses are synthesized into new narrative content.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix DeepAct protocol actor consent AI duplicate mandates 2026",
+    "source_count": 10,
+    "tags": "entertainment law, deepfakes, actor rights, streaming platforms",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
