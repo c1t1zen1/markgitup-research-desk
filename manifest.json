@@ -32161,5 +32161,18 @@
     "source_count": 11,
     "tags": "macOS, local AI, Apple policy, neural engine",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2465,
+    "topic": "Nvidia Launches 'Neural Fabric' Chip for Real-Time 8K Video Synthesis",
+    "file": "html/article-2465-nvidia-launches-neural-fabric-chip-for-real-time-8k-video-synthesis-20261222-180109.html",
+    "timestamp": "20261222-180109",
+    "full_timestamp": "2026-12-22T18:01:09-08:00",
+    "summary": "Nvidia's GPU leadership positions it for real-time AI video synthesis, though specific 'Neural Fabric' hardware details remain unverified in provided sources.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Nvidia Neural Fabric chip 8K video generation 2026",
+    "source_count": 10,
+    "tags": "AI Video Generation, Hardware Innovation, Real-Time Rendering, Tech Launch",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
