@@ -32291,5 +32291,18 @@
     "source_count": 10,
     "tags": "EU Legislation, Synthetic Media, Digital Rights, AI Verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2475,
+    "topic": "Regulators Crack Down on High-Frequency AI Arbitrage in Crypto Markets",
+    "file": "html/article-2475-regulators-crack-down-on-high-frequency-ai-arbitrage-in-crypto-markets-20261223-040104.html",
+    "timestamp": "20261223-040104",
+    "full_timestamp": "2026-12-23T04:01:04-08:00",
+    "summary": "Regulators are increasingly targeting AI arbitrage in crypto markets, focusing on microsecond latency exploits within decentralized finance protocols rather than broad quant trading bans.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC new rules banning LLM-driven high-frequency crypto arbitrage 2026",
+    "source_count": 12,
+    "tags": "Crypto regulation, High-frequency trading, AI ethics, Financial markets",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
