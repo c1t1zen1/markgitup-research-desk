@@ -32395,5 +32395,18 @@
     "source_count": 12,
     "tags": "AI regulation, US politics, legislative ethics, federal policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2483,
+    "topic": "Apple Enforces Local LLM Ban on New MacBook Pro M5",
+    "file": "html/article-2483-apple-enforces-local-llm-ban-on-new-macbook-pro-m5-20261223-120105.html",
+    "timestamp": "20261223-120105",
+    "full_timestamp": "2026-12-23T12:01:05-08:00",
+    "summary": "Apple enforces local LLM ban on new MacBook Pro M5 following Neural Engine 3 launch, mandating cloud inference for large language models.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple MacBook Pro M5 local LLM restrictions 2026",
+    "source_count": 10,
+    "tags": "macOS, Apple, AI Regulation, Local LLM",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
