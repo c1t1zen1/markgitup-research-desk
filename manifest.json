@@ -32317,5 +32317,18 @@
     "source_count": 10,
     "tags": "Social Media, AI Regulation, Influencer Economy, Meta",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2477,
+    "topic": "Bollywood Studios Mandate Real-Time AI Assistants for Every Live Broadcast",
+    "file": "html/article-2477-bollywood-studios-mandate-real-time-ai-assistants-for-every-live-broadca-20261223-060110.html",
+    "timestamp": "20261223-060110",
+    "full_timestamp": "2026-12-23T06:01:10-08:00",
+    "summary": "Bollywood studios mandate real-time AI assistants for live broadcasts, marking a distinct regional shift from Hollywood's static credit mandates.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Bollywood mandates AI assistants live broadcasts 2026",
+    "source_count": 10,
+    "tags": "entertainment regulation, live streaming, regional tech policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
