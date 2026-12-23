@@ -32213,5 +32213,18 @@
     "source_count": 12,
     "tags": "federal reserve, credit scoring, AI regulation, human verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2469,
+    "topic": "NSA Unveils Quantum-Resistant AI Encryption for Classified Data Streams",
+    "file": "html/article-2469-nsa-unveils-quantum-resistant-ai-encryption-for-classified-data-streams-20261222-220110.html",
+    "timestamp": "20261222-220110",
+    "full_timestamp": "2026-12-22T22:01:10-08:00",
+    "summary": "The NSA leads U.S. cryptology efforts to transition from classical to post-quantum cryptography, establishing proactive defenses for classified data streams against future decryption threats.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NSA quantum resistant AI encryption classified data streams 2026",
+    "source_count": 10,
+    "tags": "National Security, Cryptography, AI Defense, Intelligence",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
