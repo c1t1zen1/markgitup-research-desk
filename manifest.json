@@ -32265,5 +32265,18 @@
     "source_count": 11,
     "tags": "labor rights, AI ethics, corporate policy, workforce disruption",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2473,
+    "topic": "Global Election Commission Bans AI Summaries in Debate Rebuttals",
+    "file": "html/article-2473-global-election-commission-bans-ai-summaries-in-debate-rebuttals-20261223-020107.html",
+    "timestamp": "20261223-020107",
+    "full_timestamp": "2026-12-23T02:01:07-08:00",
+    "summary": "A global election commission has imposed a procedural restriction banning AI-generated summaries of opponent arguments during live debate rebuttals to preserve human discourse integrity.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "2026 election commission ban AI generated debate summaries rebuttals",
+    "source_count": 10,
+    "tags": "election integrity, AI regulation, debate ethics, misinformation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
