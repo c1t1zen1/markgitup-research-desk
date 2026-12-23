@@ -32421,5 +32421,18 @@
     "source_count": 11,
     "tags": "AI Regulation, Smart Grids, Human Oversight, EU Policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2485,
+    "topic": "Global Banks Mandate 'Human-in-the-Loop' for AI Crypto Arbitrage",
+    "file": "html/article-2485-global-banks-mandate-human-in-the-loop-for-ai-crypto-arbitrage-20261223-140118.html",
+    "timestamp": "20261223-140118",
+    "full_timestamp": "2026-12-23T14:01:18-08:00",
+    "summary": "Global central banks are shifting regulatory focus toward requiring human oversight in crypto arbitrage, contrasting with SEC concerns over unfair advantage.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "central banks ban algorithmic trading without human approval 2026",
+    "source_count": 12,
+    "tags": "regulatory compliance, crypto trading, fintech, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
