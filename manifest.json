@@ -32174,5 +32174,18 @@
     "source_count": 10,
     "tags": "AI Video Generation, Hardware Innovation, Real-Time Rendering, Tech Launch",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2466,
+    "topic": "Central Banks Mandate Real-Time AI Audits for Cross-Border Settlements",
+    "file": "html/article-2466-central-banks-mandate-real-time-ai-audits-for-cross-border-settlements-20261222-190104.html",
+    "timestamp": "20261222-190104",
+    "full_timestamp": "2026-12-22T19:01:04-08:00",
+    "summary": "Central banks are mandating real-time AI audits for cross-border settlements to mitigate 2026 liquidity risks.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "central banks mandate real-time AI audits cross-border settlements 2026",
+    "source_count": 10,
+    "tags": "financial regulation, AI auditing, cross-border payments, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
