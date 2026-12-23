@@ -32356,5 +32356,18 @@
     "source_count": 11,
     "tags": "AI regulation, deepfake detection, video standards, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2480,
+    "topic": "Global Health Org Bans AI Diagnosis Without Physician Override",
+    "file": "html/article-2480-global-health-org-bans-ai-diagnosis-without-physician-override-20261223-090109.html",
+    "timestamp": "20261223-090109",
+    "full_timestamp": "2026-12-23T09:01:09-08:00",
+    "summary": "Global health organizations are tightening regulations on AI diagnosis, enforcing mandatory human oversight to prevent autonomous clinical errors.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "WHO mandates AI diagnosis requires human physician override 2026",
+    "source_count": 12,
+    "tags": "Healthcare AI, Medical Ethics, Regulatory Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
