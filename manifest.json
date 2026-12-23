@@ -32239,5 +32239,18 @@
     "source_count": 10,
     "tags": "Apple, Hardware, AI Regulation, MacOS",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2471,
+    "topic": "Tech Giants Shift to Cloud-First LLMs as Local Inference Fades",
+    "file": "html/article-2471-tech-giants-shift-to-cloud-first-llms-as-local-inference-fades-20261223-000202.html",
+    "timestamp": "20261223-000202",
+    "full_timestamp": "2026-12-23T00:02:02-08:00",
+    "summary": "Major corporations are abandoning on-device LLM inference for centralized cloud processing due to hardware constraints and security policies.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Enterprise shift to cloud LLMs replacing local inference 2026",
+    "source_count": 12,
+    "tags": "LLM infrastructure, enterprise AI, cloud computing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
