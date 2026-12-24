@@ -32668,5 +32668,18 @@
     "source_count": 12,
     "tags": "US Intelligence, Surveillance Policy, Human Oversight, AI Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2504,
+    "topic": "Global Markets Shift to AI-Verified Analyst Reports Amid Regulatory Crackdown",
+    "file": "html/article-2504-global-markets-shift-to-ai-verified-analyst-reports-amid-regulatory-crac-20261224-090108.html",
+    "timestamp": "20261224-090108",
+    "full_timestamp": "2026-12-24T09:01:08-08:00",
+    "summary": "Regulatory mandates now require certified AI systems to verify institutional trading decisions and analyst reports, aiming to eliminate hallucinations and ensure data integrity in global financial markets.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "AI-verified financial analyst reports global market regulation 2026",
+    "source_count": 12,
+    "tags": "financial regulation, AI verification, stock analysis, market transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
