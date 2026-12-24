@@ -32681,5 +32681,18 @@
     "source_count": 12,
     "tags": "financial regulation, AI verification, stock analysis, market transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2505,
+    "topic": "Quantum-Resistant Encryption Mandates for Edge AI Agents",
+    "file": "html/article-2505-quantum-resistant-encryption-mandates-for-edge-ai-agents-20261224-100157.html",
+    "timestamp": "20261224-100157",
+    "full_timestamp": "2026-12-24T10:01:57-08:00",
+    "summary": "Edge AI agents face mandatory quantum-resistant encryption mandates by 2027 to protect data in vulnerable environments, shifting focus from local model bans to cryptographic standards.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "quantum secure encryption requirements edge autonomous agents 2026",
+    "source_count": 10,
+    "tags": "Quantum Security, Edge Computing, AI Agents, Cryptography",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
