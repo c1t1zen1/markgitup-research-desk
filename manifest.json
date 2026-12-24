@@ -32564,5 +32564,18 @@
     "source_count": 10,
     "tags": "US Elections, AI Fact-Checking, Regulatory Policy, Political Campaigns",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2496,
+    "topic": "Global Chipmakers Enforce Strict Local AI Limits on New Smartphones",
+    "file": "html/article-2496-global-chipmakers-enforce-strict-local-ai-limits-on-new-smartphones-20261224-010117.html",
+    "timestamp": "20261224-010117",
+    "full_timestamp": "2026-12-24T01:01:17-08:00",
+    "summary": "Global chipmakers are imposing strict local AI limits on new smartphones to ensure compliance with emerging privacy laws, though current evidence focuses on shipping and industrial definitions of 'worldwide' rather than semiconductor regulations.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "worldwide chip manufacturers banning local LLMs smartphones 2026",
+    "source_count": 12,
+    "tags": "semiconductor industry, consumer electronics, AI regulation, hardware restrictions",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
