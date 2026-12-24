@@ -32720,5 +32720,18 @@
     "source_count": 11,
     "tags": "Crypto Trading, Regulatory Tech, AI Latency, Hedge Funds",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2508,
+    "topic": "SEC Finalizes New Rules Requiring Real-Time Audit Trails for Generative AI Financial Reports",
+    "file": "html/article-2508-sec-finalizes-new-rules-requiring-real-time-audit-trails-for-generative-20261224-140105.html",
+    "timestamp": "20261224-140105",
+    "full_timestamp": "2026-12-24T14:01:05-08:00",
+    "summary": "The SEC mandates immutable audit trails for AI financial reports, prioritizing forensic traceability over model explainability to ensure regulatory compliance.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC finalizes real-time audit trails generative AI financial reporting 2026",
+    "source_count": 10,
+    "tags": "Regulatory Compliance, Financial Reporting, Generative AI, Audit Trails",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
