@@ -32512,5 +32512,18 @@
     "source_count": 10,
     "tags": "FinTech, Regulatory Compliance, Credit Scoring, Explainable AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2492,
+    "topic": "Global Chipmakers Mandate 'On-Device' AI for Consumer Electronics by 2027",
+    "file": "html/article-2492-global-chipmakers-mandate-on-device-ai-for-consumer-electronics-by-2027-20261223-210121.html",
+    "timestamp": "20261223-210121",
+    "full_timestamp": "2026-12-23T21:01:21-08:00",
+    "summary": "Global chipmakers are enforcing on-device AI mandates for consumer electronics by 2027 to reduce latency and cloud dependency.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "semiconductor industry on-device AI mandate 2026 consumer electronics",
+    "source_count": 12,
+    "tags": "semiconductors, on-device AI, privacy regulation, IoT",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
