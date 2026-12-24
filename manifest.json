@@ -32655,5 +32655,18 @@
     "source_count": 10,
     "tags": "Deepfakes, Banking Security, Synthetic Media, Identity Verification",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2503,
+    "topic": "US Intelligence Shifts to 'Human-in-the-Loop' for All Surveillance AI",
+    "file": "html/article-2503-us-intelligence-shifts-to-human-in-the-loop-for-all-surveillance-ai-20261224-080122.html",
+    "timestamp": "20261224-080122",
+    "full_timestamp": "2026-12-24T08:01:22-08:00",
+    "summary": "The U.S. Intelligence Community is shifting toward a 'human-in-the-loop' model for all surveillance AI, requiring real-time human verification of every algorithmic decision rather than relying solely on automated systems.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NSA mandates human oversight for all autonomous surveillance algorithms 2026",
+    "source_count": 12,
+    "tags": "US Intelligence, Surveillance Policy, Human Oversight, AI Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
