@@ -32590,5 +32590,18 @@
     "source_count": 12,
     "tags": "Quantized LLMs, Linux Enterprise, Mac Restrictions, Open Source AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2498,
+    "topic": "Tech Giants Ban Local AI Avatars in New Enterprise Chips",
+    "file": "html/article-2498-tech-giants-ban-local-ai-avatars-in-new-enterprise-chips-20261224-030111.html",
+    "timestamp": "20261224-030111",
+    "full_timestamp": "2026-12-24T03:01:11-08:00",
+    "summary": "Major hardware manufacturers are reportedly restricting the use of locally running generative video models for virtual presentations on their latest enterprise silicon.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "tech giants ban local AI video avatars new enterprise chips 2026",
+    "source_count": 10,
+    "tags": "AI regulation, enterprise tech, virtual presenters, chip bans",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
