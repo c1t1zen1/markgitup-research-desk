@@ -32707,5 +32707,18 @@
     "source_count": 12,
     "tags": "AI regulation, mental health, ethics, diagnostics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2507,
+    "topic": "Global Hedge Funds Face New AI Latency Bans in Crypto Trading",
+    "file": "html/article-2507-global-hedge-funds-face-new-ai-latency-bans-in-crypto-trading-20261224-120109.html",
+    "timestamp": "20261224-120109",
+    "full_timestamp": "2026-12-24T12:01:09-08:00",
+    "summary": "Global hedge funds face new AI latency bans forcing firms to abandon high-frequency local inference for compliance with global network standards.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "hedge funds AI crypto trading bot latency bans 2026",
+    "source_count": 11,
+    "tags": "Crypto Trading, Regulatory Tech, AI Latency, Hedge Funds",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
