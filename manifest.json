@@ -32460,5 +32460,18 @@
     "source_count": 10,
     "tags": "Legal AI, Judicial Reform, Human Oversight, UK Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2488,
+    "topic": "Central Banks Global Ban AI-Driven Market Manipulation in Crypto",
+    "file": "html/article-2488-central-banks-global-ban-ai-driven-market-manipulation-in-crypto-20261223-170111.html",
+    "timestamp": "20261223-170111",
+    "full_timestamp": "2026-12-23T17:01:11-08:00",
+    "summary": "Global leaders at the 2026 G20 Miami summit are expected to unveil a coordinated ban on AI-driven market manipulation in crypto exchanges.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "G20 2026 central banks ban AI trading algorithms crypto markets",
+    "source_count": 12,
+    "tags": "cryptocurrency regulation, AI trading bans, financial security, central banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
