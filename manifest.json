@@ -32538,5 +32538,18 @@
     "source_count": 10,
     "tags": "fintech regulation, cross-border banking, AI governance, human oversight",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2494,
+    "topic": "UN Passes Historic Treaty Banning Deepfake Elections Post-2028",
+    "file": "html/article-2494-un-passes-historic-treaty-banning-deepfake-elections-post-2028-20261223-230104.html",
+    "timestamp": "20261223-230104",
+    "full_timestamp": "2026-12-23T23:01:04-08:00",
+    "summary": "No evidence supports a UN treaty banning deepfake elections post-2028; current sources only confirm general UN functions and AI discussions.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN treaty banning deepfake elections 2026 verification process",
+    "source_count": 10,
+    "tags": "electoral security, synthetic media, international law, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
