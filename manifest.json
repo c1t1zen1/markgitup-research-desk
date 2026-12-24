@@ -32694,5 +32694,18 @@
     "source_count": 10,
     "tags": "Quantum Security, Edge Computing, AI Agents, Cryptography",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2506,
+    "topic": "Global Health Orgs Mandate 'Human-in-the-Loop' for Critical AI Diagnostics",
+    "file": "html/article-2506-global-health-orgs-mandate-human-in-the-loop-for-critical-ai-diagnostics-20261224-110114.html",
+    "timestamp": "20261224-110114",
+    "full_timestamp": "2026-12-24T11:01:14-08:00",
+    "summary": "Following the 2024 UN Deepfake Treaty and 2025 privacy bans, global regulators are enforcing mandatory human verification for high-stakes AI therapeutic interventions to prevent algorithmic harm.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "WHO mandates human oversight for AI mental health diagnostics 2026",
+    "source_count": 12,
+    "tags": "AI regulation, mental health, ethics, diagnostics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
