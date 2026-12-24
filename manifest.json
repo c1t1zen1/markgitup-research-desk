@@ -32629,5 +32629,18 @@
     "source_count": 12,
     "tags": "macOS 17, local AI, enterprise security, privacy standards",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2501,
+    "topic": "Hedge Funds Adopt 'Human-in-the-Loop' for High-Frequency Trading Algorithms",
+    "file": "html/article-2501-hedge-funds-adopt-human-in-the-loop-for-high-frequency-trading-algorithm-20261224-060105.html",
+    "timestamp": "20261224-060105",
+    "full_timestamp": "2026-12-24T06:01:05-08:00",
+    "summary": "Following regulatory pressure on algorithmic manipulation, major asset managers are legally required to insert human verification before executing ultra-low-latency trades.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "Hedge funds mandate human oversight high frequency trading algorithms 2026",
+    "source_count": 10,
+    "tags": "Fintech, AI Regulation, High-Frequency Trading, Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
