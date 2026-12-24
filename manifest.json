@@ -32733,5 +32733,18 @@
     "source_count": 10,
     "tags": "Regulatory Compliance, Financial Reporting, Generative AI, Audit Trails",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2509,
+    "topic": "Global Chipmakers Mandate 'On-Device' AI for Consumer Electronics by 2027",
+    "file": "html/article-2509-global-chipmakers-mandate-on-device-ai-for-consumer-electronics-by-2027-20261224-150159.html",
+    "timestamp": "20261224-150159",
+    "full_timestamp": "2026-12-24T15:01:59-08:00",
+    "summary": "Global chipmakers are enforcing strict 'on-device' AI mandates for consumer electronics by 2027, reshaping hardware and privacy standards.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "new smartphone on-device AI mandates 2026 regulations",
+    "source_count": 12,
+    "tags": "smartphone regulation, on-device AI, consumer electronics, 2026 tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
