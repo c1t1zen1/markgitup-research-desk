@@ -32499,5 +32499,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, AI Regulation, Privacy, Mac OS 16",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2491,
+    "topic": "Global Banks Require 'Explainable AI' Certificates for Loan Approvals",
+    "file": "html/article-2491-global-banks-require-explainable-ai-certificates-for-loan-approvals-20261223-200125.html",
+    "timestamp": "20261223-200125",
+    "full_timestamp": "2026-12-23T20:01:25-08:00",
+    "summary": "Banks are shifting from generic audit trails to mandatory 'Explainable AI' certificates for loan approvals, ensuring regulators can verify the reasoning behind automated credit decisions.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "global banks require explainable ai certificates loan approvals 2026",
+    "source_count": 10,
+    "tags": "FinTech, Regulatory Compliance, Credit Scoring, Explainable AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
