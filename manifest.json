@@ -32486,5 +32486,18 @@
     "source_count": 10,
     "tags": "AI hardware, privacy laws, chip design, enterprise software",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2490,
+    "topic": "Apple M5 Chip Bans Local AI Models for Privacy Compliance",
+    "file": "html/article-2490-apple-m5-chip-bans-local-ai-models-for-privacy-compliance-20261223-190143.html",
+    "timestamp": "20261223-190143",
+    "full_timestamp": "2026-12-23T19:01:43-08:00",
+    "summary": "Apple M5 chip enforces hardware-level restrictions on local AI model execution following MacOS 16's cloud-AI shift, prioritizing privacy compliance over on-device inference.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M5 chip bans local LLMs 2026 privacy mandate",
+    "source_count": 10,
+    "tags": "Apple Silicon, AI Regulation, Privacy, Mac OS 16",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
