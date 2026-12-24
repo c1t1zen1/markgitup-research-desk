@@ -32551,5 +32551,18 @@
     "source_count": 10,
     "tags": "electoral security, synthetic media, international law, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2495,
+    "topic": "Federal Election Commission Mandates Real-Time AI Fact-Checking for All Debates",
+    "file": "html/article-2495-federal-election-commission-mandates-real-time-ai-fact-checking-for-all-20261224-000144.html",
+    "timestamp": "20261224-000144",
+    "full_timestamp": "2026-12-24T00:01:44-08:00",
+    "summary": "Federal Election Commission mandates real-time AI fact-checking for all campaign speeches and debates starting immediately, shifting from voluntary to enforced verification protocols.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US FEC mandates real-time AI fact-checking during 2026 presidential debates",
+    "source_count": 10,
+    "tags": "US Elections, AI Fact-Checking, Regulatory Policy, Political Campaigns",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
