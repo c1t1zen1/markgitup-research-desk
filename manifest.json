@@ -32577,5 +32577,18 @@
     "source_count": 12,
     "tags": "semiconductor industry, consumer electronics, AI regulation, hardware restrictions",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2497,
+    "topic": "Quantized LLMs Rise on Linux Servers Amid Mac Restrictions",
+    "file": "html/article-2497-quantized-llms-rise-on-linux-servers-amid-mac-restrictions-20261224-020112.html",
+    "timestamp": "20261224-020112",
+    "full_timestamp": "2026-12-24T02:01:12-08:00",
+    "summary": "As Apple restricts local AI model deployment on Mac hardware, the open-source community rapidly deploys quantized large language models on Linux servers to preserve internal capabilities.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Linux enterprise AI deployment quantized models 2026 alternatives",
+    "source_count": 12,
+    "tags": "Quantized LLMs, Linux Enterprise, Mac Restrictions, Open Source AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
