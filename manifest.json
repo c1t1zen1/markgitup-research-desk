@@ -32603,5 +32603,18 @@
     "source_count": 10,
     "tags": "AI regulation, enterprise tech, virtual presenters, chip bans",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2499,
+    "topic": "Regulators Crack Down on Algorithmic Feed Manipulation in TikTok",
+    "file": "html/article-2499-regulators-crack-down-on-algorithmic-feed-manipulation-in-tiktok-20261224-040112.html",
+    "timestamp": "20261224-040112",
+    "full_timestamp": "2026-12-24T04:01:12-08:00",
+    "summary": "Regulators are targeting TikTok's algorithmic feed manipulation practices that prioritize engagement over content quality, distinct from previous bans on AI-generated faces.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "EU regulators ban algorithmic feed manipulation TikTok 2026",
+    "source_count": 10,
+    "tags": "social media regulation, algorithmic bias, EU tech policy, digital governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
