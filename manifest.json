@@ -32447,5 +32447,18 @@
     "source_count": 11,
     "tags": "macos, ai regulation, apple, privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2487,
+    "topic": "UK Courts Adopt Mandatory 'Human-in-the-Loop' for All Judicial AI Drafts",
+    "file": "html/article-2487-uk-courts-adopt-mandatory-human-in-the-loop-for-all-judicial-ai-drafts-20261223-160111.html",
+    "timestamp": "20261223-160111",
+    "full_timestamp": "2026-12-23T16:01:11-08:00",
+    "summary": "UK courts have not yet adopted mandatory human oversight for AI drafts; current search evidence provides only general context about the UK legal system and government services, with no confirmation of this specific judicial mandate.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "UK Supreme Court mandates human oversight for judicial AI drafting 2026 latest",
+    "source_count": 10,
+    "tags": "Legal AI, Judicial Reform, Human Oversight, UK Law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
