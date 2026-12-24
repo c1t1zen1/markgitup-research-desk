@@ -32473,5 +32473,18 @@
     "source_count": 12,
     "tags": "cryptocurrency regulation, AI trading bans, financial security, central banking",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2489,
+    "topic": "Major Global Tech Firms Ban Local LLMs in New Chipsets",
+    "file": "html/article-2489-major-global-tech-firms-ban-local-llms-in-new-chipsets-20261223-180157.html",
+    "timestamp": "20261223-180157",
+    "full_timestamp": "2026-12-23T18:01:57-08:00",
+    "summary": "Major global tech firms are reportedly shifting toward cloud-only AI models in new chipsets following Apple's M5 strategy, prioritizing device security compliance over local LLM deployment.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "tech giants ban local LLMs new chipsets 2026 privacy",
+    "source_count": 10,
+    "tags": "AI hardware, privacy laws, chip design, enterprise software",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
