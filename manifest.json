@@ -32616,5 +32616,18 @@
     "source_count": 10,
     "tags": "social media regulation, algorithmic bias, EU tech policy, digital governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2500,
+    "topic": "MacOS 17 Introduces 'Local-First' AI Stack for Enterprise Privacy",
+    "file": "html/article-2500-macos-17-introduces-local-first-ai-stack-for-enterprise-privacy-20261224-050113.html",
+    "timestamp": "20261224-050113",
+    "full_timestamp": "2026-12-24T05:01:13-08:00",
+    "summary": "macOS 17 introduces a mandatory on-device AI stack for enterprise privacy, shifting from bans to required local processing to meet new regulatory frameworks.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "MacOS 17 local-first AI stack enterprise privacy standards 2026",
+    "source_count": 12,
+    "tags": "macOS 17, local AI, enterprise security, privacy standards",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
