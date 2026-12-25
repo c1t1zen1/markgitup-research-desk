@@ -32967,5 +32967,18 @@
     "source_count": 12,
     "tags": "government transparency, congressional procedure, election integrity, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2527,
+    "topic": "Central Banks Deploy 'Zero-Knowledge Proofs' to Instantly Verify Loan Fraud Claims",
+    "file": "html/article-2527-central-banks-deploy-zero-knowledge-proofs-to-instantly-verify-loan-frau-20261225-090108.html",
+    "timestamp": "20261225-090108",
+    "full_timestamp": "2026-12-25T09:01:08-08:00",
+    "summary": "Central banks are exploring zero-knowledge proofs to verify loan fraud without exposing sensitive customer data, though current sources focus on unrelated entities like Idaho institutions.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks zero-knowledge proof loan fraud verification 2026",
+    "source_count": 10,
+    "tags": "fintech, cybersecurity, blockchain, regulatory tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
