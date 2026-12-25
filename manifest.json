@@ -32837,5 +32837,18 @@
     "source_count": 11,
     "tags": "financial regulation, fraud prevention, AI governance, banking security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2517,
+    "topic": "Smart Home Hubs Mandate Local LLMs to Prevent Cloud Data Leaks",
+    "file": "html/article-2517-smart-home-hubs-mandate-local-llms-to-prevent-cloud-data-leaks-20261224-230103.html",
+    "timestamp": "20261224-230103",
+    "full_timestamp": "2026-12-24T23:01:03-08:00",
+    "summary": "New smart home standards mandate local LLMs to prevent cloud data leaks, shifting industry focus from connectivity to strict on-device processing security.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home hubs local LLM inference 2026 privacy regulations",
+    "source_count": 10,
+    "tags": "smart homes, edge AI, privacy, IoT security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
