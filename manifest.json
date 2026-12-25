@@ -32759,5 +32759,18 @@
     "source_count": 12,
     "tags": "AI regulation, corporate accountability, lobbying transparency, legal action",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2511,
+    "topic": "Major Streaming Services Mandate 'Human-in-the-Loop' for AI Scriptwriting",
+    "file": "html/article-2511-major-streaming-services-mandate-human-in-the-loop-for-ai-scriptwriting-20261224-170103.html",
+    "timestamp": "20261224-170103",
+    "full_timestamp": "2026-12-24T17:01:03-08:00",
+    "summary": "Global streaming platforms now legally require human editors to verify all AI-generated scripts before production, following regulatory mandates.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "streaming services mandate human oversight AI scriptwriting 2026",
+    "source_count": 10,
+    "tags": "AI regulation, entertainment industry, content creation, human oversight",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
