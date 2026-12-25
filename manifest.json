@@ -32980,5 +32980,18 @@
     "source_count": 10,
     "tags": "fintech, cybersecurity, blockchain, regulatory tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2528,
+    "topic": "NSA Unveils 'Cognitive Shield' to Detect Deepfake Disinformation Campaigns",
+    "file": "html/article-2528-nsa-unveils-cognitive-shield-to-detect-deepfake-disinformation-campaigns-20261225-100110.html",
+    "timestamp": "20261225-100110",
+    "full_timestamp": "2026-12-25T10:01:10-08:00",
+    "summary": "The NSA has launched a new AI system to detect deepfake disinformation campaigns targeting U.S. elections, marking a shift from passive monitoring to active counter-intelligence.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NSA Cognitive Shield deepfake detection disinformation campaign 2026",
+    "source_count": 10,
+    "tags": "Cybersecurity, Election Integrity, AI Defense, Deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
