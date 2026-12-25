@@ -32993,5 +32993,18 @@
     "source_count": 10,
     "tags": "Cybersecurity, Election Integrity, AI Defense, Deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2529,
+    "topic": "Global Tech Giants Mandate 'Human-in-the-Loop' for Autonomous Code Agents",
+    "file": "html/article-2529-global-tech-giants-mandate-human-in-the-loop-for-autonomous-code-agents-20261225-110113.html",
+    "timestamp": "20261225-110113",
+    "full_timestamp": "2026-12-25T11:01:13-08:00",
+    "summary": "Following the surge in autonomous AI agents for production software, major tech firms are legally mandated to implement human verification steps before deployment.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "mandatory human oversight autonomous AI coding agents 2026 regulations",
+    "source_count": 12,
+    "tags": "AI regulation, software development, autonomous agents, human oversight",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
