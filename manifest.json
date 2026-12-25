@@ -32850,5 +32850,18 @@
     "source_count": 10,
     "tags": "smart homes, edge AI, privacy, IoT security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2518,
+    "topic": "Netflix Implements Strict 'Human-in-the-Loop' for AI Dubbing Subtitles",
+    "file": "html/article-2518-netflix-implements-strict-human-in-the-loop-for-ai-dubbing-subtitles-20261225-000118.html",
+    "timestamp": "20261225-000118",
+    "full_timestamp": "2026-12-25T00:01:18-08:00",
+    "summary": "Following industry strikes, Netflix has shifted from automated AI dubbing to mandatory human oversight for all non-English content, ensuring quality and cultural accuracy.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix mandates human verification for AI dubbing subtitles 2026",
+    "source_count": 10,
+    "tags": "streaming, localisation, ai ethics, human oversight",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
