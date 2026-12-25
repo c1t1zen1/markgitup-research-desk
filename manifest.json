@@ -32915,5 +32915,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Local LLMs, Neural Mesh, macOS 16",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2523,
+    "topic": "US Election Commission Bans AI-Generated Speech in Federal Advertisements",
+    "file": "html/article-2523-us-election-commission-bans-ai-generated-speech-in-federal-advertisement-20261225-050109.html",
+    "timestamp": "20261225-050109",
+    "full_timestamp": "2026-12-25T05:01:09-08:00",
+    "summary": "The FEC has banned AI-generated speech in federal election advertisements to combat deepfake misinformation ahead of the 2026 midterms, focusing on content standards rather than broader campaign finance litigation.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US election commission ban AI generated speech federal advertisements 2026",
+    "source_count": 10,
+    "tags": "election integrity, AI regulation, political advertising, 2026 US elections",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
