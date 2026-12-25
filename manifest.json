@@ -33006,5 +33006,18 @@
     "source_count": 12,
     "tags": "AI regulation, software development, autonomous agents, human oversight",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2530,
+    "topic": "Global Film Festivals Ban AI-Assisted Script Rewrites",
+    "file": "html/article-2530-global-film-festivals-ban-ai-assisted-script-rewrites-20261225-120106.html",
+    "timestamp": "20261225-120106",
+    "full_timestamp": "2026-12-25T12:01:06-08:00",
+    "summary": "Major international festivals have moved beyond VFX mandates to legally prohibit algorithmic assistance in the foundational creative process of screenplay writing, marking a significant shift in industry standards.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "2026 Cannes Berlin Venice ban AI script editing rules",
+    "source_count": 12,
+    "tags": "AI Film Industry, Creative Rights, Scriptwriting, Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
