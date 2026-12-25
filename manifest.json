@@ -32902,5 +32902,18 @@
     "source_count": 12,
     "tags": "quantitative finance, AI governance, compliance, hedge funds",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2522,
+    "topic": "MacOS 16 Unlocks Local LLMs via New Neural Mesh Architecture",
+    "file": "html/article-2522-macos-16-unlocks-local-llms-via-new-neural-mesh-architecture-20261225-040104.html",
+    "timestamp": "20261225-040104",
+    "full_timestamp": "2026-12-25T04:01:04-08:00",
+    "summary": "macOS 27 Golden Gate introduces Apple Intelligence and new AI capabilities, though specific neural mesh architecture details for quantized LLMs remain unverified in provided sources.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "MacOS 16 local LLM inference neural mesh architecture 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, Local LLMs, Neural Mesh, macOS 16",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
