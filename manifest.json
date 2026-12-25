@@ -33032,5 +33032,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Local LLMs, Enterprise Security, Regulatory Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2532,
+    "topic": "New UN Protocol Bans AI-Generated Text in Diplomatic Summaries",
+    "file": "html/article-2532-new-un-protocol-bans-ai-generated-text-in-diplomatic-summaries-20261225-140129.html",
+    "timestamp": "20261225-140129",
+    "full_timestamp": "2026-12-25T14:01:29-08:00",
+    "summary": "No UN Protocol banning AI text in diplomatic summaries exists; sources confirm AI potential but no specific legislative ban.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "UN resolution banning AI generated text in diplomatic correspondence 2026",
+    "source_count": 8,
+    "tags": "international law, synthetic media, UN policy, diplomatic protocol",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
