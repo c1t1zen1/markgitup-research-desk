@@ -32811,5 +32811,18 @@
     "source_count": 10,
     "tags": "Hollywood strikes, VFX automation, WGA negotiations, Creative AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2515,
+    "topic": "New EU Law Requires Therapists to Verify AI Diagnoses Before Billing",
+    "file": "html/article-2515-new-eu-law-requires-therapists-to-verify-ai-diagnoses-before-billing-20261224-210106.html",
+    "timestamp": "20261224-210106",
+    "full_timestamp": "2026-12-24T21:01:06-08:00",
+    "summary": "New EU regulations now mandate that mental health therapists verify AI-generated diagnoses before reimbursement, shifting liability and oversight responsibilities to clinical practitioners.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "EU law mandates human verification for AI mental health diagnoses billing 2026 latest",
+    "source_count": 12,
+    "tags": "regulatory compliance, mental health tech, EU policy, AI diagnostics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
