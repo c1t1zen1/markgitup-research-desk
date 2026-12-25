@@ -32876,5 +32876,18 @@
     "source_count": 12,
     "tags": "central banking, regulatory tech, AI policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2520,
+    "topic": "Apple Introduces 'Air-Secure' Local LLMs via New Neural Mesh",
+    "file": "html/article-2520-apple-introduces-air-secure-local-llms-via-new-neural-mesh-20261225-020110.html",
+    "timestamp": "20261225-020110",
+    "full_timestamp": "2026-12-25T02:01:10-08:00",
+    "summary": "Apple's new 'Air-Secure' neural mesh architecture enables local LLM inference with hardware-level encryption, ensuring no data leaves the device.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple Air-Secure local LLM neural mesh 2026 Mac privacy",
+    "source_count": 10,
+    "tags": "Apple Privacy, Local AI, Neural Engine, Mac OS",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
