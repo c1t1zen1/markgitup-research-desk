@@ -32954,5 +32954,18 @@
     "source_count": 10,
     "tags": "social media, AI regulation, creator economy, voice synthesis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2526,
+    "topic": "Federal Agency Bans AI Summaries in Congressional Hearings",
+    "file": "html/article-2526-federal-agency-bans-ai-summaries-in-congressional-hearings-20261225-080106.html",
+    "timestamp": "20261225-080106",
+    "full_timestamp": "2026-12-25T08:01:06-08:00",
+    "summary": "Federal agency prohibits AI-generated summaries in congressional hearings to preserve evidentiary integrity, distinguishing this specific legislative restriction from broader speech bans.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "US Congress bans AI summaries during 2026 hearings rules",
+    "source_count": 12,
+    "tags": "government transparency, congressional procedure, election integrity, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
