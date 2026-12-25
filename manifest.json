@@ -32824,5 +32824,18 @@
     "source_count": 12,
     "tags": "regulatory compliance, mental health tech, EU policy, AI diagnostics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2516,
+    "topic": "Global Banks Shift to 'Human-in-the-Loop' for Cross-Border Fraud Detection",
+    "file": "html/article-2516-global-banks-shift-to-human-in-the-loop-for-cross-border-fraud-detection-20261224-220156.html",
+    "timestamp": "20261224-220156",
+    "full_timestamp": "2026-12-24T22:01:56-08:00",
+    "summary": "Global banks are pivoting to human-in-the-loop systems for real-time validation of cross-border fraud during high-risk transfers, prioritizing precision over automated speed.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "global banks human in the loop cross border fraud detection 2026",
+    "source_count": 11,
+    "tags": "financial regulation, fraud prevention, AI governance, banking security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
