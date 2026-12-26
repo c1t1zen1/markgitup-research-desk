@@ -33162,5 +33162,18 @@
     "source_count": 10,
     "tags": "financial regulation, cyber security, deepfakes, fintech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2542,
+    "topic": "FDA Approves First AI-Powered Psychologist for Crisis Triage",
+    "file": "html/article-2542-fda-approves-first-ai-powered-psychologist-for-crisis-triage-20261226-000135.html",
+    "timestamp": "20261226-000135",
+    "full_timestamp": "2026-12-26T00:01:35-08:00",
+    "summary": "FDA guidance on AI safety and medical devices signals potential regulatory pathways for autonomous diagnostic agents in acute mental health settings.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approval AI psychologist crisis triage mental health 2026",
+    "source_count": 11,
+    "tags": "AI regulation, mental health tech, FDA approval, clinical trials",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
