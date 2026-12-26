@@ -33058,5 +33058,18 @@
     "source_count": 10,
     "tags": "Regulatory Tech, Algorithmic Trading, Financial Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2534,
+    "topic": "BlackRock Mandates 'Human-in-the-Loop' for All AI Crypto Execution",
+    "file": "html/article-2534-blackrock-mandates-human-in-the-loop-for-all-ai-crypto-execution-20261225-160133.html",
+    "timestamp": "20261225-160133",
+    "full_timestamp": "2026-12-25T16:01:33-08:00",
+    "summary": "BlackRock extends its 'human-in-the-loop' mandate beyond alpha models to cover all institutional crypto execution, reinforcing fiduciary oversight across its global asset management division.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "BlackRock mandates human-in-the-loop validation for AI crypto trading bots 2026",
+    "source_count": 11,
+    "tags": "institutional investing, crypto regulation, AI governance, compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
