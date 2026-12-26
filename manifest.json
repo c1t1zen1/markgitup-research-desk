@@ -33279,5 +33279,18 @@
     "source_count": 10,
     "tags": "Deepfake Legislation, Synthetic Media, EU AI Act, Broadcast Regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2551,
+    "topic": "BlackRock Bans Private AI Models for Hedge Fund Alpha Generation",
+    "file": "html/article-2551-blackrock-bans-private-ai-models-for-hedge-fund-alpha-generation-20261226-090129.html",
+    "timestamp": "20261226-090129",
+    "full_timestamp": "2026-12-26T09:01:29-08:00",
+    "summary": "BlackRock extends its fiduciary oversight mandate to prohibit internal private LLMs used for generating proprietary trading signals without external human-in-the-loop validation.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock prohibits private AI models hedge fund alpha generation 2026",
+    "source_count": 10,
+    "tags": "Quantum Finance, AI Regulation, Hedge Funds, Compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
