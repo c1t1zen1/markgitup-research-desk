@@ -33227,5 +33227,18 @@
     "source_count": 10,
     "tags": "regulatory-tech, crypto-compliance, algorithmic-trading, financial-security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2547,
+    "topic": "Senate Passes Bill Restricting AI Lobbying Spend to $50M",
+    "file": "html/article-2547-senate-passes-bill-restricting-ai-lobbying-spend-to-50m-20261226-050135.html",
+    "timestamp": "20261226-050135",
+    "full_timestamp": "2026-12-26T05:01:35-08:00",
+    "summary": "Senate passes landmark bill capping AI lobbying spend at $50M, marking first major legislative attempt to restrict generative AI firms' financial influence on policy-making.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate bill restricts AI lobbying spend Washington 2026",
+    "source_count": 10,
+    "tags": "AI policy, lobbying reform, US Congress, tech regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
