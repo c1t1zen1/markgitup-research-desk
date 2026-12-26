@@ -33123,5 +33123,18 @@
     "source_count": 10,
     "tags": "Smart Home, Grid Security, Edge Computing, Energy AI",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2539,
+    "topic": "Netflix Unveils 'DeepDream' Engine for Real-Time Cinematic VFX",
+    "file": "html/article-2539-netflix-unveils-deepdream-engine-for-real-time-cinematic-vfx-20261225-210137.html",
+    "timestamp": "20261225-210137",
+    "full_timestamp": "2026-12-25T21:01:37-08:00",
+    "summary": "Netflix deploys proprietary generative AI to replace traditional compositing tools, marking a shift from post-production editing to in-camera generation.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Netflix DeepDream engine real-time cinematic VFX 2026",
+    "source_count": 10,
+    "tags": "entertainment tech, generative AI, streaming platforms",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
