@@ -33071,5 +33071,18 @@
     "source_count": 11,
     "tags": "institutional investing, crypto regulation, AI governance, compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2535,
+    "topic": "EU Courts Mandate 'Human-in-the-Loop' for All AI Jury Deliberations",
+    "file": "html/article-2535-eu-courts-mandate-human-in-the-loop-for-all-ai-jury-deliberations-20261225-170132.html",
+    "timestamp": "20261225-170132",
+    "full_timestamp": "2026-12-25T17:01:32-08:00",
+    "summary": "Following a 2024 Supreme Court ruling on algorithmic bias, European jurisdictions now legally mandate human judicial intervention during final AI jury deliberations.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "EU courts mandate human oversight AI jury deliberations 2026",
+    "source_count": 10,
+    "tags": "Legal Tech, Judicial Reform, AI Regulation, Human Oversight",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
