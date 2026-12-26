@@ -33097,5 +33097,18 @@
     "source_count": 11,
     "tags": "live sports, AI video, real-time rendering, broadcasting tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2537,
+    "topic": "Biden Admin Prohibits AI Text Summaries in Federal Briefings",
+    "file": "html/article-2537-biden-admin-prohibits-ai-text-summaries-in-federal-briefings-20261225-190319.html",
+    "timestamp": "20261225-190319",
+    "full_timestamp": "2026-12-25T19:03:19-08:00",
+    "summary": "Biden's executive order restricts generative AI text outputs in federal briefings, distinguishing this specific communication ban from broader platform bans.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "Biden administration bans AI summaries federal briefings 2026",
+    "source_count": 10,
+    "tags": "US Politics, AI Regulation, Federal Policy, Government Transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
