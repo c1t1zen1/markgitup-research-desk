@@ -33318,5 +33318,18 @@
     "source_count": 10,
     "tags": "film technology, local computing, Hollywood unions, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2554,
+    "topic": "Fed Bans 'Ghost' AI Agents from Trading Crypto Derivatives",
+    "file": "html/article-2554-fed-bans-ghost-ai-agents-from-trading-crypto-derivatives-20261226-120145.html",
+    "timestamp": "20261226-120145",
+    "full_timestamp": "2026-12-26T12:01:45-08:00",
+    "summary": "Regulators are closing loopholes by banning unverified autonomous AI agents from derivative markets, though specific U.S. bans on 'ghost' protocols remain unconfirmed in provided sources.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "SEC bans autonomous AI agents trading crypto derivatives 2026",
+    "source_count": 12,
+    "tags": "regulatory, crypto, ai agents, securities",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
