@@ -33331,5 +33331,18 @@
     "source_count": 12,
     "tags": "regulatory, crypto, ai agents, securities",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2555,
+    "topic": "NSA Deploys Quantum-Safe AI for Classified Data Sorting",
+    "file": "html/article-2555-nsa-deploys-quantum-safe-ai-for-classified-data-sorting-20261226-130125.html",
+    "timestamp": "20261226-130125",
+    "full_timestamp": "2026-12-26T13:01:25-08:00",
+    "summary": "The NSA deploys quantum-safe AI tools to sort classified data, prioritizing national security infrastructure over consumer privacy concerns.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "NSA quantum safe AI classified data sorting 2026",
+    "source_count": 10,
+    "tags": "national security, AI, quantum computing, intelligence",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
