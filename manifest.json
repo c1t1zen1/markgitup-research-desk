@@ -33175,5 +33175,18 @@
     "source_count": 11,
     "tags": "AI regulation, mental health tech, FDA approval, clinical trials",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2543,
+    "topic": "EU Bans AI-Generated Speech in All Public Elections",
+    "file": "html/article-2543-eu-bans-ai-generated-speech-in-all-public-elections-20261226-010208.html",
+    "timestamp": "20261226-010208",
+    "full_timestamp": "2026-12-26T01:02:08-08:00",
+    "summary": "The provided search evidence contains no information regarding EU bans on AI-generated speech in elections, only general descriptions of the European Union's structure and membership.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU regulation AI voice synthesis public elections 2026",
+    "source_count": 11,
+    "tags": "election integrity, synthetic media, EU regulation, disinformation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
