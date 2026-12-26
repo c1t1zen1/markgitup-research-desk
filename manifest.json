@@ -33292,5 +33292,18 @@
     "source_count": 10,
     "tags": "Quantum Finance, AI Regulation, Hedge Funds, Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2552,
+    "topic": "Apple Unveils Neural Engine for On-Demand Mac AI Model Compression",
+    "file": "html/article-2552-apple-unveils-neural-engine-for-on-demand-mac-ai-model-compression-20261226-100136.html",
+    "timestamp": "20261226-100136",
+    "full_timestamp": "2026-12-26T10:01:36-08:00",
+    "summary": "Apple's new proprietary on-demand quantization technique for Macs enables real-time dynamic model resizing during inference, distinct from generic local-first mandates.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple Neural Engine on-demand model compression 2026 Mac hardware",
+    "source_count": 11,
+    "tags": "macos ai, neural engine, edge computing, privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
