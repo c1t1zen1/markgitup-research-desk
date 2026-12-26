@@ -33266,5 +33266,18 @@
     "source_count": 12,
     "tags": "federal reserve, banking regulation, AI fraud detection, real-time monitoring",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2550,
+    "topic": "Global AI Act Requires Synthetic Media Watermarking Before Broadcast",
+    "file": "html/article-2550-global-ai-act-requires-synthetic-media-watermarking-before-broadcast-20261226-080129.html",
+    "timestamp": "20261226-080129",
+    "full_timestamp": "2026-12-26T08:01:29-08:00",
+    "summary": "The newly implemented 2026 Global AI Act mandates technical watermarks for all pre-broadcast synthetic media, shifting focus from bans to verification standards.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "2026 EU AI Act synthetic media watermarking broadcast requirements",
+    "source_count": 10,
+    "tags": "Deepfake Legislation, Synthetic Media, EU AI Act, Broadcast Regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
