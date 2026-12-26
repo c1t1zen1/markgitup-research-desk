@@ -33136,5 +33136,18 @@
     "source_count": 10,
     "tags": "entertainment tech, generative AI, streaming platforms",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2540,
+    "topic": "SEC Fines Crypto Exchange for 'Ghost' Trading Bots Violating Audit Logs",
+    "file": "html/article-2540-sec-fines-crypto-exchange-for-ghost-trading-bots-violating-audit-logs-20261225-220136.html",
+    "timestamp": "20261225-220136",
+    "full_timestamp": "2026-12-25T22:01:36-08:00",
+    "summary": "The SEC's regulatory framework targets undetectable AI agents manipulating market data, though current untrusted sources lack specific details on recent fines or 'ghost' bot enforcement actions.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC fine crypto exchange fake trading bots audit logs 2026",
+    "source_count": 10,
+    "tags": "Crypto Regulation, AI Fraud, Market Manipulation, SEC Enforcement",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
