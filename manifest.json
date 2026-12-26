@@ -33149,5 +33149,18 @@
     "source_count": 10,
     "tags": "Crypto Regulation, AI Fraud, Market Manipulation, SEC Enforcement",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2541,
+    "topic": "Global Banks Mandate Real-Time Biometric Verification for AI Video Presenters",
+    "file": "html/article-2541-global-banks-mandate-real-time-biometric-verification-for-ai-video-prese-20261225-230139.html",
+    "timestamp": "20261225-230139",
+    "full_timestamp": "2026-12-25T23:01:39-08:00",
+    "summary": "Global banks are mandating real-time biometric verification for AI video presenters to combat deepfake fraud, bypassing generic avatar regulations in customer-facing virtual banking agents.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "banks mandate biometric verification AI video presenters 2026",
+    "source_count": 10,
+    "tags": "financial regulation, cyber security, deepfakes, fintech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
