@@ -33188,5 +33188,18 @@
     "source_count": 11,
     "tags": "election integrity, synthetic media, EU regulation, disinformation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2544,
+    "topic": "Apple Enforces 'Local-First' Privacy Mandate for All Mac AI Models",
+    "file": "html/article-2544-apple-enforces-local-first-privacy-mandate-for-all-mac-ai-models-20261226-020132.html",
+    "timestamp": "20261226-020132",
+    "full_timestamp": "2026-12-26T02:01:32-08:00",
+    "summary": "Apple's new policy mandates that all consumer-facing AI models on Mac hardware operate exclusively offline, enforcing a strict local-first privacy mandate without cloud inference.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple Silicon mandates local LLMs privacy 2026 Mac OS requirements",
+    "source_count": 10,
+    "tags": "Mac OS privacy, Apple Silicon regulation, Local LLM deployment, Consumer data sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
