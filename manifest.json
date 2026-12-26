@@ -33240,5 +33240,18 @@
     "source_count": 10,
     "tags": "AI policy, lobbying reform, US Congress, tech regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2548,
+    "topic": "Netflix mandates real-time AI voice cloning consent for all dubbing",
+    "file": "html/article-2548-netflix-mandates-real-time-ai-voice-cloning-consent-for-all-dubbing-20261226-060213.html",
+    "timestamp": "20261226-060213",
+    "full_timestamp": "2026-12-26T06:02:13-08:00",
+    "summary": "Netflix has mandated real-time AI voice cloning consent for all dubbing workflows, marking a first major streaming giant to enforce explicit user protocols before deploying generative synthesis in international localization.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix AI voice cloning consent mandate dubbing 2026",
+    "source_count": 10,
+    "tags": "streaming, voice synthesis, consent, localization",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
