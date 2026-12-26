@@ -33214,5 +33214,18 @@
     "source_count": 10,
     "tags": "Quantum Computing, Financial Tech, AI Audit, Blockchain",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2546,
+    "topic": "SEC Approves First AI-Verified 'Ghost' Protocol for Crypto Trading",
+    "file": "html/article-2546-sec-approves-first-ai-verified-ghost-protocol-for-crypto-trading-20261226-040130.html",
+    "timestamp": "20261226-040130",
+    "full_timestamp": "2026-12-26T04:01:30-08:00",
+    "summary": "The SEC's regulatory evolution focuses on detecting undetectable algorithmic trading bots through new verification protocols, marking a shift from simple bans to active monitoring.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "SEC new regulation AI verified ghost trading protocol crypto 2026",
+    "source_count": 10,
+    "tags": "regulatory-tech, crypto-compliance, algorithmic-trading, financial-security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
