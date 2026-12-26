@@ -33110,5 +33110,18 @@
     "source_count": 10,
     "tags": "US Politics, AI Regulation, Federal Policy, Government Transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2538,
+    "topic": "Smart Home Grid Mandates Local AI for Energy Optimization",
+    "file": "html/article-2538-smart-home-grid-mandates-local-ai-for-energy-optimization-20261225-200212.html",
+    "timestamp": "20261225-200212",
+    "full_timestamp": "2026-12-25T20:02:12-08:00",
+    "summary": "Smart Home Grid Mandates local AI for energy optimization, prioritizing edge-based decision-making over consumer LLMs to prevent grid instability and ensure reliable infrastructure management.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home grid mandates local AI energy optimization 2026",
+    "source_count": 10,
+    "tags": "Smart Home, Grid Security, Edge Computing, Energy AI",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
