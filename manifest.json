@@ -33396,5 +33396,18 @@
     "source_count": 10,
     "tags": "Intel, PC Hardware, AI Acceleration, Windows OS",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2560,
+    "topic": "FDA Approves AI-Powered 'Therapy Companion' for Post-Traumatic Stress Disorder",
+    "file": "html/article-2560-fda-approves-ai-powered-therapy-companion-for-post-traumatic-stress-diso-20261226-180242.html",
+    "timestamp": "20261226-180242",
+    "full_timestamp": "2026-12-26T18:02:42-08:00",
+    "summary": "FDA approves non-invasive AI therapy companion for PTSD, marking first regulatory approval for real-time cognitive behavioral support rather than crisis triage or diagnostic tools.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI therapy companion for PTSD treatment 2026",
+    "source_count": 12,
+    "tags": "AI healthcare, mental health tech, FDA regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
