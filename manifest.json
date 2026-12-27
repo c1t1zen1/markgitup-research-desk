@@ -33383,5 +33383,18 @@
     "source_count": 10,
     "tags": "social media regulation, AI influencers, Meta policy, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2559,
+    "topic": "Intel Launches New 'On-Chip' Neural Engine for Windows PCs",
+    "file": "html/article-2559-intel-launches-new-on-chip-neural-engine-for-windows-pcs-20261226-170216.html",
+    "timestamp": "20261226-170216",
+    "full_timestamp": "2026-12-26T17:02:16-08:00",
+    "summary": "Intel's aggressive push to embed proprietary AI hardware into consumer CPUs marks a strategic pivot from software optimization toward dedicated silicon acceleration for mainstream operating systems.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Intel new on-chip neural engine Windows PCs 2026 specs features",
+    "source_count": 10,
+    "tags": "Intel, PC Hardware, AI Acceleration, Windows OS",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
