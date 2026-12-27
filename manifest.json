@@ -33643,5 +33643,18 @@
     "source_count": 11,
     "tags": "national security, surveillance tech, border control, AI ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2579,
+    "topic": "Hollywood Unlocks 'Infinite Canvas' AI for Real-Time VFX in 2026",
+    "file": "html/article-2579-hollywood-unlocks-infinite-canvas-ai-for-real-time-vfx-in-2026-20261227-130134.html",
+    "timestamp": "20261227-130134",
+    "full_timestamp": "2026-12-27T13:01:34-08:00",
+    "summary": "Hollywood's 2026 VFX breakthrough centers on an open-source AI tool enabling infinite texture generation, contrasting sharply with closed proprietary systems.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "infinite canvas AI video generation real-time filmmaking 2026",
+    "source_count": 10,
+    "tags": "VFX, Filmmaking, AI Tools, Real-Time Rendering",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
