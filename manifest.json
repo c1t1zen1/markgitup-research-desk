@@ -33539,5 +33539,18 @@
     "source_count": 10,
     "tags": "AI regulation, deepfakes, virtual presenters, voice synthesis",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2571,
+    "topic": "Global AI Agents Face New Licensing Mandates for Autonomous Workforce",
+    "file": "html/article-2571-global-ai-agents-face-new-licensing-mandates-for-autonomous-workforce-20261227-050130.html",
+    "timestamp": "20261227-050130",
+    "full_timestamp": "2026-12-27T05:01:30-08:00",
+    "summary": "Global regulatory frameworks are emerging to mandate formal licensing for autonomous AI agents entering the general knowledge economy.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous AI agents global licensing mandates workforce regulations 2026",
+    "source_count": 10,
+    "tags": "AI regulation, autonomous agents, workforce policy, 2026 tech law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
