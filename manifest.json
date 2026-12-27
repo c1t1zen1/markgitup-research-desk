@@ -33513,5 +33513,18 @@
     "source_count": 10,
     "tags": "regulatory compliance, hedge funds, AI auditing, financial markets",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2569,
+    "topic": "US Courts Ban Generative AI Summaries in Bankruptcy Filings",
+    "file": "html/article-2569-us-courts-ban-generative-ai-summaries-in-bankruptcy-filings-20261227-030130.html",
+    "timestamp": "20261227-030130",
+    "full_timestamp": "2026-12-27T03:01:30-08:00",
+    "summary": "Federal judges prohibit AI-generated text summaries in Chapter 7 and 11 bankruptcy filings to prevent hallucinations in financial disclosures.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "US bankruptcy courts ban generative AI summaries filings 2026",
+    "source_count": 10,
+    "tags": "bankruptcy law, legal tech, AI regulation, judicial reform",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
