@@ -33617,5 +33617,18 @@
     "source_count": 10,
     "tags": "social media regulation, AI voice synthesis, live commerce, consumer protection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2577,
+    "topic": "FedEx Pilots AI 'Dynamic Routing' for Last-Mile Delivery in 2026",
+    "file": "html/article-2577-fedex-pilots-ai-dynamic-routing-for-last-mile-delivery-in-2026-20261227-110214.html",
+    "timestamp": "20261227-110214",
+    "full_timestamp": "2026-12-27T11:02:14-08:00",
+    "summary": "FedEx pilots AI-driven dynamic routing for last-mile delivery optimization in 2026, leveraging its established logistics network to enhance efficiency and speed.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FedEx AI dynamic routing pilot 2026 delivery efficiency results",
+    "source_count": 10,
+    "tags": "logistics, AI adoption, supply chain, 2026 tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
