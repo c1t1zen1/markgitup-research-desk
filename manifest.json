@@ -33669,5 +33669,18 @@
     "source_count": 10,
     "tags": "AI regulation, fintech compliance, fraud detection, consumer protection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2581,
+    "topic": "Central Bank Digital Currency Pilots AI-Driven Settlements in Asia",
+    "file": "html/article-2581-central-bank-digital-currency-pilots-ai-driven-settlements-in-asia-20261227-150141.html",
+    "timestamp": "20261227-150141",
+    "full_timestamp": "2026-12-27T15:01:41-08:00",
+    "summary": "Asian central banks are piloting AI-driven interbank settlement systems to automate clearing processes, shifting focus from regulatory compliance toward operational efficiency and algorithmic execution.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Central Bank Digital Currency pilots AI-driven settlements 2026",
+    "source_count": 10,
+    "tags": "CBDC, AI Finance, Cross-border Payments, Central Banking",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
