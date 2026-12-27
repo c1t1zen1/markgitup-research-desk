@@ -33604,5 +33604,18 @@
     "source_count": 12,
     "tags": "smart home, AI safety, automation, human-in-the-loop",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2576,
+    "topic": "TikTok Bans AI Voiceovers for Live Shopping Streams Globally",
+    "file": "html/article-2576-tiktok-bans-ai-voiceovers-for-live-shopping-streams-globally-20261227-100130.html",
+    "timestamp": "20261227-100130",
+    "full_timestamp": "2026-12-27T10:01:30-08:00",
+    "summary": "TikTok has introduced a global ban on AI voiceovers specifically for live shopping streams, marking a significant regulatory intervention within its e-commerce ecosystem.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "TikTok ban AI voiceovers live shopping streams 2026 regulation",
+    "source_count": 10,
+    "tags": "social media regulation, AI voice synthesis, live commerce, consumer protection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
