@@ -33435,5 +33435,18 @@
     "source_count": 10,
     "tags": "Central Banks, Stablecoins, Algorithmic Trading, Regulatory Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2563,
+    "topic": "EU Bans Private LLMs in Public Banks Without Federal Oversight",
+    "file": "html/article-2563-eu-bans-private-llms-in-public-banks-without-federal-oversight-20261226-210141.html",
+    "timestamp": "20261226-210141",
+    "full_timestamp": "2026-12-26T21:01:41-08:00",
+    "summary": "While the headline suggests a ban on private LLMs in EU public banks, current evidence only confirms the EU's broad regulatory framework and general governance structure, lacking specific prohibitions on on-premise generative models without federal oversight.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "EU regulations private LLMs public banks oversight 2026",
+    "source_count": 10,
+    "tags": "EU regulation, fintech compliance, AI governance, banking security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
