@@ -33552,5 +33552,18 @@
     "source_count": 10,
     "tags": "AI regulation, autonomous agents, workforce policy, 2026 tech law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2572,
+    "topic": "Netflix mandates real-time human-in-the-loop for all AI-generated cuts",
+    "file": "html/article-2572-netflix-mandates-real-time-human-in-the-loop-for-all-ai-generated-cuts-20261227-060245.html",
+    "timestamp": "20261227-060245",
+    "full_timestamp": "2026-12-27T06:02:45-08:00",
+    "summary": "Netflix mandates real-time human oversight for all AI-generated cuts to combat 'uncanny valley' content, marking a unique corporate policy distinct from industry-wide strikes.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix requires human approval for every AI video edit 2026",
+    "source_count": 11,
+    "tags": "streaming giants, human-in-the-loop, video editing, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
