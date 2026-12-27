@@ -33370,5 +33370,18 @@
     "source_count": 10,
     "tags": "macOS security, local AI regulation, network privacy, 2026 tech policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2558,
+    "topic": "Meta Bans AI Influencers from Instagram Reels Without Human Oversight",
+    "file": "html/article-2558-meta-bans-ai-influencers-from-instagram-reels-without-human-oversight-20261226-160135.html",
+    "timestamp": "20261226-160135",
+    "full_timestamp": "2026-12-26T16:01:35-08:00",
+    "summary": "Meta's enforcement action against AI influencers lacking human oversight on Instagram Reels marks a critical regulatory shift in synthetic content governance.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta ban AI influencers Instagram Reels 2026 policy update",
+    "source_count": 10,
+    "tags": "social media regulation, AI influencers, Meta policy, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
