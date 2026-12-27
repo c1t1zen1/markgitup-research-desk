@@ -33526,5 +33526,18 @@
     "source_count": 10,
     "tags": "bankruptcy law, legal tech, AI regulation, judicial reform",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2570,
+    "topic": "Global AI Voice Cloning Laws Ban Deepfake Presenters in Live Events",
+    "file": "html/article-2570-global-ai-voice-cloning-laws-ban-deepfake-presenters-in-live-events-20261227-040138.html",
+    "timestamp": "20261227-040138",
+    "full_timestamp": "2026-12-27T04:01:38-08:00",
+    "summary": "Global AI voice cloning laws ban unauthorized synthetic presenters at live events, targeting impersonation risks during real-time public gatherings.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "2026 global laws banning AI voice cloning for live presentations",
+    "source_count": 10,
+    "tags": "AI regulation, deepfakes, virtual presenters, voice synthesis",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
