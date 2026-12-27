@@ -33448,5 +33448,18 @@
     "source_count": 10,
     "tags": "EU regulation, fintech compliance, AI governance, banking security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2564,
+    "topic": "New EU Regulation Bans Private AI Models in European Banks",
+    "file": "html/article-2564-new-eu-regulation-bans-private-ai-models-in-european-banks-20261226-220144.html",
+    "timestamp": "20261226-220144",
+    "full_timestamp": "2026-12-26T22:01:44-08:00",
+    "summary": "No current EU regulation explicitly bans private AI models in European banks based on provided search evidence; the angle requires caution.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "EU bans private AI models in European banks 2026",
+    "source_count": 12,
+    "tags": "regulation, banking, ai, privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
