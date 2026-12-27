@@ -33565,5 +33565,18 @@
     "source_count": 11,
     "tags": "streaming giants, human-in-the-loop, video editing, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2573,
+    "topic": "Senate Passes Bill Requiring AI Lobbyists to File Financial Disclosures",
+    "file": "html/article-2573-senate-passes-bill-requiring-ai-lobbyists-to-file-financial-disclosures-20261227-070136.html",
+    "timestamp": "20261227-070136",
+    "full_timestamp": "2026-12-27T07:01:36-08:00",
+    "summary": "Senate passes bill requiring AI lobbying firms to file financial disclosures, focusing on transparency for the technology sector rather than general AI policy.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "US Senate bill requiring AI lobbyists file financial disclosures 2026",
+    "source_count": 10,
+    "tags": "AI regulation, Washington policy, lobbying reform, tech transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
