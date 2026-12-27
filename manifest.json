@@ -33656,5 +33656,18 @@
     "source_count": 10,
     "tags": "VFX, Filmmaking, AI Tools, Real-Time Rendering",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2580,
+    "topic": "Fintech Firms Face New Mandate to Disclose AI Model Hallucinations in Loan Applications",
+    "file": "html/article-2580-fintech-firms-face-new-mandate-to-disclose-ai-model-hallucinations-in-lo-20261227-140132.html",
+    "timestamp": "20261227-140132",
+    "full_timestamp": "2026-12-27T14:01:32-08:00",
+    "summary": "Regulators now demand real-time disclosure of AI hallucinations in loan applications to prevent fraudulent credit approvals, shifting oversight from broad audits to specific error reporting.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "fintech AI model hallucination disclosure mandate loan applications 2026",
+    "source_count": 10,
+    "tags": "AI regulation, fintech compliance, fraud detection, consumer protection",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
