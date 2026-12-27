@@ -33591,5 +33591,18 @@
     "source_count": 12,
     "tags": "election integrity, AI regulation, political campaigning, SEC rules",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2575,
+    "topic": "Smart Homes Mandate 'Human-in-the-Loop' for Critical Automation Tasks",
+    "file": "html/article-2575-smart-homes-mandate-human-in-the-loop-for-critical-automation-tasks-20261227-090144.html",
+    "timestamp": "20261227-090144",
+    "full_timestamp": "2026-12-27T09:01:44-08:00",
+    "summary": "A new mandate requires human confirmation for high-risk smart home actions like locking doors, shifting focus from cloud bans to local device safety protocols.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "2026 smart home AI safety human oversight automation regulations",
+    "source_count": 12,
+    "tags": "smart home, AI safety, automation, human-in-the-loop",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
