@@ -33630,5 +33630,18 @@
     "source_count": 10,
     "tags": "logistics, AI adoption, supply chain, 2026 tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2578,
+    "topic": "US Intelligence Deploys 'Silent Sentinel' AI for Real-Time Border Monitoring",
+    "file": "html/article-2578-us-intelligence-deploys-silent-sentinel-ai-for-real-time-border-monitori-20261227-120128.html",
+    "timestamp": "20261227-120128",
+    "full_timestamp": "2026-12-27T12:01:28-08:00",
+    "summary": "No public evidence confirms U.S. intelligence has deployed a 'Silent Sentinel' AI system for autonomous border monitoring; available sources only describe general U.S. geography, banking, and generic news portals.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US intelligence silent sentinel AI border monitoring 2026",
+    "source_count": 11,
+    "tags": "national security, surveillance tech, border control, AI ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
