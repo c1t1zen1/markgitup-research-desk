@@ -33409,5 +33409,18 @@
     "source_count": 12,
     "tags": "AI healthcare, mental health tech, FDA regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2561,
+    "topic": "Apple Bans External Cloud LLMs for New M-Series Macs",
+    "file": "html/article-2561-apple-bans-external-cloud-llms-for-new-m-series-macs-20261226-190220.html",
+    "timestamp": "20261226-190220",
+    "full_timestamp": "2026-12-26T19:02:20-08:00",
+    "summary": "Apple's latest M-Series Macs enforce a strict on-device-only policy for LLM inference, prohibiting third-party cloud services via macOS.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-series Macs ban external cloud AI models 2026",
+    "source_count": 11,
+    "tags": "macOS privacy, Apple ecosystem, local inference, chip restrictions",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
