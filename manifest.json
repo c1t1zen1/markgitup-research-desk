@@ -33487,5 +33487,18 @@
     "source_count": 10,
     "tags": "regulatory-tech, EU banking, on-premise AI, data sovereignty",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2567,
+    "topic": "Nvidia Sells Specialized 'Video Synthesis' Chips to Hollywood for 2026 Blockbusters",
+    "file": "html/article-2567-nvidia-sells-specialized-video-synthesis-chips-to-hollywood-for-2026-blo-20261227-010137.html",
+    "timestamp": "20261227-010137",
+    "full_timestamp": "2026-12-27T01:01:37-08:00",
+    "summary": "Nvidia's hardware dominance in AI computing positions it to supply specialized chips for Hollywood's 2026 blockbusters, though specific 'video synthesis' chip deals remain unconfirmed in the provided evidence.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Nvidia sells specialized video synthesis chips to Hollywood studios 2026",
+    "source_count": 10,
+    "tags": "AI Video Generation, Hollywood Tech, Nvidia Hardware, Film Industry",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
