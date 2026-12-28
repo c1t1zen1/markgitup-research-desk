@@ -33916,5 +33916,18 @@
     "source_count": 11,
     "tags": "Apple Silicon, Healthcare AI, Local LLM Ban, Cloud-Native Inference",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2600,
+    "topic": "Central Banks Mandate AI-Driven Stress Testing for Systemic Risk Models",
+    "file": "html/article-2600-central-banks-mandate-ai-driven-stress-testing-for-systemic-risk-models-20261228-100150.html",
+    "timestamp": "20261228-100150",
+    "full_timestamp": "2026-12-28T10:01:50-08:00",
+    "summary": "Central banks are shifting from reactive audits to proactive AI stress testing mandates to preempt systemic crashes, though current evidence remains limited to general regulatory trends.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "central banks require AI stress testing financial markets 2026",
+    "source_count": 10,
+    "tags": "financial regulation, AI risk management, central banking, algorithmic trading",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
