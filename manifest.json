@@ -33955,5 +33955,18 @@
     "source_count": 12,
     "tags": "quantum finance, AI trading, asset management, BlackRock",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2603,
+    "topic": "US Congress Passes AI Oversight Act for Federal Surveillance Systems",
+    "file": "html/article-2603-us-congress-passes-ai-oversight-act-for-federal-surveillance-systems-20261228-130142.html",
+    "timestamp": "20261228-130142",
+    "full_timestamp": "2026-12-28T13:01:42-08:00",
+    "summary": "US Congress passes AI oversight act for federal surveillance systems, shifting focus from consumer apps to domestic intelligence tools amid evolving legislative priorities.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "US Congress AI oversight act federal surveillance 2026",
+    "source_count": 12,
+    "tags": "AI regulation, US intelligence, surveillance technology, federal policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
