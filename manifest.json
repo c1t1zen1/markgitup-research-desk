@@ -33890,5 +33890,18 @@
     "source_count": 11,
     "tags": "macOS privacy, enterprise AI, silicon 3, local llm",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2598,
+    "topic": "Global Election Commission Bans AI Text Generation in Ballot Design",
+    "file": "html/article-2598-global-election-commission-bans-ai-text-generation-in-ballot-design-20261228-080147.html",
+    "timestamp": "20261228-080147",
+    "full_timestamp": "2026-12-28T08:01:47-08:00",
+    "summary": "No global election commission has banned AI text generation in ballot design; available evidence focuses on historical ballot accessibility issues and general UN roles rather than specific AI bans.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "UN election commission bans AI ballot design generation 2026",
+    "source_count": 12,
+    "tags": "Election Integrity, AI Regulation, Ballot Design, Voting Security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
