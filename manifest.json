@@ -33968,5 +33968,18 @@
     "source_count": 12,
     "tags": "AI regulation, US intelligence, surveillance technology, federal policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2604,
+    "topic": "Hollywood Strikes End Production: AI Voice Actors Banned in Major Studios",
+    "file": "html/article-2604-hollywood-strikes-end-production-ai-voice-actors-banned-in-major-studios-20261228-140141.html",
+    "timestamp": "20261228-140141",
+    "full_timestamp": "2026-12-28T14:01:41-08:00",
+    "summary": "Following the WGA strike, major studios have implemented contractual bans on unauthorized AI voice actors for principal character dubbing.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood strikes 2026 AI voice actors ban film production",
+    "source_count": 11,
+    "tags": "entertainment law, ai regulation, film industry, labor rights",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
