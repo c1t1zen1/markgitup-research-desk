@@ -33942,5 +33942,18 @@
     "source_count": 12,
     "tags": "Deepfakes, Media Regulation, AI Audio, Live News",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2602,
+    "topic": "BlackRock Mandates Quantum-Proof AI Models for Portfolio Rebalancing",
+    "file": "html/article-2602-blackrock-mandates-quantum-proof-ai-models-for-portfolio-rebalancing-20261228-120149.html",
+    "timestamp": "20261228-120149",
+    "full_timestamp": "2026-12-28T12:01:49-08:00",
+    "summary": "BlackRock's fiduciary mandate and global reach are confirmed, yet no public evidence supports claims of mandated quantum-proof AI for portfolio rebalancing.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "BlackRock quantum computing AI trading strategy 2026",
+    "source_count": 12,
+    "tags": "quantum finance, AI trading, asset management, BlackRock",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
