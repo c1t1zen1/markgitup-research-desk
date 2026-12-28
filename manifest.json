@@ -33773,5 +33773,18 @@
     "source_count": 12,
     "tags": "AI regulation, Washington policy, lobbying reform, 2026 tech news",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2589,
+    "topic": "macOS Developers Race to Build Native Neural Engine Apps",
+    "file": "html/article-2589-macos-developers-race-to-build-native-neural-engine-apps-20261227-230146.html",
+    "timestamp": "20261227-230146",
+    "full_timestamp": "2026-12-27T23:01:46-08:00",
+    "summary": "macOS developers are increasingly focusing on native Neural Engine integration for local AI inference, driving new tooling and framework updates beyond general privacy mandates.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "macOS native neural engine app development 2026 trends",
+    "source_count": 12,
+    "tags": "macOS development, on-device AI, neural engine, developer tools",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
