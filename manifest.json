@@ -33877,5 +33877,18 @@
     "source_count": 10,
     "tags": "AI liability, autonomous agents, legal precedents, tech regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2597,
+    "topic": "Apple Bans Local LLMs in Enterprise Contracts Post-Silicon 3",
+    "file": "html/article-2597-apple-bans-local-llms-in-enterprise-contracts-post-silicon-3-20261228-070143.html",
+    "timestamp": "20261228-070143",
+    "full_timestamp": "2026-12-28T07:01:43-08:00",
+    "summary": "Apple restricts pre-registered enterprise partners from shipping on-device inference models without explicit cloud sync protocols following the Neural Engine unlock.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple enterprise contract ban local LLMs Silicon 3 2026",
+    "source_count": 11,
+    "tags": "macOS privacy, enterprise AI, silicon 3, local llm",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
