@@ -33721,5 +33721,18 @@
     "source_count": 7,
     "tags": "AI Healthcare, FDA Approval, Neurology, Clinical Diagnostics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2585,
+    "topic": "EU Enacts Strict Liability for AI-Generated Financial Misstatements in 2026",
+    "file": "html/article-2585-eu-enacts-strict-liability-for-ai-generated-financial-misstatements-in-2-20261227-190141.html",
+    "timestamp": "20261227-190141",
+    "full_timestamp": "2026-12-27T19:01:41-08:00",
+    "summary": "In 2026, the EU introduces groundbreaking liability laws holding corporations directly responsible for AI-generated errors in financial filings, marking a historic shift from mere disclosure mandates.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "EU new law liability AI generated financial misstatements 2026",
+    "source_count": 10,
+    "tags": "Regulatory Compliance, Generative AI, Financial Reporting, EU Legislation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
