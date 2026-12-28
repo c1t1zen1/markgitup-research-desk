@@ -33760,5 +33760,18 @@
     "source_count": 10,
     "tags": "Smart Home Regulation, Climate Control AI, EU Policy 2026, Human Oversight",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2588,
+    "topic": "Federal Trade Commission Bans Pre-Registered AI Lobbyists from Campaigning",
+    "file": "html/article-2588-federal-trade-commission-bans-pre-registered-ai-lobbyists-from-campaigni-20261227-220131.html",
+    "timestamp": "20261227-220131",
+    "full_timestamp": "2026-12-27T22:01:31-08:00",
+    "summary": "The FTC has introduced a new regulatory framework that prevents AI entities from registering and lobbying without human oversight, marking a significant shift from previous disclosure mandates.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "FTC ban pre-registered AI lobbyists campaign 2026",
+    "source_count": 12,
+    "tags": "AI regulation, Washington policy, lobbying reform, 2026 tech news",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
