@@ -33747,5 +33747,18 @@
     "source_count": 2,
     "tags": "municipal regulation, AI transparency, public hearings, local law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2587,
+    "topic": "EU Mandates 'Human-in-the-Loop' for All Smart Home HVAC Autonomy",
+    "file": "html/article-2587-eu-mandates-human-in-the-loop-for-all-smart-home-hvac-autonomy-20261227-210131.html",
+    "timestamp": "20261227-210131",
+    "full_timestamp": "2026-12-27T21:01:31-08:00",
+    "summary": "New EU directive mandates human oversight for smart home HVAC systems, prioritizing safety-critical automation over general AI restrictions.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "EU regulation smart home HVAC human oversight mandate 2026",
+    "source_count": 10,
+    "tags": "Smart Home Regulation, Climate Control AI, EU Policy 2026, Human Oversight",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
