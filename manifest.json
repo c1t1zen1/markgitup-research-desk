@@ -33981,5 +33981,18 @@
     "source_count": 11,
     "tags": "entertainment law, ai regulation, film industry, labor rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2605,
+    "topic": "Quantum-Resistant AI Agents Halt Global Supply Chain Autonomy",
+    "file": "html/article-2605-quantum-resistant-ai-agents-halt-global-supply-chain-autonomy-20261228-150138.html",
+    "timestamp": "20261228-150138",
+    "full_timestamp": "2026-12-28T15:01:38-08:00",
+    "summary": "Major logistics firms are pausing autonomous decision-making protocols pending the deployment of post-quantum cryptographic standards to prevent agent hijacking.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "quantum-resistant AI agents supply chain 2026 autonomy halt",
+    "source_count": 10,
+    "tags": "supply chain, quantum computing, AI safety, logistics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
