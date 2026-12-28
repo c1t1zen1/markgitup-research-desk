@@ -33812,5 +33812,18 @@
     "source_count": 12,
     "tags": "Quantized LLMs, Apple Silicon, On-Device AI, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2592,
+    "topic": "Regulators Require 'Human-in-the-Loop' Verification for AI Video Avatars in Corporate Earnings Calls",
+    "file": "html/article-2592-regulators-require-human-in-the-loop-verification-for-ai-video-avatars-i-20261228-020141.html",
+    "timestamp": "20261228-020141",
+    "full_timestamp": "2026-12-28T02:01:41-08:00",
+    "summary": "Following the SEC ban on AI drafting pitches, new mandates now force real-time human oversight for automated visual presentations during financial disclosures.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "regulations requiring human verification for AI video presenters earnings calls 2026",
+    "source_count": 12,
+    "tags": "Financial Regulation, Corporate Transparency, AI Governance, Earnings Management",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
