@@ -33864,5 +33864,18 @@
     "source_count": 11,
     "tags": "AI regulation, election security, synthetic media, global policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2596,
+    "topic": "Global Tech Giants Face New Liability for Autonomous AI Agent Errors",
+    "file": "html/article-2596-global-tech-giants-face-new-liability-for-autonomous-ai-agent-errors-20261228-060146.html",
+    "timestamp": "20261228-060146",
+    "full_timestamp": "2026-12-28T06:01:46-08:00",
+    "summary": "Tech giants face emerging liability as autonomous AI agents make independent technical decisions without human oversight.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "autonomous AI agent liability lawsuits 2026 global tech",
+    "source_count": 10,
+    "tags": "AI liability, autonomous agents, legal precedents, tech regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
