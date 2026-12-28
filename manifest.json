@@ -33929,5 +33929,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI risk management, central banking, algorithmic trading",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2601,
+    "topic": "Global Coalition Bans Deepfake Audio in Live News Broadcasts",
+    "file": "html/article-2601-global-coalition-bans-deepfake-audio-in-live-news-broadcasts-20261228-110250.html",
+    "timestamp": "20261228-110250",
+    "full_timestamp": "2026-12-28T11:02:50-08:00",
+    "summary": "A newly ratified global legal framework targets the most damaging use case of AI short-form video: impersonation during live news reporting.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "international treaty banning AI deepfake audio news broadcasts 2026",
+    "source_count": 12,
+    "tags": "Deepfakes, Media Regulation, AI Audio, Live News",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
