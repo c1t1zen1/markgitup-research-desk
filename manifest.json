@@ -33838,5 +33838,18 @@
     "source_count": 10,
     "tags": "legal-tech, ai-regulation, judiciary, eu-policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2594,
+    "topic": "Apple Shifts M-Series Strategy to Cloud-Native Inference Models",
+    "file": "html/article-2594-apple-shifts-m-series-strategy-to-cloud-native-inference-models-20261228-040142.html",
+    "timestamp": "20261228-040142",
+    "full_timestamp": "2026-12-28T04:01:42-08:00",
+    "summary": "Apple's M-Series silicon strategy appears to be pivoting toward cloud-assisted inference for large models, potentially reducing reliance on local hardware capabilities.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-series chips shift strategy to cloud-native LLM inference 2026",
+    "source_count": 10,
+    "tags": "Apple Silicon, Cloud Inference, M Series, AI Strategy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
