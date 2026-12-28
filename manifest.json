@@ -33695,5 +33695,18 @@
     "source_count": 10,
     "tags": "Quant Trading, AI Regulation, Asset Management, Compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2583,
+    "topic": "Fed Mandates Zero-Trust AI Models for Cross-Border Payment Rails",
+    "file": "html/article-2583-fed-mandates-zero-trust-ai-models-for-cross-border-payment-rails-20261227-170138.html",
+    "timestamp": "20261227-170138",
+    "full_timestamp": "2026-12-27T17:01:38-08:00",
+    "summary": "New Fed mandates zero-trust AI models for cross-border payment rails, requiring rigorous architecture validation between US and non-US financial institutions.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "Federal Reserve zero trust AI requirements cross-border payments 2026",
+    "source_count": 12,
+    "tags": "federal reserve, fintech regulation, AI security, cross-border payments",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
