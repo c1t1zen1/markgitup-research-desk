@@ -33825,5 +33825,18 @@
     "source_count": 12,
     "tags": "Financial Regulation, Corporate Transparency, AI Governance, Earnings Management",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2593,
+    "topic": "EU Bans Generative AI in Judicial Drafting for Civil Cases",
+    "file": "html/article-2593-eu-bans-generative-ai-in-judicial-drafting-for-civil-cases-20261228-030224.html",
+    "timestamp": "20261228-030224",
+    "full_timestamp": "2026-12-28T03:02:24-08:00",
+    "summary": "New EU legislation restricts generative AI in civil judicial drafting to mitigate algorithmic bias in sentencing recommendations, reshaping legal practice.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "EU ban generative AI judicial drafting civil cases 2026",
+    "source_count": 10,
+    "tags": "legal-tech, ai-regulation, judiciary, eu-policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
