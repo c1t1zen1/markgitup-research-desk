@@ -34189,5 +34189,18 @@
     "source_count": 10,
     "tags": "AI Regulation, Synthetic Media, Privacy Law, Virtual Presenters",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2621,
+    "topic": "Senate Introduces Bipartisan Bill to Ban Foreign AI Lobbyists",
+    "file": "html/article-2621-senate-introduces-bipartisan-bill-to-ban-foreign-ai-lobbyists-20261229-070140.html",
+    "timestamp": "20261229-070140",
+    "full_timestamp": "2026-12-29T07:01:40-08:00",
+    "summary": "Senate introduces bipartisan legislation to legally restrict foreign entities from influencing U.S. tech policy using automated persuasion tools, marking a historic legislative shift.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "US Senate bill banning foreign AI lobbying firms 2026",
+    "source_count": 12,
+    "tags": "AI policy, Washington DC, lobbying reform, national security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
