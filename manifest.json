@@ -34293,5 +34293,18 @@
     "source_count": 12,
     "tags": "AI regulation, mental health policy, EU law, clinical integration",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2629,
+    "topic": "Global Tech Giants Ban AI Voice Cloning in Corporate Meetings",
+    "file": "html/article-2629-global-tech-giants-ban-ai-voice-cloning-in-corporate-meetings-20261229-150150.html",
+    "timestamp": "20261229-150150",
+    "full_timestamp": "2026-12-29T15:01:50-08:00",
+    "summary": "Global tech giants are enforcing strict corporate policies banning generative voice tools in internal meetings to mitigate deepfake fraud and identity confusion risks.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Tech giants ban AI voice cloning corporate meetings 2026",
+    "source_count": 10,
+    "tags": "AI regulation, voice cloning, corporate policy, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
