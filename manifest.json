@@ -34072,5 +34072,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI risk management, central banking, quantum computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2612,
+    "topic": "Regulators Ban 'Synthetic Voice' in Emergency Broadcasts by Q1 2027",
+    "file": "html/article-2612-regulators-ban-synthetic-voice-in-emergency-broadcasts-by-q1-2027-20261228-220236.html",
+    "timestamp": "20261228-220236",
+    "full_timestamp": "2026-12-28T22:02:36-08:00",
+    "summary": "Legislators are set to prohibit synthetic voice technology in emergency broadcasts by Q1 2027 to safeguard public trust during critical infrastructure alerts.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "regulatory ban synthetic voice emergency broadcast 2026",
+    "source_count": 12,
+    "tags": "emergency communications, deepfake regulation, AI audio, crisis management",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
