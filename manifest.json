@@ -34241,5 +34241,18 @@
     "source_count": 10,
     "tags": "election integrity, deepfakes, international law, political security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2625,
+    "topic": "SEC Mandates Real-Time Audit Logs for All Generative Financial Reports",
+    "file": "html/article-2625-sec-mandates-real-time-audit-logs-for-all-generative-financial-reports-20261229-110147.html",
+    "timestamp": "20261229-110147",
+    "full_timestamp": "2026-12-29T11:01:47-08:00",
+    "summary": "Regulators are shifting from passive verification to mandatory real-time logging of every AI-generated financial disclosure to ensure immediate human accountability.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC new rule requiring audit trails for AI financial reports 2026",
+    "source_count": 10,
+    "tags": "financial reporting, regulatory compliance, generative AI, SEC mandates",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
