@@ -34020,5 +34020,18 @@
     "source_count": 11,
     "tags": "Entertainment Law, Synthetic Media, Labor Rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2608,
+    "topic": "Smart Home Grids Adopt Local LLMs to Avoid Cloud Latency",
+    "file": "html/article-2608-smart-home-grids-adopt-local-llms-to-avoid-cloud-latency-20261228-180145.html",
+    "timestamp": "20261228-180145",
+    "full_timestamp": "2026-12-28T18:01:45-08:00",
+    "summary": "Major appliance manufacturers are integrating edge-based large language models directly into smart thermostats and hubs to eliminate cloud latency and enhance privacy during routine automation tasks.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "smart home automation local LLM inference 2026 energy efficiency",
+    "source_count": 10,
+    "tags": "Smart Home, Edge Computing, AI Privacy, Energy Efficiency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
