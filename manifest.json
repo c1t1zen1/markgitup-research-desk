@@ -34098,5 +34098,18 @@
     "source_count": 12,
     "tags": "election integrity, AI regulation, microtargeting, US politics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2614,
+    "topic": "Meta Bans AI-Generated Music in Creator Folders by Q1 2027",
+    "file": "html/article-2614-meta-bans-ai-generated-music-in-creator-folders-by-q1-2027-20261229-000144.html",
+    "timestamp": "20261229-000144",
+    "full_timestamp": "2026-12-29T00:01:44-08:00",
+    "summary": "Following industry strikes, Meta enforces stricter bans on AI-generated audio assets in private creator libraries to protect human artist royalties.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta bans AI generated music creator folders 2026 policy update",
+    "source_count": 10,
+    "tags": "Social Media, AI Policy, Music Industry, Copyright",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
