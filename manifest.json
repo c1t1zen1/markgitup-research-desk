@@ -34111,5 +34111,18 @@
     "source_count": 10,
     "tags": "Social Media, AI Policy, Music Industry, Copyright",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2615,
+    "topic": "Netflix Mandates Real-Time Human Oversight for All Generative Scripts by Q1 2027",
+    "file": "html/article-2615-netflix-mandates-real-time-human-oversight-for-all-generative-scripts-by-20261229-010138.html",
+    "timestamp": "20261229-010138",
+    "full_timestamp": "2026-12-29T01:01:38-08:00",
+    "summary": "Following Hollywood strikes, major streamers enforce strict 'human-in-the-loop' protocols for AI-generated narrative scripts before production begins.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix human oversight generative scripts mandate 2027 2026 latest",
+    "source_count": 10,
+    "tags": "streaming regulation, AI content policy, entertainment industry, scriptwriting ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
