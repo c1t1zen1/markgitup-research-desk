@@ -34228,5 +34228,18 @@
     "source_count": 10,
     "tags": "HFT regulation, SEC policy, AI oversight, financial compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2624,
+    "topic": "Global Coalition Bans Deepfake Speech in Live Presidential Debates",
+    "file": "html/article-2624-global-coalition-bans-deepfake-speech-in-live-presidential-debates-20261229-100140.html",
+    "timestamp": "20261229-100140",
+    "full_timestamp": "2026-12-29T10:01:40-08:00",
+    "summary": "A newly ratified global treaty explicitly bans deepfake speech in live presidential debates, marking a distinct shift from prior misinformation bans by targeting real-time synthetic voice impersonation in high-stakes political discourse.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "international treaty banning deepfake speech live presidential debates 2026",
+    "source_count": 10,
+    "tags": "election integrity, deepfakes, international law, political security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
