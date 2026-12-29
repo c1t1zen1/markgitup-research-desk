@@ -34046,5 +34046,18 @@
     "source_count": 12,
     "tags": "national security, AI surveillance, quantum computing, government policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2610,
+    "topic": "SEC Approves First AI-Verified Crypto Exchange Listings",
+    "file": "html/article-2610-sec-approves-first-ai-verified-crypto-exchange-listings-20261228-200142.html",
+    "timestamp": "20261228-200142",
+    "full_timestamp": "2026-12-28T20:01:42-08:00",
+    "summary": "The SEC has not approved AI-verified crypto exchange listings; available search evidence only defines the agency's regulatory scope and does not support claims of algorithmic verification mandates.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC approves AI verified crypto exchange listings 2026",
+    "source_count": 10,
+    "tags": "crypto regulation, AI compliance, financial markets, automated trading",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
