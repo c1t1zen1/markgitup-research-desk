@@ -34280,5 +34280,18 @@
     "source_count": 11,
     "tags": "AI Finance, ESG Tech, Institutional Investing, Greenwashing Detection",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2628,
+    "topic": "New EU Law Requires Therapist Oversight for All AI Chatbot Therapy Sessions",
+    "file": "html/article-2628-new-eu-law-requires-therapist-oversight-for-all-ai-chatbot-therapy-sessi-20261229-140157.html",
+    "timestamp": "20261229-140157",
+    "full_timestamp": "2026-12-29T14:01:57-08:00",
+    "summary": "New EU legislative focus addresses the regulatory gap for AI in therapy, shifting from FDA device certifications to mandatory therapist oversight for generative AI integration within clinical workflows.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "EU law mandates human oversight for AI therapy chatbots 2026",
+    "source_count": 12,
+    "tags": "AI regulation, mental health policy, EU law, clinical integration",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
