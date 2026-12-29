@@ -34176,5 +34176,18 @@
     "source_count": 12,
     "tags": "local LLM, Apple Silicon, edge AI, offline computing",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2620,
+    "topic": "EU AI Act Mandates Biometric Consent for Synthetic Presenters",
+    "file": "html/article-2620-eu-ai-act-mandates-biometric-consent-for-synthetic-presenters-20261229-060142.html",
+    "timestamp": "20261229-060142",
+    "full_timestamp": "2026-12-29T06:01:42-08:00",
+    "summary": "EU AI Act mandates biometric consent for synthetic presenters, requiring explicit facial data authorization from human models used to train and animate digital avatars for public broadcasting.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU AI Act biometric consent synthetic avatars virtual presenters 2026",
+    "source_count": 10,
+    "tags": "AI Regulation, Synthetic Media, Privacy Law, Virtual Presenters",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
