@@ -34163,5 +34163,18 @@
     "source_count": 10,
     "tags": "macOS privacy, on-device AI, iOS 18, Apple policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2619,
+    "topic": "Quantized LLMs Enable Offline AI Co-Pilots on Macs",
+    "file": "html/article-2619-quantized-llms-enable-offline-ai-co-pilots-on-macs-20261229-050146.html",
+    "timestamp": "20261229-050146",
+    "full_timestamp": "2026-12-29T05:01:46-08:00",
+    "summary": "Quantized LLMs enable offline AI co-pilots on Macs by leveraging Apple Silicon's efficiency for running compressed models locally.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Mac hardware local quantized LLM performance 2026 benchmarks",
+    "source_count": 12,
+    "tags": "local LLM, Apple Silicon, edge AI, offline computing",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
