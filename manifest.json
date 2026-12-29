@@ -34137,5 +34137,18 @@
     "source_count": 10,
     "tags": "AI regulation, banking fraud, SME finance, data privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2617,
+    "topic": "Apple Unveils 'On-Chip' Neural Engine for Local LLMs",
+    "file": "html/article-2617-apple-unveils-on-chip-neural-engine-for-local-llms-20261229-030143.html",
+    "timestamp": "20261229-030143",
+    "full_timestamp": "2026-12-29T03:01:43-08:00",
+    "summary": "Apple's M-series chips enable local AI processing via on-chip neural engines, facilitating privacy-first LLMs on macOS Sequoia.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple M-series chip local neural engine macOS AI 2026",
+    "source_count": 12,
+    "tags": "macOS hardware, local AI, privacy tech, neural engines",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
