@@ -34124,5 +34124,18 @@
     "source_count": 10,
     "tags": "streaming regulation, AI content policy, entertainment industry, scriptwriting ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2616,
+    "topic": "Swiss Banks Ban AI Credit Scoring for SMEs Amid Privacy Lawsuit",
+    "file": "html/article-2616-swiss-banks-ban-ai-credit-scoring-for-smes-amid-privacy-lawsuit-20261229-020147.html",
+    "timestamp": "20261229-020147",
+    "full_timestamp": "2026-12-29T02:01:47-08:00",
+    "summary": "Swiss financial regulators mandate an immediate phase-out of automated credit scoring algorithms for SMEs following a major class-action lawsuit regarding data bias.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "Swiss banks ban AI credit scoring SMEs 2026 privacy lawsuit",
+    "source_count": 10,
+    "tags": "AI regulation, banking fraud, SME finance, data privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
