@@ -34150,5 +34150,18 @@
     "source_count": 12,
     "tags": "macOS hardware, local AI, privacy tech, neural engines",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2618,
+    "topic": "Apple Bans Third-Party Voice Assistants on iOS 18",
+    "file": "html/article-2618-apple-bans-third-party-voice-assistants-on-ios-18-20261229-040152.html",
+    "timestamp": "20261229-040152",
+    "full_timestamp": "2026-12-29T04:01:52-08:00",
+    "summary": "Apple restricts external AI services on iOS 18 to enforce strict local processing and data sovereignty for all Mac users.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple iOS 18 bans third-party voice assistants privacy 2027 2026 latest",
+    "source_count": 10,
+    "tags": "macOS privacy, on-device AI, iOS 18, Apple policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
