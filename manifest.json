@@ -34254,5 +34254,18 @@
     "source_count": 10,
     "tags": "financial reporting, regulatory compliance, generative AI, SEC mandates",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2626,
+    "topic": "UK Courts Mandate 'Human-in-the-Loop' for High-Stakes AI Judgments",
+    "file": "html/article-2626-uk-courts-mandate-human-in-the-loop-for-high-stakes-ai-judgments-20261229-120139.html",
+    "timestamp": "20261229-120139",
+    "full_timestamp": "2026-12-29T12:01:39-08:00",
+    "summary": "The UK has become the first major jurisdiction to legally mandate judicial review before finalizing any AI-generated verdicts, setting a global precedent for accountability in high-stakes legal judgments.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "UK Supreme Court mandates human oversight for AI legal rulings 2026",
+    "source_count": 12,
+    "tags": "legal-tech, judicial-oversight, ai-regulation, UK-law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
