@@ -34215,5 +34215,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, On-Device AI, iOS 18, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2623,
+    "topic": "SEC Unveils New Mandate Requiring Real-Time Human Oversight for High-Frequency Trading Algorithms",
+    "file": "html/article-2623-sec-unveils-new-mandate-requiring-real-time-human-oversight-for-high-fre-20261229-090146.html",
+    "timestamp": "20261229-090146",
+    "full_timestamp": "2026-12-29T09:01:46-08:00",
+    "summary": "The SEC mandates real-time human oversight for high-frequency trading algorithms, marking a regulatory shift toward algorithmic autonomy limits.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC requires human oversight high-frequency trading algorithms 2026",
+    "source_count": 10,
+    "tags": "HFT regulation, SEC policy, AI oversight, financial compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
