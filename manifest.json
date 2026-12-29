@@ -34202,5 +34202,18 @@
     "source_count": 12,
     "tags": "AI policy, Washington DC, lobbying reform, national security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2622,
+    "topic": "Apple M-Series Chips Mandate Local LLMs for iOS 18",
+    "file": "html/article-2622-apple-m-series-chips-mandate-local-llms-for-ios-18-20261229-080140.html",
+    "timestamp": "20261229-080140",
+    "full_timestamp": "2026-12-29T08:01:40-08:00",
+    "summary": "Apple's M-Series chips now legally mandate local LLM inference on iOS 18, shifting from hardware-only specs to strict on-device AI requirements.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M-Series iOS 18 mandatory local LLM inference requirements 2026 latest",
+    "source_count": 10,
+    "tags": "Apple Silicon, On-Device AI, iOS 18, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
