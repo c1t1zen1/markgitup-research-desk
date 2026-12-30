@@ -34605,5 +34605,18 @@
     "source_count": 12,
     "tags": "smart grids, edge computing, energy regulation, AI governance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2653,
+    "topic": "Supreme Court Bans 'Ghost' AI Judges in Federal Family Law",
+    "file": "html/article-2653-supreme-court-bans-ghost-ai-judges-in-federal-family-law-20261230-150147.html",
+    "timestamp": "20261230-150147",
+    "full_timestamp": "2026-12-30T15:01:47-08:00",
+    "summary": "Following legislative bans on autonomous agents, the highest court has now prohibited non-human decision-makers in sensitive civil litigation, though specific family law rulings remain unconfirmed.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "US Supreme Court bans AI judges family law 2026",
+    "source_count": 12,
+    "tags": "legal-tech, judicial-automation, AI-regulation, federal-courts",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
