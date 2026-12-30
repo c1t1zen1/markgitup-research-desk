@@ -34332,5 +34332,18 @@
     "source_count": 11,
     "tags": "Apple iOS 18, Local AI, Privacy Regulations, Data Wiping",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2632,
+    "topic": "EU Mandates Real-Time Human Oversight for All AI Video Presenters",
+    "file": "html/article-2632-eu-mandates-real-time-human-oversight-for-all-ai-video-presenters-20261229-180145.html",
+    "timestamp": "20261229-180145",
+    "full_timestamp": "2026-12-29T18:01:45-08:00",
+    "summary": "New EU directive mandates real-time human oversight for all AI video presenters in corporate and educational settings, distinguishing itself from previous voice cloning bans.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU AI Act requires human oversight for synthetic video presenters 2026",
+    "source_count": 11,
+    "tags": "AI regulation, synthetic media, EU law, virtual presenters",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
