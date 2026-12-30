@@ -34358,5 +34358,18 @@
     "source_count": 10,
     "tags": "supply-chain-automation, AI-compliance, corporate-governance, ghost-agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2634,
+    "topic": "SEC Approves First Mandatory 'Human-in-the-Loop' for Automated Earnings Calls",
+    "file": "html/article-2634-sec-approves-first-mandatory-human-in-the-loop-for-automated-earnings-ca-20261229-200142.html",
+    "timestamp": "20261229-200142",
+    "full_timestamp": "2026-12-29T20:01:42-08:00",
+    "summary": "Following a 2025 pilot, regulators now enforce real-time human verification before any AI-generated financial narrative reaches public markets.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC rule mandatory human oversight automated earnings calls 2026",
+    "source_count": 10,
+    "tags": "Financial Regulation, Generative AI, SEC Mandate, Earnings Calls",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
