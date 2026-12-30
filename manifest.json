@@ -34384,5 +34384,18 @@
     "source_count": 10,
     "tags": "US Elections, AI Regulation, Campaign Finance, Media Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2636,
+    "topic": "Fed Mandates Real-Time Circuit Breakers for AI-Driven Quantitative Trading",
+    "file": "html/article-2636-fed-mandates-real-time-circuit-breakers-for-ai-driven-quantitative-tradi-20261229-220140.html",
+    "timestamp": "20261229-220140",
+    "full_timestamp": "2026-12-29T22:01:40-08:00",
+    "summary": "The Federal Reserve has mandated real-time circuit breakers for AI-driven quant trading, requiring immediate human intervention when volatility thresholds are breached.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "Federal Reserve rules AI trading algorithms circuit breakers 2026",
+    "source_count": 12,
+    "tags": "Quantitative Trading, AI Regulation, Financial Policy, Circuit Breakers",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
