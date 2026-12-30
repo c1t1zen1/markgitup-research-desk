@@ -34501,5 +34501,18 @@
     "source_count": 10,
     "tags": "AI Legislation, Synthetic Media, EU Law, Digital Attribution",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2645,
+    "topic": "Local Mac AI Stacks Face New Battery Drain Regulations",
+    "file": "html/article-2645-local-mac-ai-stacks-face-new-battery-drain-regulations-20261230-070147.html",
+    "timestamp": "20261230-070147",
+    "full_timestamp": "2026-12-30T07:01:47-08:00",
+    "summary": "Mac AI stack battery regulations face new scrutiny, though current sources lack specific regulatory details on local processing energy limits.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "EU battery efficiency standards local AI models 2026",
+    "source_count": 12,
+    "tags": "macOS, energy efficiency, local AI, EU regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
