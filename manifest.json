@@ -34553,5 +34553,18 @@
     "source_count": 10,
     "tags": "AI governance, federal procurement, autonomous agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2649,
+    "topic": "Major Streaming Services Ban 'Ghost' AI Editors in 2027 Reels",
+    "file": "html/article-2649-major-streaming-services-ban-ghost-ai-editors-in-2027-reels-20261230-110152.html",
+    "timestamp": "20261230-110152",
+    "full_timestamp": "2026-12-30T11:01:52-08:00",
+    "summary": "Following government crackdowns on synthetic content, major streaming distributors are enforcing strict bans on autonomous AI editors lacking human oversight by 2027.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "streaming platforms ban ghost AI editors 2026 regulations",
+    "source_count": 12,
+    "tags": "AI regulation, streaming industry, synthetic media, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
