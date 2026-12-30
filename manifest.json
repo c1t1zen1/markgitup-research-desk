@@ -34319,5 +34319,18 @@
     "source_count": 11,
     "tags": "legal-tech, AI regulation, litigation, discovery",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2631,
+    "topic": "Apple Enforces Strict Local Data Wiping for Privacy-First AI Models",
+    "file": "html/article-2631-apple-enforces-strict-local-data-wiping-for-privacy-first-ai-models-20261229-170141.html",
+    "timestamp": "20261229-170141",
+    "full_timestamp": "2026-12-29T17:01:41-08:00",
+    "summary": "Apple mandates strict local data wiping for AI models to ensure no persistent footprints remain on Mac devices.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Apple iOS 18 mandatory local data wipe privacy first AI models 2026",
+    "source_count": 11,
+    "tags": "Apple iOS 18, Local AI, Privacy Regulations, Data Wiping",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
