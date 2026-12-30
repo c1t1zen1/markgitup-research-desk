@@ -34475,5 +34475,18 @@
     "source_count": 10,
     "tags": "entertainment law, AI rights, Hollywood regulation, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2643,
+    "topic": "Fed Slams Crypto Bots: 'Unprecedented Volatility' from Unregulated AI Traders",
+    "file": "html/article-2643-fed-slams-crypto-bots-unprecedented-volatility-from-unregulated-ai-trade-20261230-050150.html",
+    "timestamp": "20261230-050150",
+    "full_timestamp": "2026-12-30T05:01:50-08:00",
+    "summary": "The Federal Reserve has raised concerns about market stability caused by unregulated AI trading bots, citing unprecedented volatility as a primary risk to financial systems.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "Federal Reserve warning unregulated AI crypto trading bots volatility 2026",
+    "source_count": 12,
+    "tags": "Central Banking, Crypto Regulation, AI Trading, Market Stability",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
