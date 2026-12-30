@@ -34397,5 +34397,18 @@
     "source_count": 12,
     "tags": "Quantitative Trading, AI Regulation, Financial Policy, Circuit Breakers",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2637,
+    "topic": "US Courts Order Real-Time Watermarking for All AI Election Ads",
+    "file": "html/article-2637-us-courts-order-real-time-watermarking-for-all-ai-election-ads-20261229-230146.html",
+    "timestamp": "20261229-230146",
+    "full_timestamp": "2026-12-29T23:01:46-08:00",
+    "summary": "Federal judges mandate real-time cryptographic watermarks for AI election ads under FCC rules to verify content provenance and distinguish synthetic messaging from human-created content.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "US courts mandate real-time watermarks for AI generated election ads 2026",
+    "source_count": 10,
+    "tags": "election integrity, AI regulation, media transparency, digital forensics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
