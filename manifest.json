@@ -34540,5 +34540,18 @@
     "source_count": 10,
     "tags": "entertainment law, deepfakes, Bollywood, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2648,
+    "topic": "Nvidia Bans 'Ghost' AI Agents in US Govt Contracts",
+    "file": "html/article-2648-nvidia-bans-ghost-ai-agents-in-us-govt-contracts-20261230-100145.html",
+    "timestamp": "20261230-100145",
+    "full_timestamp": "2026-12-30T10:01:45-08:00",
+    "summary": "Nvidia faces new scrutiny regarding AI agent deployment in US intelligence contracts, though official corporate communications do not confirm specific hardware-level bans on autonomous systems.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "Nvidia prohibits ghost AI agents federal government contracts 2026",
+    "source_count": 10,
+    "tags": "AI governance, federal procurement, autonomous agents",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
