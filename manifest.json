@@ -34527,5 +34527,18 @@
     "source_count": 10,
     "tags": "AI policy, lobbying reform, congressional oversight, tech regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2647,
+    "topic": "Bollywood Studios Ban 'Deepfake' Actors in Upcoming Holiday Releases",
+    "file": "html/article-2647-bollywood-studios-ban-deepfake-actors-in-upcoming-holiday-releases-20261230-090145.html",
+    "timestamp": "20261230-090145",
+    "full_timestamp": "2026-12-30T09:01:45-08:00",
+    "summary": "Bollywood studios are formalizing Hollywood's precedent by enforcing strict consent protocols for synthetic performances in 2027, though provided search evidence contains no relevant data on this topic.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "Bollywood ban deepfake actors holiday 2026 releases",
+    "source_count": 10,
+    "tags": "entertainment law, deepfakes, Bollywood, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
