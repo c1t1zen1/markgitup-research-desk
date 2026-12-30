@@ -34514,5 +34514,18 @@
     "source_count": 12,
     "tags": "macOS, energy efficiency, local AI, EU regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2646,
+    "topic": "Senate Passes Bill Requiring AI Lobbyists to File Mandatory Conflict Disclosures",
+    "file": "html/article-2646-senate-passes-bill-requiring-ai-lobbyists-to-file-mandatory-conflict-dis-20261230-080152.html",
+    "timestamp": "20261230-080152",
+    "full_timestamp": "2026-12-30T08:01:52-08:00",
+    "summary": "Senate passes bill mandating AI lobbyists file conflict disclosures, marking a regulatory shift toward algorithmic transparency in lobbying ethics and data sourcing.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate bill AI lobbyists conflict of interest disclosure requirements 2026",
+    "source_count": 10,
+    "tags": "AI policy, lobbying reform, congressional oversight, tech regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
