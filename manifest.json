@@ -34579,5 +34579,18 @@
     "source_count": 10,
     "tags": "AI regulation, voice synthesis, EU law, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2651,
+    "topic": "FBI Unveils New Algorithmic Deepfake Detection Kit for Social Media",
+    "file": "html/article-2651-fbi-unveils-new-algorithmic-deepfake-detection-kit-for-social-media-20261230-130140.html",
+    "timestamp": "20261230-130140",
+    "full_timestamp": "2026-12-30T13:01:40-08:00",
+    "summary": "The FBI has introduced a specialized, open-source detection framework to identify generative video fakes on social media, marking a strategic shift toward proactive technical enforcement.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "FBI releases new algorithmic deepfake detection tool social media 2026",
+    "source_count": 10,
+    "tags": "AI regulation, deepfakes, law enforcement, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
