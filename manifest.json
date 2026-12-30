@@ -34345,5 +34345,18 @@
     "source_count": 11,
     "tags": "AI regulation, synthetic media, EU law, virtual presenters",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2633,
+    "topic": "Regulatory Crackdown on 'Ghost' AI Agents in Corporate Supply Chains",
+    "file": "html/article-2633-regulatory-crackdown-on-ghost-ai-agents-in-corporate-supply-chains-20261229-190220.html",
+    "timestamp": "20261229-190220",
+    "full_timestamp": "2026-12-29T19:02:20-08:00",
+    "summary": "Emerging regulatory frameworks threaten untraceable autonomous agents in corporate supply chains, shifting focus from consumer bans to B2B logistics oversight amid geopolitical tensions.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "new regulations ghost AI agents corporate supply chain 2026",
+    "source_count": 10,
+    "tags": "supply-chain-automation, AI-compliance, corporate-governance, ghost-agents",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
