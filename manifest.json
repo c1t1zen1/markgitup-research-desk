@@ -34488,5 +34488,18 @@
     "source_count": 12,
     "tags": "Central Banking, Crypto Regulation, AI Trading, Market Stability",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2644,
+    "topic": "Global AI Act Mandates 'Digital Human' Attribution for All Synthetic Media",
+    "file": "html/article-2644-global-ai-act-mandates-digital-human-attribution-for-all-synthetic-media-20261230-060134.html",
+    "timestamp": "20261230-060134",
+    "full_timestamp": "2026-12-30T06:01:34-08:00",
+    "summary": "New global AI mandates require explicit 'digital human' attribution for synthetic media, marking a shift from watermarking to identity-based enforcement frameworks.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU AI Act Digital Human Attribution synthetic media requirements 2026",
+    "source_count": 10,
+    "tags": "AI Legislation, Synthetic Media, EU Law, Digital Attribution",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
