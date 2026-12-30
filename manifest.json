@@ -34592,5 +34592,18 @@
     "source_count": 10,
     "tags": "AI regulation, deepfakes, law enforcement, synthetic media",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2652,
+    "topic": "Smart Grids Mandate Localized AI Decision-Making to Cut Latency",
+    "file": "html/article-2652-smart-grids-mandate-localized-ai-decision-making-to-cut-latency-20261230-140149.html",
+    "timestamp": "20261230-140149",
+    "full_timestamp": "2026-12-30T14:01:49-08:00",
+    "summary": "Regulators mandate local AI processing for smart grids to prevent latency failures during peak demand, shifting decision-making away from centralized cloud models.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "utility companies enforce localized AI decision making smart grid 2026",
+    "source_count": 12,
+    "tags": "smart grids, edge computing, energy regulation, AI governance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
