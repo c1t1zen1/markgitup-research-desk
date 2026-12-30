@@ -34566,5 +34566,18 @@
     "source_count": 12,
     "tags": "AI regulation, streaming industry, synthetic media, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2650,
+    "topic": "New EU Directive Bans AI Voice Cloning Without Explicit Consent",
+    "file": "html/article-2650-new-eu-directive-bans-ai-voice-cloning-without-explicit-consent-20261230-120146.html",
+    "timestamp": "20261230-120146",
+    "full_timestamp": "2026-12-30T12:01:46-08:00",
+    "summary": "New EU Directive bans AI voice cloning without explicit consent, distinguishing itself from broader video watermarking mandates.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "EU new directive bans AI voice cloning without consent 2026",
+    "source_count": 10,
+    "tags": "AI regulation, voice synthesis, EU law, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
