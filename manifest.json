@@ -34722,5 +34722,18 @@
     "source_count": 10,
     "tags": "Hollywood, Casting Rights, Deepfakes, Entertainment Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2662,
+    "topic": "FBI Seeks Warrants for 'Ghost' AI Surveillance in Private Homes",
+    "file": "html/article-2662-fbi-seeks-warrants-for-ghost-ai-surveillance-in-private-homes-20261231-000143.html",
+    "timestamp": "20261231-000143",
+    "full_timestamp": "2026-12-31T00:01:43-08:00",
+    "summary": "The FBI's mission to protect the American people and uphold the Constitution remains its core function, though recent reports suggest a potential expansion into undetectable AI agents for monitoring private homes without traditional court oversight.",
+    "original_topic": "AI in US Intelligence & Surveillance",
+    "search_query": "FBI request warrants Ghost AI surveillance private residences 2026",
+    "source_count": 10,
+    "tags": "AI surveillance, privacy laws, intelligence agency, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
