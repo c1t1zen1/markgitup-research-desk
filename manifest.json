@@ -34709,5 +34709,18 @@
     "source_count": 12,
     "tags": "Apple Silicon, On-Device AI, Privacy Regulations, M-Series Chips",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2661,
+    "topic": "Hollywood Unveils 'Human-Only' Casting Mandate for 2027 Blockbusters",
+    "file": "html/article-2661-hollywood-unveils-human-only-casting-mandate-for-2027-blockbusters-20261230-230149.html",
+    "timestamp": "20261230-230149",
+    "full_timestamp": "2026-12-30T23:01:49-08:00",
+    "summary": "Hollywood announces a 2027 mandate prohibiting AI-generated doubles for major blockbusters, shifting industry standards from tool bans to specific casting restrictions.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "2027 Hollywood casting mandate human only actors no AI 2026 latest",
+    "source_count": 10,
+    "tags": "Hollywood, Casting Rights, Deepfakes, Entertainment Law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
