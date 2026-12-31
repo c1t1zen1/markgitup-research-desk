@@ -34618,5 +34618,18 @@
     "source_count": 12,
     "tags": "legal-tech, judicial-automation, AI-regulation, federal-courts",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2654,
+    "topic": "SEC Files First Major Lawsuit Against Algorithmic Collusion in Forex Markets",
+    "file": "html/article-2654-sec-files-first-major-lawsuit-against-algorithmic-collusion-in-forex-mar-20261230-160142.html",
+    "timestamp": "20261230-160142",
+    "full_timestamp": "2026-12-30T16:01:42-08:00",
+    "summary": "The SEC's regulatory stance is shifting toward active prosecution of coordinated AI trading strategies, though current evidence only confirms the agency's general authority to bring civil actions and oversee securities markets.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "SEC lawsuit algorithmic collusion forex trading 2026",
+    "source_count": 10,
+    "tags": "regulatory enforcement, fintech compliance, AI governance, market manipulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
