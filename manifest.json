@@ -34735,5 +34735,18 @@
     "source_count": 10,
     "tags": "AI surveillance, privacy laws, intelligence agency, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2663,
+    "topic": "Fed Reshuffles Crypto Reserve Strategy Amid Ghost AI Audit",
+    "file": "html/article-2663-fed-reshuffles-crypto-reserve-strategy-amid-ghost-ai-audit-20261231-010151.html",
+    "timestamp": "20261231-010151",
+    "full_timestamp": "2026-12-31T01:01:51-08:00",
+    "summary": "The Federal Reserve is shifting from passive holding to active management of its digital asset reserves, introducing unprecedented real-time risk modeling that triggers immediate regulatory scrutiny.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "Federal Reserve new crypto reserve policy ghost AI audit 2026",
+    "source_count": 12,
+    "tags": "Central Banking, Crypto Regulation, AI Risk, Digital Assets",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
