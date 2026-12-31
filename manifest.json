@@ -34657,5 +34657,18 @@
     "source_count": 10,
     "tags": "Hedge Funds, AI Regulation, Market Manipulation, Algorithmic Trading",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2657,
+    "topic": "Global AI Video Act Bans 'Ghost' Editors in Real-Time Social Feeds",
+    "file": "html/article-2657-global-ai-video-act-bans-ghost-editors-in-real-time-social-feeds-20261230-190245.html",
+    "timestamp": "20261230-190245",
+    "full_timestamp": "2026-12-30T19:02:45-08:00",
+    "summary": "No evidence supports a global ban on 'ghost' AI editors; provided sources are unrelated dictionaries and news aggregators.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "new EU directive bans ghost AI editors real-time social feeds 2026",
+    "source_count": 10,
+    "tags": "AI regulation, synthetic media, video editing, EU policy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
