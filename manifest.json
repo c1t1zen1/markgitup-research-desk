@@ -34904,5 +34904,18 @@
     "source_count": 10,
     "tags": "supply chain security, global regulation, autonomous agents, transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2676,
+    "topic": "Central Banks Introduce Real-Time Synthetic Identity Fraud Alerts",
+    "file": "html/article-2676-central-banks-introduce-real-time-synthetic-identity-fraud-alerts-20261231-150144.html",
+    "timestamp": "20261231-150144",
+    "full_timestamp": "2026-12-31T15:01:44-08:00",
+    "summary": "No evidence supports new central bank AI fraud alerts; provided sources are local credit unions and unrelated businesses in California.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "central banks real-time synthetic identity fraud alerts 2026",
+    "source_count": 10,
+    "tags": "financial regulation, fraud prevention, synthetic identity, banking tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
