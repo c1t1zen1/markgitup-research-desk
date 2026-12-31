@@ -34696,5 +34696,18 @@
     "source_count": 10,
     "tags": "AI regulation, streaming services, deepfakes, media ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2660,
+    "topic": "Apple Mandates Local AI Model Training for All M-Series Chips",
+    "file": "html/article-2660-apple-mandates-local-ai-model-training-for-all-m-series-chips-20261230-220136.html",
+    "timestamp": "20261230-220136",
+    "full_timestamp": "2026-12-30T22:01:36-08:00",
+    "summary": "Unverified claims suggest Apple mandates local AI model training on M-series chips to address privacy concerns, though no official regulatory documents confirm this policy.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple Silicon M-series chips mandatory local AI training 2026",
+    "source_count": 12,
+    "tags": "Apple Silicon, On-Device AI, Privacy Regulations, M-Series Chips",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
