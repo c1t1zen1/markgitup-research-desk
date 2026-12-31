@@ -34774,5 +34774,18 @@
     "source_count": 11,
     "tags": "US Elections, AI Regulation, Campaign Finance, Legislative News",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2666,
+    "topic": "Local LLMs Hit Wall: Mac Users Face New Privacy Tax",
+    "file": "html/article-2666-local-llms-hit-wall-mac-users-face-new-privacy-tax-20261231-040149.html",
+    "timestamp": "20261231-040149",
+    "full_timestamp": "2026-12-31T04:01:49-08:00",
+    "summary": "Mac users face a new privacy cost as local LLMs gain traction without vendor-approved cloud fallbacks.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "Mac privacy tax local LLM inference 2026",
+    "source_count": 12,
+    "tags": "local llm, macos privacy, edge computing regulation, data sovereignty",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
