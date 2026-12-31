@@ -34644,5 +34644,18 @@
     "source_count": 10,
     "tags": "hardware reliability, Apple silicon, AI inference, thermal management",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2656,
+    "topic": "SEC Charges Hedge Fund for 'Ghost' AI Trading Backdoors",
+    "file": "html/article-2656-sec-charges-hedge-fund-for-ghost-ai-trading-backdoors-20261230-180147.html",
+    "timestamp": "20261230-180147",
+    "full_timestamp": "2026-12-30T18:01:47-08:00",
+    "summary": "The SEC has taken its first enforcement action against undisclosed autonomous AI agents manipulating real-time market data in hedge fund trading algorithms.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC charges hedge fund ghost AI trading backdoors 2026",
+    "source_count": 10,
+    "tags": "Hedge Funds, AI Regulation, Market Manipulation, Algorithmic Trading",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
