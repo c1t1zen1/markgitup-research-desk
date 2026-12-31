@@ -34787,5 +34787,18 @@
     "source_count": 12,
     "tags": "local llm, macos privacy, edge computing regulation, data sovereignty",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2667,
+    "topic": "New EU Law Requires AI Candidates to Disclose Synthetic Identities Before Voting",
+    "file": "html/article-2667-new-eu-law-requires-ai-candidates-to-disclose-synthetic-identities-befor-20261231-060147.html",
+    "timestamp": "20261231-060147",
+    "full_timestamp": "2026-12-31T06:01:47-08:00",
+    "summary": "New EU legislative framework mandates that any candidate using AI-generated identities must disclose their synthetic nature before participating in electoral processes.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "EU law AI candidates disclose synthetic identity voting rights 2026",
+    "source_count": 10,
+    "tags": "AI Candidates, Synthetic Identity, EU Elections, Voting Rights",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
