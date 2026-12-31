@@ -34670,5 +34670,18 @@
     "source_count": 10,
     "tags": "AI regulation, synthetic media, video editing, EU policy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2658,
+    "topic": "US Courts Halt AI-Generated Election Ads Pending Fact-Check",
+    "file": "html/article-2658-us-courts-halt-ai-generated-election-ads-pending-fact-check-20261230-200141.html",
+    "timestamp": "20261230-200141",
+    "full_timestamp": "2026-12-30T20:01:41-08:00",
+    "summary": "Federal judges have temporarily blocked AI-generated election ads pending third-party authenticity verification, marking a procedural shift in election integrity enforcement.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "US courts halt AI election ads pending fact check 2026",
+    "source_count": 11,
+    "tags": "elections, AI regulation, misinformation, legal precedent",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
