@@ -34852,5 +34852,18 @@
     "source_count": 10,
     "tags": "macos, local ai, privacy sandbox, ios 18",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2672,
+    "topic": "FDA Approves First AI-Powered Psychiatric Treatment Plan for Depression",
+    "file": "html/article-2672-fda-approves-first-ai-powered-psychiatric-treatment-plan-for-depression-20261231-110141.html",
+    "timestamp": "20261231-110141",
+    "full_timestamp": "2026-12-31T11:01:41-08:00",
+    "summary": "The FDA's regulatory framework now includes guidance for prescription drug apps and software, marking a significant step toward validating algorithmic therapy protocols for clinical use in the US.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves first AI treatment plan depression 2026",
+    "source_count": 7,
+    "tags": "AI healthcare, mental health, FDA approval, digital therapeutics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
