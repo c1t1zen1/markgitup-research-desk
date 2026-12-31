@@ -34891,5 +34891,18 @@
     "source_count": 10,
     "tags": "AI Policy, Lobbying Reform, Washington D.C., Synthetic Entities",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2675,
+    "topic": "Global AI Council Bans Undisclosed 'Ghost' Agents in Cross-Border Supply Chains",
+    "file": "html/article-2675-global-ai-council-bans-undisclosed-ghost-agents-in-cross-border-supply-c-20261231-140134.html",
+    "timestamp": "20261231-140134",
+    "full_timestamp": "2026-12-31T14:01:34-08:00",
+    "summary": "International trade bodies are drafting rules to ban undisclosed autonomous AI code agents that manipulate cross-border supply chains without human oversight.",
+    "original_topic": "Autonomous AI Code Agents",
+    "search_query": "global ban undisclosed ghost ai agents supply chains 2026",
+    "source_count": 10,
+    "tags": "supply chain security, global regulation, autonomous agents, transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
