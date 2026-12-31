@@ -34826,5 +34826,18 @@
     "source_count": 11,
     "tags": "AI regulation, synthetic media, copyright law, compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2670,
+    "topic": "US Courts Ban 'Ghost' AI Drafting in Federal Family Law",
+    "file": "html/article-2670-us-courts-ban-ghost-ai-drafting-in-federal-family-law-20261231-090219.html",
+    "timestamp": "20261231-090219",
+    "full_timestamp": "2026-12-31T09:02:19-08:00",
+    "summary": "Federal district courts now prohibit generative AI from drafting legal motions without human oversight following a recent Supreme Court ruling on 'Ghost' AI judges.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "US courts ban ghost AI drafting federal family law 2026",
+    "source_count": 10,
+    "tags": "legal-tech, ai-regulation, family-law, judicial-integrity",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
