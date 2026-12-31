@@ -34683,5 +34683,18 @@
     "source_count": 11,
     "tags": "elections, AI regulation, misinformation, legal precedent",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2659,
+    "topic": "Netflix Bans 'Ghost' AI Editors for 2027 Holiday Season Reels",
+    "file": "html/article-2659-netflix-bans-ghost-ai-editors-for-2027-holiday-season-reels-20261230-210137.html",
+    "timestamp": "20261230-210137",
+    "full_timestamp": "2026-12-30T21:01:37-08:00",
+    "summary": "Regulatory pressure prompts Netflix to exclude non-consensual synthetic editors from high-profile holiday content by 2027.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix bans ghost AI editors 2027 holiday season reels production 2026 latest",
+    "source_count": 10,
+    "tags": "AI regulation, streaming services, deepfakes, media ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
