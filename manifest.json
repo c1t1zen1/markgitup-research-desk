@@ -34761,5 +34761,18 @@
     "source_count": 10,
     "tags": "AI regulation, enterprise software, transparency, autonomous agents",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2665,
+    "topic": "US Senate Passes Strict AI Disclosure Rules for Campaign Finance",
+    "file": "html/article-2665-us-senate-passes-strict-ai-disclosure-rules-for-campaign-finance-20261231-030138.html",
+    "timestamp": "20261231-030138",
+    "full_timestamp": "2026-12-31T03:01:38-08:00",
+    "summary": "The US Senate has advanced legislation mandating transparency for AI-generated content in political fundraising, marking a shift from bans on detection tools toward disclosure requirements.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US Senate bill AI disclosure campaign finance 2026",
+    "source_count": 11,
+    "tags": "US Elections, AI Regulation, Campaign Finance, Legislative News",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
