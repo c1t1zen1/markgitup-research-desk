@@ -34865,5 +34865,18 @@
     "source_count": 7,
     "tags": "AI healthcare, mental health, FDA approval, digital therapeutics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2673,
+    "topic": "Streaming Services Mandate 'Human-Verified' Credits for All 2027 AI Content",
+    "file": "html/article-2673-streaming-services-mandate-human-verified-credits-for-all-2027-ai-conten-20261231-120153.html",
+    "timestamp": "20261231-120153",
+    "full_timestamp": "2026-12-31T12:01:53-08:00",
+    "summary": "By 2027, streaming platforms are enforcing mandatory metadata labeling requiring creators to explicitly certify non-AI involvement in every frame for compliance.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "streaming platforms human verified credits AI content 2026 latest",
+    "source_count": 10,
+    "tags": "content regulation, streaming industry, synthetic media, copyright law",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
