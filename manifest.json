@@ -34813,5 +34813,18 @@
     "source_count": 7,
     "tags": "Apple Silicon, Privacy Regulations, AI Hardware, Consumer Tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2669,
+    "topic": "Regulators Crack Down on 'Ghost' AI Watermarking Violations in 2026",
+    "file": "html/article-2669-regulators-crack-down-on-ghost-ai-watermarking-violations-in-2026-20261231-080153.html",
+    "timestamp": "20261231-080153",
+    "full_timestamp": "2026-12-31T08:01:53-08:00",
+    "summary": "In 2026, federal regulators are enforcing mandatory synthetic media watermarks on all video outputs, targeting companies that fail to comply with new enforcement actions rather than just banning specific platforms.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "regulators crack down ghost AI watermarking violations 2026 news",
+    "source_count": 11,
+    "tags": "AI regulation, synthetic media, copyright law, compliance",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
