@@ -34800,5 +34800,18 @@
     "source_count": 10,
     "tags": "AI Candidates, Synthetic Identity, EU Elections, Voting Rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2668,
+    "topic": "Apple Unveils 'Ghost' AI Chip: No Onboard Model Training Allowed",
+    "file": "html/article-2668-apple-unveils-ghost-ai-chip-no-onboard-model-training-allowed-20261231-070139.html",
+    "timestamp": "20261231-070139",
+    "full_timestamp": "2026-12-31T07:01:39-08:00",
+    "summary": "Apple's new silicon mandates a regulatory ban on local AI model training, prioritizing cloud-based inference over onboard learning to enhance privacy and security.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M-series AI chip no onboard model training 2026",
+    "source_count": 7,
+    "tags": "Apple Silicon, Privacy Regulations, AI Hardware, Consumer Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
