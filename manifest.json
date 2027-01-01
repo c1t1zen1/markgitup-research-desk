@@ -35151,5 +35151,18 @@
     "source_count": 12,
     "tags": "AI Health, Mental Health, FDA Approval, Alzheimer's Research",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2695,
+    "topic": "Apple Introduces 'Neural Shield' to Block Deepfake Voice Cloning on M4 Chips",
+    "file": "html/article-2695-apple-introduces-neural-shield-to-block-deepfake-voice-cloning-on-m4-chi-20270101-100142.html",
+    "timestamp": "20270101-100142",
+    "full_timestamp": "2027-01-01T10:01:42-08:00",
+    "summary": "Apple's M4 chips now include a hardware-level 'Neural Shield' to block unauthorized AI voice cloning locally.",
+    "original_topic": "AI Development Tools for Apple Silicon",
+    "search_query": "Apple M4 chip Neural Shield deepfake voice cloning security 2027",
+    "source_count": 10,
+    "tags": "Apple Silicon, Deepfakes, Voice Cloning, Hardware Security",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
