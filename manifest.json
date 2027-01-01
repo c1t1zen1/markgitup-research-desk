@@ -35112,5 +35112,18 @@
     "source_count": 10,
     "tags": "Regulatory Compliance, Financial Reporting, Generative AI, SEC Enforcement",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2692,
+    "topic": "US Courts Halt 'Ghost' AI Ad Spend in 2027 Election Cycle",
+    "file": "html/article-2692-us-courts-halt-ghost-ai-ad-spend-in-2027-election-cycle-20270101-070141.html",
+    "timestamp": "20270101-070141",
+    "full_timestamp": "2027-01-01T07:01:41-08:00",
+    "summary": "In the 2027 US election cycle, federal judges issued nationwide injunctions halting political campaigns from using undisclosed AI tools for micro-targeted advertising.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "US courts halt undisclosed AI ad spend 2027 elections",
+    "source_count": 11,
+    "tags": "election integrity, AI regulation, digital advertising, legal rulings",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
