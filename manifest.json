@@ -34943,5 +34943,18 @@
     "source_count": 10,
     "tags": "NSA, Ghost AI, Surveillance, Cybersecurity",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2679,
+    "topic": "Major Streaming Service Bans Undisclosed AI Voice Cloning in 2027",
+    "file": "html/article-2679-major-streaming-service-bans-undisclosed-ai-voice-cloning-in-2027-20261231-180142.html",
+    "timestamp": "20261231-180142",
+    "full_timestamp": "2026-12-31T18:01:42-08:00",
+    "summary": "In 2027, a major streaming service bans undisclosed AI voice cloning to combat identity theft in entertainment, marking a regulatory crackdown on synthetic audio.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "streaming service bans undisclosed AI voice cloning 2027 2026 latest",
+    "source_count": 10,
+    "tags": "AI regulation, streaming industry, synthetic media, voice cloning",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
