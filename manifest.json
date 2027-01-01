@@ -34995,5 +34995,18 @@
     "source_count": 10,
     "tags": "AI film, synthetic identity, Hollywood regulation, actor rights",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2683,
+    "topic": "MacOS 18 Launches 'Circuit Breaker' to Halt Local AI Hallucinations",
+    "file": "html/article-2683-macos-18-launches-circuit-breaker-to-halt-local-ai-hallucinations-20261231-220149.html",
+    "timestamp": "20261231-220149",
+    "full_timestamp": "2026-12-31T22:01:49-08:00",
+    "summary": "MacOS 18 launches 'Circuit Breaker' to halt local AI hallucinations by rewriting outputs when confidence thresholds breach, a distinct shift from prior privacy-focused sandboxing.",
+    "original_topic": "Privacy-First Local AI on Mac",
+    "search_query": "MacOS 18 Circuit Breaker local AI hallucination safety features 2026 latest",
+    "source_count": 10,
+    "tags": "Local AI, macOS 18, Hallucinations, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
