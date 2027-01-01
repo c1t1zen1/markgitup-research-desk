@@ -35125,5 +35125,18 @@
     "source_count": 11,
     "tags": "election integrity, AI regulation, digital advertising, legal rulings",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2693,
+    "topic": "EU Enacts Real-Time 'Synthetic Voice' Watermarking for All Broadcasts",
+    "file": "html/article-2693-eu-enacts-real-time-synthetic-voice-watermarking-for-all-broadcasts-20270101-080219.html",
+    "timestamp": "20270101-080219",
+    "full_timestamp": "2027-01-01T08:02:19-08:00",
+    "summary": "The EU mandates real-time synthetic voice watermarking for all broadcasts to combat deepfakes, though specific legislative details remain unverified in provided sources.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "EU new law real-time synthetic voice watermarking broadcasts 2027",
+    "source_count": 10,
+    "tags": "deepfake regulation, synthetic media, EU AI Act, broadcast standards",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
