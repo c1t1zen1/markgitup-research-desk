@@ -35203,5 +35203,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI ethics, market manipulation, SEC action",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2699,
+    "topic": "Netflix Banned 'Uncanny Valley' AI Actors from Prime-Time Dramas",
+    "file": "html/article-2699-netflix-banned-uncanny-valley-ai-actors-from-prime-time-dramas-20270101-140144.html",
+    "timestamp": "20270101-140144",
+    "full_timestamp": "2027-01-01T14:01:44-08:00",
+    "summary": "Netflix enforces strict ethical guidelines requiring human performance verification for all leading roles in major productions to avoid 'Uncanny Valley' AI actors.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Netflix AI actor ban uncanny valley 2027 prime time",
+    "source_count": 10,
+    "tags": "AI regulation, streaming industry, deepfakes, entertainment ethics",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
