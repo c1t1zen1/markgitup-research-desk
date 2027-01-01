@@ -35099,5 +35099,18 @@
     "source_count": 10,
     "tags": "social media, AI regulation, influencer marketing, digital ethics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2691,
+    "topic": "SEC Unlocks 'Ghost' Algorithm Audit for Q1 2027 Earnings Calls",
+    "file": "html/article-2691-sec-unlocks-ghost-algorithm-audit-for-q1-2027-earnings-calls-20270101-060218.html",
+    "timestamp": "20270101-060218",
+    "full_timestamp": "2027-01-01T06:02:18-08:00",
+    "summary": "Regulators are shifting from banning algorithmic disclosures to enforcing mandatory transparency in financial reporting, creating a new enforcement phase for Q1 2027 earnings calls.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC mandates real-time audit of undisclosed AI agents in earnings calls 2027",
+    "source_count": 10,
+    "tags": "Regulatory Compliance, Financial Reporting, Generative AI, SEC Enforcement",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
