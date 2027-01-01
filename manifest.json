@@ -34917,5 +34917,18 @@
     "source_count": 10,
     "tags": "financial regulation, fraud prevention, synthetic identity, banking tech",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2677,
+    "topic": "Bar Associations Ban 'Ghost' Algorithms in Contract Negotiations",
+    "file": "html/article-2677-bar-associations-ban-ghost-algorithms-in-contract-negotiations-20261231-160239.html",
+    "timestamp": "20261231-160239",
+    "full_timestamp": "2026-12-31T16:02:39-08:00",
+    "summary": "Bar associations are increasingly banning 'ghost' algorithms in contract negotiations to preserve human agency and transparency in high-stakes commercial deals.",
+    "original_topic": "AI in Legal Systems & Law Practice",
+    "search_query": "law firms prohibit undisclosed AI agents contract negotiation 2026",
+    "source_count": 12,
+    "tags": "legal ethics, AI regulation, contract law, transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
