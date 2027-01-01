@@ -35164,5 +35164,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Deepfakes, Voice Cloning, Hardware Security",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2696,
+    "topic": "Apple Bans Local LLMs on M4 Chip Without Human Override",
+    "file": "html/article-2696-apple-bans-local-llms-on-m4-chip-without-human-override-20270101-110143.html",
+    "timestamp": "20270101-110143",
+    "full_timestamp": "2027-01-01T11:01:43-08:00",
+    "summary": "Apple's new hardware mandates require explicit human consent before local AI inference runs on M4 chips, marking a regulatory shift from voluntary software policies.",
+    "original_topic": "Local AI Tools & Stacks for macOS",
+    "search_query": "Apple M4 chip ban local LLM inference without human override 2027",
+    "source_count": 10,
+    "tags": "Apple Silicon, AI Regulation, Local Inference, M4 Chip",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
