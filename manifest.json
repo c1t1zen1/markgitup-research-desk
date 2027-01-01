@@ -35060,5 +35060,18 @@
     "source_count": 11,
     "tags": "AI regulation, financial markets, Fed policy, transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2688,
+    "topic": "Apple Silicon NPU Mandates Local LLM Inference Before Cloud Upload",
+    "file": "html/article-2688-apple-silicon-npu-mandates-local-llm-inference-before-cloud-upload-20270101-030155.html",
+    "timestamp": "20270101-030155",
+    "full_timestamp": "2027-01-01T03:01:55-08:00",
+    "summary": "Apple Silicon hardware mandates local LLM inference on Macs before any data leaves the ecosystem, forcing quantized models to run exclusively on-device.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "Apple Silicon NPU local LLM inference mandate 2027",
+    "source_count": 12,
+    "tags": "macOS security, Apple silicon, local LLMs, NPU optimization",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
