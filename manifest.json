@@ -35190,5 +35190,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, AI Regulation, Cloud Computing, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2698,
+    "topic": "SEC Slams 'Ghost' Algorithmic Trading as Unfair Market Manipulation",
+    "file": "html/article-2698-sec-slams-ghost-algorithmic-trading-as-unfair-market-manipulation-20270101-130142.html",
+    "timestamp": "20270101-130142",
+    "full_timestamp": "2027-01-01T13:01:42-08:00",
+    "summary": "The SEC classifies undisclosed AI-driven market ordering as a novel form of synthetic manipulation, mandating immediate disclosure protocols for institutional traders.",
+    "original_topic": "Generative AI for Financial Reporting",
+    "search_query": "SEC lawsuit ghost algorithmic trading manipulation 2027",
+    "source_count": 10,
+    "tags": "financial regulation, AI ethics, market manipulation, SEC action",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
