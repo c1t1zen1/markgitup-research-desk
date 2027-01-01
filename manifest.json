@@ -34956,5 +34956,18 @@
     "source_count": 10,
     "tags": "AI regulation, streaming industry, synthetic media, voice cloning",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2680,
+    "topic": "Netflix Mandates 'Human-in-the-Loop' for All AI-Generated Shorts",
+    "file": "html/article-2680-netflix-mandates-human-in-the-loop-for-all-ai-generated-shorts-20261231-190150.html",
+    "timestamp": "20261231-190150",
+    "full_timestamp": "2026-12-31T19:01:50-08:00",
+    "summary": "Netflix mandates human oversight for all AI-generated shorts, halting fully autonomous post-production pipelines and enforcing real-time editorial checks on content creation.",
+    "original_topic": "AI-Powered Video Editing & Post-Production",
+    "search_query": "Netflix 2026 human verification AI video content policy update",
+    "source_count": 11,
+    "tags": "streaming regulation, AI ethics, media production, 2026 tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
