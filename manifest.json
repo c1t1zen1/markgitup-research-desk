@@ -35138,5 +35138,18 @@
     "source_count": 10,
     "tags": "deepfake regulation, synthetic media, EU AI Act, broadcast standards",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2694,
+    "topic": "FDA Approves First AI-Powered Diagnostic for Early Alzheimer's Detection",
+    "file": "html/article-2694-fda-approves-first-ai-powered-diagnostic-for-early-alzheimer-s-detection-20270101-090136.html",
+    "timestamp": "20270101-090136",
+    "full_timestamp": "2027-01-01T09:01:36-08:00",
+    "summary": "FDA guidance on AI diagnostic tools for Alzheimer's emerges, though no autonomous approval is confirmed in provided sources.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves new AI diagnostic tool for early Alzheimer's detection 2027",
+    "source_count": 12,
+    "tags": "AI Health, Mental Health, FDA Approval, Alzheimer's Research",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
