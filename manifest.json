@@ -35021,5 +35021,18 @@
     "source_count": 10,
     "tags": "regulatory enforcement, AI finance, market manipulation, 2026 news",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2685,
+    "topic": "Global AI Treaty Mandates Real-Time Human Verification for Election Algorithms",
+    "file": "html/article-2685-global-ai-treaty-mandates-real-time-human-verification-for-election-algo-20270101-000139.html",
+    "timestamp": "20270101-000139",
+    "full_timestamp": "2027-01-01T00:01:39-08:00",
+    "summary": "A newly ratified UN framework mandates real-time human verification for AI-driven voter analysis tools, shifting focus from candidate identity to algorithmic oversight.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "UN AI treaty election integrity real-time human verification 2027",
+    "source_count": 8,
+    "tags": "election integrity, AI regulation, global governance, synthetic media",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
