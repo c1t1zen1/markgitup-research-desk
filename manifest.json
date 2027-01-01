@@ -35177,5 +35177,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, AI Regulation, Local Inference, M4 Chip",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2697,
+    "topic": "M4B Chips Force Cloud-Only Inference After Local Model Ban",
+    "file": "html/article-2697-m4b-chips-force-cloud-only-inference-after-local-model-ban-20270101-120235.html",
+    "timestamp": "20270101-120235",
+    "full_timestamp": "2027-01-01T12:02:35-08:00",
+    "summary": "M4B chips mandate local LLM inference; new regulation forces all devices to offload tasks entirely to secure Apple servers.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "Apple M4B chips cloud-only inference ban 2027",
+    "source_count": 10,
+    "tags": "Apple Silicon, AI Regulation, Cloud Computing, Privacy",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
