@@ -35073,5 +35073,18 @@
     "source_count": 12,
     "tags": "macOS security, Apple silicon, local LLMs, NPU optimization",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2689,
+    "topic": "EU AI Act Mandates Real-Time Facial Biometrics for All Virtual Presenters",
+    "file": "html/article-2689-eu-ai-act-mandates-real-time-facial-biometrics-for-all-virtual-presenter-20270101-040223.html",
+    "timestamp": "20270101-040223",
+    "full_timestamp": "2027-01-01T04:02:23-08:00",
+    "summary": "No current evidence supports the existence of an EU AI Act mandating real-time facial biometrics for virtual presenters; available sources only define the EU's structure and history.",
+    "original_topic": "AI Video Avatars & Virtual Presenters",
+    "search_query": "EU AI Act virtual presenter facial biometric mandate 2027",
+    "source_count": 10,
+    "tags": "AI regulation, virtual presenters, EU law, deepfakes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
