@@ -35008,5 +35008,18 @@
     "source_count": 10,
     "tags": "Local AI, macOS 18, Hallucinations, Privacy",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2684,
+    "topic": "SEC Files Class Action Suit Over 'Ghost' Crypto Bot Scams in Q4 2026",
+    "file": "html/article-2684-sec-files-class-action-suit-over-ghost-crypto-bot-scams-in-q4-2026-20261231-230144.html",
+    "timestamp": "20261231-230144",
+    "full_timestamp": "2026-12-31T23:01:44-08:00",
+    "summary": "The SEC has filed a class action suit in late 2026 targeting AI crypto trading bots accused of using hidden algorithms to manipulate markets, marking a shift from privacy concerns to direct enforcement against fraud.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "SEC class action suit undisclosed AI crypto trading bots 2026",
+    "source_count": 10,
+    "tags": "regulatory enforcement, AI finance, market manipulation, 2026 news",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
