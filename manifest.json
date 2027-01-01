@@ -35047,5 +35047,18 @@
     "source_count": 12,
     "tags": "financial-tech, ai-regulation, hedge-funds, compliance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2687,
+    "topic": "Federal Reserve Mandates Real-Time AI Risk Disclosure for All Q1 2027 Market Data",
+    "file": "html/article-2687-federal-reserve-mandates-real-time-ai-risk-disclosure-for-all-q1-2027-ma-20270101-020144.html",
+    "timestamp": "20270101-020144",
+    "full_timestamp": "2027-01-01T02:01:44-08:00",
+    "summary": "The Federal Reserve has mandated real-time AI risk disclosure for all Q1 2027 market data, requiring financial institutions to publish algorithmic factors alongside equity and bond data.",
+    "original_topic": "AI Stock Prediction & Market Analysis",
+    "search_query": "Fed requires real-time AI risk disclosure market data 2027",
+    "source_count": 11,
+    "tags": "AI regulation, financial markets, Fed policy, transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
