@@ -34982,5 +34982,18 @@
     "source_count": 12,
     "tags": "Smart Home Automation, AI Safety, Grid Outage, Domestic Robotics",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2682,
+    "topic": "Hollywood Unveils 'Ghost' Protocol: AI Actors Require Real-Time Consent",
+    "file": "html/article-2682-hollywood-unveils-ghost-protocol-ai-actors-require-real-time-consent-20261231-210201.html",
+    "timestamp": "20261231-210201",
+    "full_timestamp": "2026-12-31T21:02:01-08:00",
+    "summary": "Hollywood studios are reportedly enforcing new real-time consent protocols for AI actors, marking a major industry shift in digital likeness usage standards.",
+    "original_topic": "AI-Generated Video for Filmmaking & Content Creation",
+    "search_query": "Hollywood 'Ghost' protocol AI actors real-time consent 2026",
+    "source_count": 10,
+    "tags": "AI film, synthetic identity, Hollywood regulation, actor rights",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
