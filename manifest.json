@@ -35294,5 +35294,18 @@
     "source_count": 10,
     "tags": "Apple Silicon, Neural Link, Security Mandate, AI Hardware",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2706,
+    "topic": "FBI Seizes 'Deepfake' Campaign Finance Records in 2027 Election",
+    "file": "html/article-2706-fbi-seizes-deepfake-campaign-finance-records-in-2027-election-20270101-210141.html",
+    "timestamp": "20270101-210141",
+    "full_timestamp": "2027-01-01T21:01:41-08:00",
+    "summary": "In a landmark 2027 federal crackdown, the FBI utilizes blockchain forensics to identify synthetic voters and seize unverified AI-generated campaign finance records.",
+    "original_topic": "AI in US Elections & Campaigns",
+    "search_query": "FBI Deepfake campaign finance records 2027 election seizure",
+    "source_count": 10,
+    "tags": "election security, deepfakes, campaign finance, AI regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
