@@ -35398,5 +35398,18 @@
     "source_count": 10,
     "tags": "election integrity, AI regulation, voting technology, legislative update",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2714,
+    "topic": "Meta Bans AI-Generated Music for Spotify Premium Users Globally",
+    "file": "html/article-2714-meta-bans-ai-generated-music-for-spotify-premium-users-globally-20270102-050142.html",
+    "timestamp": "20270102-050142",
+    "full_timestamp": "2027-01-02T05:01:42-08:00",
+    "summary": "Meta bans AI-generated music for Spotify Premium users globally, marking the first platform-wide restriction on audio content creation rights within a streaming ecosystem.",
+    "original_topic": "AI Short Form Video & Social Media",
+    "search_query": "Meta restricts AI music generation on Spotify 2027 platforms",
+    "source_count": 12,
+    "tags": "AI Music, Meta, Streaming Rights, Copyright",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
