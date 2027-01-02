@@ -35268,5 +35268,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI ethics, consumer protection, credit scoring",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2704,
+    "topic": "NVIDIA Scales Local M-Series Inference to Cut Cloud Costs",
+    "file": "html/article-2704-nvidia-scales-local-m-series-inference-to-cut-cloud-costs-20270101-190150.html",
+    "timestamp": "20270101-190150",
+    "full_timestamp": "2027-01-01T19:01:50-08:00",
+    "summary": "NVIDIA pivots toward on-chip efficiency to enable local M-Series inference, offering a strategic alternative to restrictive bans and cloud dependency for enterprise users.",
+    "original_topic": "M Series Apple Silicon LLM Inference",
+    "search_query": "NVIDIA M4B local LLM inference cost reduction 2027",
+    "source_count": 11,
+    "tags": "AI hardware, cost optimization, enterprise AI, M4B chips",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
