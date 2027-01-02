@@ -35437,5 +35437,18 @@
     "source_count": 7,
     "tags": "AI healthcare, rural access, FDA regulation, telemedicine",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2717,
+    "topic": "Federal Court Bans Real-Time Deepfake Detection for All US Elections",
+    "file": "html/article-2717-federal-court-bans-real-time-deepfake-detection-for-all-us-elections-20270102-080138.html",
+    "timestamp": "20270102-080138",
+    "full_timestamp": "2027-01-02T08:01:38-08:00",
+    "summary": "Federal Court mandates pre-verification of all AI content for US elections via third-party detectors, reversing prior legislative bans on deepfake generation.",
+    "original_topic": "Deepfake Legislation & Synthetic Media Laws",
+    "search_query": "US federal court bans real-time deepfake detection for elections 2027",
+    "source_count": 10,
+    "tags": "election integrity, synthetic media, deepfakes, legal regulation",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
