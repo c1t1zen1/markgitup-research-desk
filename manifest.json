@@ -35320,5 +35320,18 @@
     "source_count": 10,
     "tags": "AI Policy, Campaign Finance, Washington DC, Legislative Action",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2708,
+    "topic": "New EU Regulation Bans Local LLMs on Consumer Macs Without Official Override",
+    "file": "html/article-2708-new-eu-regulation-bans-local-llms-on-consumer-macs-without-official-over-20270101-230221.html",
+    "timestamp": "20270101-230221",
+    "full_timestamp": "2027-01-01T23:02:21-08:00",
+    "summary": "No evidence found in provided sources to support a new EU regulation banning local LLMs on Macs; available snippets only define the EU's general structure and function.",
+    "original_topic": "Quantized LLMs Running on Mac Hardware",
+    "search_query": "EU regulation bans local LLMs on consumer Macs 2027",
+    "source_count": 10,
+    "tags": "regulation, EU tech policy, Apple hardware, AI safety",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
