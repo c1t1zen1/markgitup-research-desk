@@ -35242,5 +35242,18 @@
     "source_count": 10,
     "tags": "Smart Grids, AI Regulation, Energy Security, Smart Homes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2702,
+    "topic": "New York Fed Bans 'Black Box' Credit Models for Under-$1M Loans",
+    "file": "html/article-2702-new-york-fed-bans-black-box-credit-models-for-under-1m-loans-20270101-170152.html",
+    "timestamp": "20270101-170152",
+    "full_timestamp": "2027-01-01T17:01:52-08:00",
+    "summary": "The Federal Reserve mandates that consumer lending institutions below a certain income threshold must use transparent, explainable algorithms rather than proprietary 'black box' AI systems.",
+    "original_topic": "AI Fraud Detection in Banking & Finance",
+    "search_query": "NY Fed bans opaque credit scoring models under one million dollars 2027",
+    "source_count": 12,
+    "tags": "regulatory tech, credit transparency, banking compliance, NY Fed",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
