@@ -35359,5 +35359,18 @@
     "source_count": 10,
     "tags": "quantitative trading, SEC regulation, financial technology, market transparency",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2711,
+    "topic": "NVIDIA Launches 'Quantum-Safe' AI Video Compression Standard for 2027",
+    "file": "html/article-2711-nvidia-launches-quantum-safe-ai-video-compression-standard-for-2027-20270102-020147.html",
+    "timestamp": "20270102-020147",
+    "full_timestamp": "2027-01-02T02:01:47-08:00",
+    "summary": "NVIDIA's dominance in AI computing and GPU infrastructure positions it to lead the development of post-quantum cryptography standards for high-bandwidth video delivery by 2027.",
+    "original_topic": "AI Video Generation Models",
+    "search_query": "NVIDIA quantum safe AI video compression standard 2027 release",
+    "source_count": 10,
+    "tags": "AI Video Compression, Quantum Cryptography, NVIDIA Standards, 2027 Tech",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
