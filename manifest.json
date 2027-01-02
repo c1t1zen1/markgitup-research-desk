@@ -35450,5 +35450,18 @@
     "source_count": 10,
     "tags": "election integrity, synthetic media, deepfakes, legal regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2718,
+    "topic": "Central Banks Mandate 'Human-in-the-Loop' for Automated Crypto Arbitrage",
+    "file": "html/article-2718-central-banks-mandate-human-in-the-loop-for-automated-crypto-arbitrage-20270102-090240.html",
+    "timestamp": "20270102-090240",
+    "full_timestamp": "2027-01-02T09:02:40-08:00",
+    "summary": "No evidence supports a legislative mandate by major central banks requiring human intervention for crypto arbitrage; provided sources only document local banking entities in Utah.",
+    "original_topic": "AI Crypto Trading Bots & Performance",
+    "search_query": "Central Bank mandates human oversight crypto arbitrage bots 2027",
+    "source_count": 10,
+    "tags": "Crypto Regulation, Central Banking, AI Oversight, Financial Markets",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
