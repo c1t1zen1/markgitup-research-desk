@@ -35229,5 +35229,18 @@
     "source_count": 10,
     "tags": "financial regulation, AI safety, banking tech, hardware mandates",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2701,
+    "topic": "Smart Grids Mandate AI Energy Load Balancing Across US Homes",
+    "file": "html/article-2701-smart-grids-mandate-ai-energy-load-balancing-across-us-homes-20270101-160149.html",
+    "timestamp": "20270101-160149",
+    "full_timestamp": "2027-01-01T16:01:49-08:00",
+    "summary": "Regulators mandate AI energy load balancing in new US smart homes to prevent blackouts, though current sources only confirm calendar data for 2027 and lack specific policy details.",
+    "original_topic": "AI-Powered Smart Homes & Automation",
+    "search_query": "2027 US smart grid mandate AI energy load balancing residential homes",
+    "source_count": 10,
+    "tags": "Smart Grids, AI Regulation, Energy Security, Smart Homes",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
