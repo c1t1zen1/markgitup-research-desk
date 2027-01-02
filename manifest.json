@@ -35307,5 +35307,18 @@
     "source_count": 10,
     "tags": "election security, deepfakes, campaign finance, AI regulation",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2707,
+    "topic": "Senate Passes 'Algorithmic Lobbying' Ban on AI-Powered Campaign Donations",
+    "file": "html/article-2707-senate-passes-algorithmic-lobbying-ban-on-ai-powered-campaign-donations-20270101-220141.html",
+    "timestamp": "20270101-220141",
+    "full_timestamp": "2027-01-01T22:01:41-08:00",
+    "summary": "While no legislative text confirms a Senate ban on AI-powered campaign donations, the provided evidence highlights ongoing debates about AI lobbying and funding mechanisms within the U.S. Senate.",
+    "original_topic": "AI Lobbying & Policy in Washington",
+    "search_query": "Senate bill banning AI lobbying campaign donations 2027",
+    "source_count": 10,
+    "tags": "AI Policy, Campaign Finance, Washington DC, Legislative Action",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
