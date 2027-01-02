@@ -35385,5 +35385,18 @@
     "source_count": 12,
     "tags": "EU Regulation, Apple Privacy, Local AI, Transparency Law",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2713,
+    "topic": "Congress Passes 'Human-in-the-Loop' Mandate for All AI Voting Systems",
+    "file": "html/article-2713-congress-passes-human-in-the-loop-mandate-for-all-ai-voting-systems-20270102-040148.html",
+    "timestamp": "20270102-040148",
+    "full_timestamp": "2027-01-02T04:01:48-08:00",
+    "summary": "Congress has passed a landmark mandate requiring human verification before any AI system can cast a vote, marking a critical shift from previous bans on synthetic actors.",
+    "original_topic": "AI Misinformation & Election Integrity",
+    "search_query": "2027 US Congress Human-in-the-loop voting AI legislation mandate",
+    "source_count": 10,
+    "tags": "election integrity, AI regulation, voting technology, legislative update",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
