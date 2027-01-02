@@ -35424,5 +35424,18 @@
     "source_count": 10,
     "tags": "regulatory, fintech, quantum computing, market surveillance",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2716,
+    "topic": "FDA Approves AI-Powered Triage for Rural ERs in 2027",
+    "file": "html/article-2716-fda-approves-ai-powered-triage-for-rural-ers-in-2027-20270102-070142.html",
+    "timestamp": "20270102-070142",
+    "full_timestamp": "2027-01-02T07:01:42-08:00",
+    "summary": "The FDA's regulatory framework for AI diagnostic tools in rural healthcare remains under development, with current guidance focused on safety and efficacy rather than specific autonomous triage approvals.",
+    "original_topic": "AI in Mental Health & Therapy",
+    "search_query": "FDA approves AI triage system for rural emergency departments 2027",
+    "source_count": 7,
+    "tags": "AI healthcare, rural access, FDA regulation, telemedicine",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
