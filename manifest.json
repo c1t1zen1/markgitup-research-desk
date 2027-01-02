@@ -35346,5 +35346,18 @@
     "source_count": 10,
     "tags": "film industry, ai regulation, entertainment law, deepfakes",
     "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
+  },
+  {
+    "article_number": 2710,
+    "topic": "SEC Unlocks Real-Time Market Data API for Hedge Funds",
+    "file": "html/article-2710-sec-unlocks-real-time-market-data-api-for-hedge-funds-20270102-010145.html",
+    "timestamp": "20270102-010145",
+    "full_timestamp": "2027-01-02T01:01:45-08:00",
+    "summary": "The SEC currently protects investors and oversees exchanges; no evidence of a new real-time API mandate exists in the provided sources.",
+    "original_topic": "LLMs in Hedge Funds & Trading",
+    "search_query": "SEC mandates real-time market data API access for all US hedge funds 2027",
+    "source_count": 10,
+    "tags": "quantitative trading, SEC regulation, financial technology, market transparency",
+    "model_names": "/mnt/nvme/models/Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf"
   }
 ]
